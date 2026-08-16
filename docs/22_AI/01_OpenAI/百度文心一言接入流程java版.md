@@ -1,6 +1,6 @@
 ---
 order: 7
-title: 百度文心一言接入流程-java版
+title: 百度文心一言接入流程java版
 date: 2024-07-29 12:51:49
 index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241026114200.png
 tags:
