@@ -819,7 +819,7 @@
         * [国内&国外大模型&AI IDE汇总](./22_AI/01_OpenAI/国内&国外大模型&AI%20IDE汇总.md)
         * [prompt提示词指导规范](./22_AI/01_OpenAI/prompt提示词指导规范.md)
         * [prompt提示词编写技巧](./22_AI/01_OpenAI/prompt提示词编写技巧.md)
-        * [java版](./22_AI/01_OpenAI/百度文心一言接入流程-java版.md)
+        * [百度文心一言接入流程java版](./22_AI/01_OpenAI/百度文心一言接入流程java版.md)
         * [DeepSeek从入门到精通（完整版）](./22_AI/01_OpenAI/DeepSeek从入门到精通（完整版）.md)
         * [DeepSeek提效：画图&生成sql&生成java代码](./22_AI/01_OpenAI/DeepSeek提效：画图&生成sql&生成java代码.md)
         * [SpringBoot+MCP整合AI与服务的桥梁](./22_AI/01_OpenAI/SpringBoot+MCP整合AI与服务的桥梁.md)
@@ -837,6 +837,8 @@
         * [ClaudeCode学习和使用](./22_AI/04_ClaudeCode/ClaudeCode学习和使用.md)
     * 05_Codex
         * [Codex保姆级教程完整版](./22_AI/05_Codex/Codex保姆级教程完整版.md)
+    * 06_WorkBuddy
+        * [WorkBuddy万字长文从入门到精通](./22_AI/06_WorkBuddy/WorkBuddy万字长文从入门到精通.md)
 * 99_个人成长
     * 01_书籍资料
         * [Java编程书籍](./99_个人成长/01_书籍资料/Java编程书籍.md)
