@@ -840,6 +840,7 @@
     * 06_WorkBuddy
         * [WorkBuddy万字长文从入门到精通](./22_AI/06_WorkBuddy/WorkBuddy万字长文从入门到精通.md)
     * 07_Skills
+        * [skills-完全详解](./22_AI/07_Skills/mattpocock-skills-完全详解.md)
 * 99_个人成长
     * 01_书籍资料
         * [Java编程书籍](./99_个人成长/01_书籍资料/Java编程书籍.md)
