@@ -1,7 +1,7 @@
 ---
 order: 1
 title: mattpocock/skills 技能集完全详解
-date: 2026-09-19 19:24:40
+date: 2026-12-19 19:24:40
 tags:
   - ai
   - 大模型
