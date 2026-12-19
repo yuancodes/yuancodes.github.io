@@ -71,7 +71,7 @@ TCP/IP 分为四层，每一层都会加上一个头部再发送给下一层。
 
 到了接收方后，对应的每一层则把对应层的头部解析拆除，丢上上一层，跟发送端的过程反过来。
 
-![image-20240411195336388](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240411195337.png)
+![image-20240411195336388](https://janycode.github.io/img/posts/浏览器输入URL并回车都发生了什么/20240411195337.png)
 
 <p align="center">TCP/IP四层模型</p>
 
@@ -130,7 +130,7 @@ TCP 通过在 TCP 数据段首部的窗口字段中填入当前设定的接收�
 
 在传输层传输数据之前需要建立连接，也就是三次握手创建可靠连接。
 
-![image-20240411195605509](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240411195606.png)
+![image-20240411195605509](https://janycode.github.io/img/posts/浏览器输入URL并回车都发生了什么/20240411195606.png)
 
 首先建立链接前需要 Server 端先监听端口，因此 Server 端建立链接前的初始状态就是 LISTEN 状态，这时 Client 端准备建立链接，先发送一个 SYN 同步包，发送完同步包后，Client 端的链接状态变成了 SYN_SENT 状态。
 
@@ -154,11 +154,11 @@ Server 端收到 Client 端的 ACK 后，Server 端的链接状态也就变成�
 
 具体流程如下图抓包所示：
 
-![image-20240411195643752](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240411195644.png)
+![image-20240411195643752](https://janycode.github.io/img/posts/浏览器输入URL并回车都发生了什么/20240411195644.png)
 
 **三次握手与四次挥手**
 
-![image-20240411195706904](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240411195707.png)
+![image-20240411195706904](https://janycode.github.io/img/posts/浏览器输入URL并回车都发生了什么/20240411195707.png)
 
 **客户端：**
 
@@ -201,7 +201,7 @@ Server 端收到 Client 端的 ACK 后，Server 端的链接状态也就变成�
 
 HTTP报文：
 
-![image-20240411195735657](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240411195736.png)
+![image-20240411195735657](https://janycode.github.io/img/posts/浏览器输入URL并回车都发生了什么/20240411195736.png)
 
 与 TCP/UDP 类似需要在传输数据前设置一些请求头，不同的是 HTTP 是一个 “纯文本” 的协议，所有的头都是 ASCII 码的文本，很容易看出来是什么。
 
@@ -220,11 +220,11 @@ HTTP 协议规定报文必须包含 Header，而且之后必须有一个 “空�
 
 报文结构如下图所示：
 
-![image-20240411195810263](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240411195811.png)
+![image-20240411195810263](https://janycode.github.io/img/posts/浏览器输入URL并回车都发生了什么/20240411195811.png)
 
 截取一段报文：
 
-![image-20240411195824499](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240411195825.png)
+![image-20240411195824499](https://janycode.github.io/img/posts/浏览器输入URL并回车都发生了什么/20240411195825.png)
 
 **请求头-起始行**
 
@@ -257,4 +257,4 @@ GET 是请求方法， “/” 是请求的目标资源，“HTTP/1.1” 请求�
 4. 根据生成的渲染树计算每个节点的信息；
 5. 根据节点信息绘制画面展示给用户。
 
-![image-20240411195848330](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240411195849.png)
+![image-20240411195848330](https://janycode.github.io/img/posts/浏览器输入URL并回车都发生了什么/20240411195849.png)

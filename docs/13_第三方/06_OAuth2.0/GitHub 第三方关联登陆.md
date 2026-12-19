@@ -10,7 +10,7 @@ categories:
 - 06_OAuth2.0
 ---
 
-![image-20200815155630313](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815225036.png)
+![image-20200815155630313](https://janycode.github.io/img/posts/GitHub-第三方关联登陆/20200815225036.png)
 
 参考资料：https://www.jianshu.com/p/78d186aeb526
 
@@ -35,7 +35,7 @@ categories:
     var params="?client_id=xxx&scope=user&state="+(new Date()).valueOf();
     ```
 
-![image-20200815160227048](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815160228.png)
+![image-20200815160227048](https://janycode.github.io/img/posts/GitHub-第三方关联登陆/20200815160228.png)
 
 ```js
 /* 例子 */
@@ -48,7 +48,7 @@ $("#btngithub").click(function(){
 2. 获取授权码，进行令牌获取
     请求的接口：https://github.com/login/oauth/access_token
 
-![image-20200815160650008](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815160651.png)
+![image-20200815160650008](https://janycode.github.io/img/posts/GitHub-第三方关联登陆/20200815160651.png)
 
 ```js
 $("#btntoken").click(function() {

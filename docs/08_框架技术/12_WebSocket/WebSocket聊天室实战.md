@@ -8,7 +8,7 @@ categories:
 - 12_WebSocket
 ---
 
-![image-20200830123223268](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200830123224.png)
+![image-20200830123223268](https://janycode.github.io/img/posts/WebSocket聊天室实战/20200830123224.png)
 
 
 
@@ -28,13 +28,13 @@ WebSocket 使得客户端和服务器之间的数据交换变得更加简单，�
 
 经典对比图示：
 
-![image-20200830123430614](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200830123431.png)
+![image-20200830123430614](https://janycode.github.io/img/posts/WebSocket聊天室实战/20200830123431.png)
 
 
 
 效果图：
 
-![image-20200830125011497](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200830125012.png)
+![image-20200830125011497](https://janycode.github.io/img/posts/WebSocket聊天室实战/20200830125012.png)
 
 
 
@@ -325,4 +325,4 @@ public class ChatServer {
 }
 ```
 
-![image-20200830130354226](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200830130355.png)
+![image-20200830130354226](https://janycode.github.io/img/posts/WebSocket聊天室实战/20200830130355.png)

@@ -11,7 +11,7 @@ categories:
 - 01_Git
 ---
 
-![image-20200616223337238](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200616223339.png)
+![image-20200616223337238](https://janycode.github.io/img/posts/Github-Workflow免费工作流/20200616223339.png)
 
 参考资料：
 
@@ -135,7 +135,7 @@ git push
 
 3 找到新建的工作流名称，实时查看运行进度
 
-![image-20260426205238798](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260426205240025.png)
+![image-20260426205238798](https://janycode.github.io/img/posts/Github-Workflow免费工作流/20260426205240025.png)
 
 状态标识说明 
 
@@ -229,7 +229,7 @@ jobs:
 
 **项目主页** - `Settings` - `Secrets and variables` - `Repository secrets`
 
-![image-20260426205543831](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260426205545445.png)
+![image-20260426205543831](https://janycode.github.io/img/posts/Github-Workflow免费工作流/20260426205545445.png)
 
 ### 5.3 区分环境
 

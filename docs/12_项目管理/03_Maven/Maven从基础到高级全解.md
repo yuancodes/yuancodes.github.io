@@ -11,7 +11,7 @@ categories:
 
 
 
-![maven](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/maven.jpg)
+![maven](https://janycode.github.io/img/posts/Maven从基础到高级全解/maven.jpg)
 
 ## 1. Maven 是什么
 
@@ -24,7 +24,7 @@ Maven 是 Apache 软件基金会组织维护的一款专门为 Java 项目提供
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164326.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164326.png)
 
 ### 1.1 构建
 
@@ -32,7 +32,7 @@ Java 项目开发过程中，构建指的是使用『**原材料生产产品**�
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164333.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164333.png)
 
 
 
@@ -40,7 +40,7 @@ Java 项目开发过程中，构建指的是使用『**原材料生产产品**�
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164337.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164337.png)
 
 ### 1.2 依赖
 
@@ -60,13 +60,13 @@ Maven 中最关键的部分，我们使用 Maven 最主要的就是使用它的�
 
 下载页面：[Maven – Download Apache Maven](https://xie.infoq.cn/link?target=https%3A%2F%2Fmaven.apache.org%2Fdownload.cgi)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164422.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164422.png)
 
 
 
 或者你也可以选择之前的版本：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164428.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164428.png)
 
 
 
@@ -74,7 +74,7 @@ Maven 中最关键的部分，我们使用 Maven 最主要的就是使用它的�
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164440.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164440.png)
 
 
 
@@ -82,7 +82,7 @@ Maven 中最关键的部分，我们使用 Maven 最主要的就是使用它的�
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164444.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164444.png)
 
 ### 2.2 指定本地仓库
 
@@ -156,7 +156,7 @@ Maven 下载 jar 包默认访问境外的中央仓库，而国外网站速度很
 
 Maven 是一个用 Java 语言开发的程序，它必须基于 JDK 来运行，需要通过 JAVA_HOME 来找到 JDK 的安装位置。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164835.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164835.png)
 
 
 
@@ -175,7 +175,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.141-b15, mixed mode)
 
 然后新建环境变量：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164854.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164854.png)
 
 > 配置环境变量的规律：
 >
@@ -189,7 +189,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.141-b15, mixed mode)
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164901.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164901.png)
 
 
 
@@ -213,7 +213,7 @@ OS name: "windows 11", version: "10.0", arch: "amd64", family: "dos"
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226164918.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226164918.png)
 
 
 
@@ -303,7 +303,7 @@ A 依赖 B，B 依赖 C，那么在 A 没有配置对 C 的依赖的情况下，
 
 当 A 依赖 B，B 依赖 C 而且 C 可以传递到 A 的时候，A 不想要 C，需要在 A 里面把 C 排除掉。而往往这种情况都是为了避免 jar 包之间的冲突。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170016.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170016.png)
 
 
 
@@ -363,11 +363,11 @@ Maven 工程之间，A 工程继承 B 工程
 
 **① 一般再模块化开发中一般都会创建一个父工程，如下**：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170122.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170122.png)
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170138.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170138.png)
 
 父工程创建好之后，要修改它的打包方式：
 
@@ -380,21 +380,21 @@ Maven 工程之间，A 工程继承 B 工程
 
 **② 创建模块工程**
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170208.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170208.png)
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170211.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170211.png)
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170215.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170215.png)
 
 
 
 然后可以再**父工程**的 pom 文件中看到：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170221.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170221.png)
 
 
 
@@ -402,7 +402,7 @@ Maven 工程之间，A 工程继承 B 工程
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170226.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170226.png)
 
 
 
@@ -511,7 +511,7 @@ Maven 工程之间，A 工程继承 B 工程
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170337.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170337.png)
 
 
 
@@ -519,7 +519,7 @@ Maven 工程之间，A 工程继承 B 工程
 
 这个修改可以是降级，也可以是升级，但一般来说都是升级。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170344.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170344.png)
 
 
 
@@ -598,7 +598,7 @@ Maven 工程之间，A 工程继承 B 工程
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170427.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170427.png)
 
 
 
@@ -664,7 +664,7 @@ DANGER
 
 build 标签的子标签大致包含三个主体部分：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226170554.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226170554.png)
 
 #### 4.1.1 定义约定的目录结构
 
@@ -869,7 +869,7 @@ import 依赖范围使用要求：
 
 ### 6.1 profile 概述
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171029.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171029.png)
 
 
 
@@ -877,7 +877,7 @@ import 依赖范围使用要求：
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171034.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171034.png)
 
 
 
@@ -889,7 +889,7 @@ import 依赖范围使用要求：
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171041.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171041.png)
 
 
 
@@ -1077,23 +1077,23 @@ import 依赖范围使用要求：
 
 在 idea 中可以看到，因此，当你需要打包哪一个环境的就勾选即可：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171400.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171400.png)
 
 
 
 同时，SpringBoot 天然支持多环境配置，一般来说，`application.yml`存放公共的配置，`application-dev.yml`、`application-test.yml`、`application.prod.yml`分别存放三个环境的配置。如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171511.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171511.png)
 
 `application.yml` 中配置`spring.profiles.active=prod`（或者 dev、test）指定使用的配置文件，如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171519.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171519.png)
 
 注：`profileActive`，就是上面我们自定义的标签。
 
 然后当我们勾选哪一个环境，打包的配置文件就是那一个环境：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171642.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171642.png)
 
 
 
@@ -1106,7 +1106,7 @@ import 依赖范围使用要求：
 
 很多公司都是搭建自己的 Maven 私有仓库，主要用于项目的公共模块的迭代更新等。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171650.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171650.png)
 
 ### 7.1 Nexus 下载安装
 
@@ -1122,7 +1122,7 @@ tar -zxvf nexus-3.25.1-04-unix.tar.gz
 
 解压后如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171731.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171731.png)
 
 通过以下命令启动：
 
@@ -1133,7 +1133,7 @@ tar -zxvf nexus-3.25.1-04-unix.tar.gz
 /root/nexus/nexus-3.25.1-04/bin/nexus status
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171900.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171900.png)
 
 
 
@@ -1143,15 +1143,15 @@ tar -zxvf nexus-3.25.1-04-unix.tar.gz
 netstart -luntp|grep java
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171910.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171910.png)
 
 可以看到 8081 端口被占用，而 nexus 的默认端口为 8081，我们可以修改其默认端口号，其配置文件在 `etc`目录下的`nexus-default.properties`，如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171921.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171921.png)
 
 打开后修改为自己需要设置的端口，注意开启对外防火墙：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171935.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171935.png)
 
 **提示**：
 
@@ -1161,13 +1161,13 @@ netstart -luntp|grep java
 
 然后访问 `http://[Linux服务器地址]:8090/`进入首页：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226171954.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226171954.png)
 
 ### 7.2 初始设置
 
 点击右上角的登录：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172017.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172017.png)
 
 
 
@@ -1178,23 +1178,23 @@ netstart -luntp|grep java
 
 然后输入密码进行下一步：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172025.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172025.png)
 
 匿名登录，启用还是禁用？由于启用匿名登录后，后续操作比较简单，这里我们演示禁用匿名登录的操作方式：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172039.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172039.png)
 
 除了默认账号 admin，admin 具有全部权限，还有 anonymous，anonymous 作为匿名用户，只具有查看权限，但可以查看仓库并下载依赖。
 
 完成：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172048.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172048.png)
 
 ### 7.3 Nexus Repository
 
 nexus 默认创建了几个仓库，如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172055.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172055.png)
 
 其中仓库 Type 类型为：
 
@@ -1204,7 +1204,7 @@ nexus 默认创建了几个仓库，如下：
 
 初始状态下，这几个仓库都没有内容：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172149.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172149.png)
 
 ### 7.4 创建 Nexus Repository
 
@@ -1214,17 +1214,17 @@ nexus 默认创建了几个仓库，如下：
 
 点击左边导航栏中的 Repositories，如下图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172218.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172218.png)
 
 
 
 然后创建仓库，如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226173838.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226173838.png)
 
 同理创建 releases 仓库，然后查看列表：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172233.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172233.png)
 
 宿主仓库配置如下：
 
@@ -1232,11 +1232,11 @@ nexus 默认创建了几个仓库，如下：
 
 然后建一个代理仓库，用来下载和缓存中央仓库（或者阿里云仓库）的构件，这里选择 proxy：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172252.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172252.png)
 
 然后创建：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172300.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172300.png)
 
 代理仓库配置中，仓库 ID、仓库名称、Provider、Policy 以及 Default Local Storage Location 等配置的含义与宿主仓库相同，不再赘述。需要注意的是，代理仓库的 Repository Type 的取值是 proxy。
 
@@ -1246,17 +1246,17 @@ nexus 默认创建了几个仓库，如下：
 
 下面我们将创建一个仓库组，并将刚刚创建的 3 个仓库都聚合起来，这里选择 group，如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172406.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172406.png)
 
 查看 Nexus 仓库列表，可以看到创建的仓库组已经创建完成，如下图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172415.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172415.png)
 
 ### 7.5 通过 Nexus 下载 jar 包
 
 由于初始状态下都没有内容，所以我们需要进行配置，我们先在本地的 Maven 的配置文件中新建一个空的本地仓库作为测试。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172428.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172428.png)
 
 然后，把我们原来配置阿里云仓库地址的 mirror 标签改成下面这样：
 
@@ -1271,7 +1271,7 @@ nexus 默认创建了几个仓库，如下：
 
 这里的 url 标签是这么来的：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172644.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172644.png)
 
 把上图中看到的地址复制出来即可。如果我们在前面允许了匿名访问，到这里就够了。但如果我们禁用了匿名访问，那么接下来我们还要继续配置 settings.xml：
 
@@ -1287,11 +1287,11 @@ nexus 默认创建了几个仓库，如下：
 
 然后找一个用到框架的 Maven 工程，编译 compile，下载过程日志：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172728.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172728.png)
 
 下载后，Nexus 服务器上就有了 jar 包：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226173826.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226173826.png)
 
 ### 7.6 将 jar 包部署到 Nexus
 
@@ -1339,21 +1339,21 @@ nexus 默认创建了几个仓库，如下：
 
 执行命令 `mvn deploy`  将当前 SNAPSHOT（快照版）上传到私服 maven-snapshots。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172854.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172854.png)
 
 #### 7.6.2 上传到 maven-releases
 
 修改项目的版本，如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172902.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172902.png)
 
 执行命令 `mvn deploy`：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172911.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172911.png)
 
 查看：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226172923.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226172923.png)
 
 > package 命令完成了项目编译、单元测试、打包功能。
 >
@@ -1411,7 +1411,7 @@ httpclient 这个 jar 包中有一个类：org.apache.http.conn.ssl.NoopHostname
 
   - 在下图的例子中，对模块 pro25-module-a 来说，Maven 会采纳 1.2.12 版本。
 
-  ![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226173029.png) 
+  ![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226173029.png) 
 
   
 
@@ -1419,7 +1419,7 @@ httpclient 这个 jar 包中有一个类：org.apache.http.conn.ssl.NoopHostname
 
   - 此时 Maven 采纳哪个版本，取决于在 pro29-module-x 中，对 pro30-module-y 和 pro31-module-z 两个模块的依赖哪一个先声明。
 
-  ![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226173041.png) 
+  ![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226173041.png) 
 
   
 
@@ -1434,7 +1434,7 @@ httpclient 这个 jar 包中有一个类：org.apache.http.conn.ssl.NoopHostname
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226173049.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226173049.png)
 
 
 
@@ -1446,7 +1446,7 @@ httpclient 这个 jar 包中有一个类：org.apache.http.conn.ssl.NoopHostname
 
 - **同一 jar 包的不同版本**
 
-  ![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226173101.png) 
+  ![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226173101.png) 
 
   
 
@@ -1474,15 +1474,15 @@ org.jboss.netty.channel.socket.ServerSocketChannelConfig.class  org.jboss.netty.
 
 这个插件是 IDEA 中安装的插件，不是 Maven 插件。它能够给我们罗列出来同一个 jar 包的不同版本，以及它们的来源。但是对不同 jar 包中同名的类没有办法。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226173215.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226173215.png)
 
 然后基于 pom.xml 的依赖冲突分析，如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226173231.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226173231.png)
 
 查看冲突分析结果：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226173235.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226173235.png)
 
 #### 8.3.2 Maven 的 enforcer 插件
 
@@ -1554,4 +1554,4 @@ mvn clean package enforcer:enforce
 
 部分运行结果：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241226173340.png)
+![img](https://janycode.github.io/img/posts/Maven从基础到高级全解/20241226173340.png)

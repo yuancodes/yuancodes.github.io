@@ -12,7 +12,7 @@ categories:
 - 06_Node.js
 ---
 
-![image-20260113102144733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113102145988.png)
+![image-20260113102144733](https://janycode.github.io/img/posts/Koa框架/20260113102145988.png)
 
 参考：
 
@@ -77,7 +77,7 @@ koa 中 request 和 response 可以省略，都在 ctx 上下文对象中。
 
 #### 洋葱模型
 
-![image-20260118100525505](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260118100527106.png)
+![image-20260118100525505](https://janycode.github.io/img/posts/Koa框架/20260118100527106.png)
 
 通常都会说 Koa 是`洋葱模型`，这重点在于中间件的设计。
 
@@ -112,7 +112,7 @@ koa 中 request 和 response 可以省略，都在 ctx 上下文对象中。
 
 #### 【同步 vs 异步】
 
-![image-20260118100651698](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260118100653296.png)
+![image-20260118100651698](https://janycode.github.io/img/posts/Koa框架/20260118100653296.png)
 
 koa 异步示例：
 

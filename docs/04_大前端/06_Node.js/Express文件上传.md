@@ -13,7 +13,7 @@ categories:
 - 06_Node.js
 ---
 
-![image-20260113102144733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113102145988.png)
+![image-20260113102144733](https://janycode.github.io/img/posts/Express文件上传/20260113102145988.png)
 
 参考：
 
@@ -344,7 +344,7 @@ index.ejs - 完整代码
 
 效果
 
-![image-20260117160906096](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260117160907241.png)
+![image-20260117160906096](https://janycode.github.io/img/posts/Express文件上传/20260117160907241.png)
 
 
 

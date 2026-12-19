@@ -16,11 +16,11 @@ categories:
 
 
 
-![image-20201115171244850](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201115171246.png)
+![image-20201115171244850](https://janycode.github.io/img/posts/JS-导出小米便签所有内容到苹果手机/20201115171246.png)
 
 F12，进入浏览器控制台，并点击Console标签，贴入代码，敲击回车键
 
-![image-20201115171436094](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201115171542.png)
+![image-20201115171436094](https://janycode.github.io/img/posts/JS-导出小米便签所有内容到苹果手机/20201115171542.png)
 
 
 
@@ -129,4 +129,4 @@ nextPage();
 然后就可以 CV 到苹果手机。
 
 效果（此截图为正序）：
-![image-20201115171637184](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201115171638.png)
+![image-20201115171637184](https://janycode.github.io/img/posts/JS-导出小米便签所有内容到苹果手机/20201115171638.png)

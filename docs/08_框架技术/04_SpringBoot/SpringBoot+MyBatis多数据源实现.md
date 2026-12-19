@@ -11,7 +11,7 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-MyBatis多数据源实现/20200708160946.png)
 
 参考资料：https://www.cnblogs.com/SweetCode/p/15591792.html
 

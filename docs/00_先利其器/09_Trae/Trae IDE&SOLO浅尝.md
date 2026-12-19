@@ -2,7 +2,7 @@
 order: 1
 title: Trae IDE&SOLO浅尝
 date: 2025-11-12 20:57:30
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210171959188.png
+index_img: https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210171959188.png
 tags: 
 - ai
 - Trae
@@ -12,7 +12,7 @@ categories:
 - 09_Trae
 ---
 
-![image-20260210171725390](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210171726358.png)
+![image-20260210171725390](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210171726358.png)
 
 
 
@@ -33,11 +33,11 @@ categories:
 
 --> 同时需要了解因为 TRAE 的影响力，重新定义了编程的几个阶段：
 
-![851a3d477d7263d708857e5f5b220f7b](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260401210018880.png)
+![851a3d477d7263d708857e5f5b220f7b](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260401210018880.png)
 
 TRAE 自带模型的能力对比：
 
-![fa2f33fdea7b1bfc9c8b962840e4b1c0](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260401210108450.png)
+![fa2f33fdea7b1bfc9c8b962840e4b1c0](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260401210108450.png)
 
 
 
@@ -50,11 +50,11 @@ TRAE 自带模型的能力对比：
 3. 通常会提示安装 Java 相关的扩展和插件，点击安装即可
 4. 此时，我们就可以运行和调试程序了
 
-![image-20260209185710780](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209185712073.png)
+![image-20260209185710780](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209185712073.png)
 
-![image-20260209185813174](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209185815101.png)
+![image-20260209185813174](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209185815101.png)
 
-![image-20260209185743855](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209185746842.png)
+![image-20260209185743855](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209185746842.png)
 
 
 
@@ -64,7 +64,7 @@ TRAE 自带模型的能力对比：
 
 * 打开 New Chat （`Ctrl + U`[win]）,使用内置智能体 `@Builder`，输入提示词。
 
-![image-20260209190236075](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209190237312.png)
+![image-20260209190236075](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209190237312.png)
 
 版本1：
 
@@ -98,7 +98,7 @@ Trae 会根据提示词生成相关的代码。
 
 效果：
 
-![image-20260209191620344](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209191628901.png)
+![image-20260209191620344](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209191628901.png)
 
 
 
@@ -108,13 +108,13 @@ Trae 会根据提示词生成相关的代码。
 
 默认配置项是打开的，如果关闭就不会有上下文补全了。
 
-![image-20260209193613587](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209193614862.png)
+![image-20260209193613587](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209193614862.png)
 
 ### 3.1 写注释补全代码
 
 // 编写一个方法内容，接收一个数组，并排序，排序使用冒泡排序算法
 
-![image-20260209192042765](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209192043996.png)
+![image-20260209192042765](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209192043996.png)
 
 
 
@@ -122,7 +122,7 @@ Trae 会根据提示词生成相关的代码。
 
 // 编写一个方法内容，接收一个数组，并排序，排序使用冒泡排序算法`，排序从大到小`
 
-![image-20260209192518722](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209192519827.png)
+![image-20260209192518722](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209192519827.png)
 
 
 
@@ -130,11 +130,11 @@ Trae 会根据提示词生成相关的代码。
 
 数据联想 和 多行批量修改。
 
-![image-20260209192735395](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209192736370.png)
+![image-20260209192735395](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209192736370.png)
 
 
 
-![image-20260209192820476](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209192821862.png)
+![image-20260209192820476](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209192821862.png)
 
 
 
@@ -184,9 +184,9 @@ Trae 会根据提示词生成相关的代码。
 
 内置：**阅读、预览、联网搜索、`编辑`、`终端`、`+配置的MCP Server`**。
 
-![image-20260209194703215](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209194704472.png)
+![image-20260209194703215](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209194704472.png)
 
-![image-20260209194737539](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209194738522.png)
+![image-20260209194737539](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209194738522.png)
 
 
 
@@ -250,7 +250,7 @@ Trae 会根据提示词生成相关的代码。
 
 我的自定义智能体：
 
-![image-20260209205437154](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260209205438309.png)
+![image-20260209205437154](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260209205438309.png)
 
 
 
@@ -260,7 +260,7 @@ Trae 会根据提示词生成相关的代码。
 
 对工作区中的代码进行全局索引构建，发起`#Workspace`问答时将自动全局检索与问题相关的跨文件上下文，给出与项目更相关的回复。
 
-![image-20260210103602923](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210103604113.png)
+![image-20260210103602923](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210103604113.png)
 
 ```
 #Workspace 说明一下当前项目有哪些文件，都是什么功能
@@ -279,7 +279,7 @@ Trae 会根据提示词生成相关的代码。
 * 提升索引速度：排除依赖目录（比如 node_modules/、vendor/）、构建输出目录（比如 build/、out/）、大型媒体/数据文件（比如 x.mp4、x.mov）
 * 避免干扰：某些文件与当前任务无关
 
-![image-20260210104840240](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210104841616.png)
+![image-20260210104840240](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210104841616.png)
 
 配置规则与代码项目中常规使用的 .gitignore 不上传 git 仓库的内容规则一致。
 
@@ -291,11 +291,11 @@ Trae 会根据提示词生成相关的代码。
 
 * URL 方式（举例 mybatis-plus 的官方文档：https://baomidou.com/introduce/）
 
-![image-20260210111710338](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210111711284.png)
+![image-20260210111710338](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210111711284.png)
 
 * 仅支持 `.md` 和 `.txt` 文档格式。
 
-![image-20260210105443717](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210105444798.png)
+![image-20260210105443717](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210105444798.png)
 
 ```
 根据 #Doc:Mybatis-Plus文档 总结主键生成的策略有哪几种？
@@ -349,7 +349,7 @@ Rules 是给Trae AI 功能生成结果`添加规则和限制`，让 Trae 生成�
 - 单元测试使用 JUnit 5 + Mockito，每个业务类都应有对应的测试类。
 ```
 
-![image-20260210113633593](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210113635157.png)
+![image-20260210113633593](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210113635157.png)
 
 
 
@@ -378,7 +378,7 @@ Rules 是给Trae AI 功能生成结果`添加规则和限制`，让 Trae 生成�
 - 构建工具为Maven，依赖统一管理在dependencyManagement 中。
 ```
 
-![image-20260210113936927](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210113938429.png)
+![image-20260210113936927](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210113938429.png)
 
 
 
@@ -386,7 +386,7 @@ Rules 是给Trae AI 功能生成结果`添加规则和限制`，让 Trae 生成�
 
 创建完个人规则和项目规则后，最好在【上下文】中进行`重建索引`，让规则都生效。
 
-![image-20260210115519774](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210115521360.png)
+![image-20260210115519774](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210115521360.png)
 
 
 
@@ -398,7 +398,7 @@ Rules 是给Trae AI 功能生成结果`添加规则和限制`，让 Trae 生成�
 >
 > 工作原理：
 >
-> ![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307123718340.jpg)
+> ![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307123718340.jpg)
 
 ### 9.1 方法1：直接创建
 
@@ -406,19 +406,19 @@ RAE 支持在设置页面可以快速创建一个 Skill
 
 按下快捷键 Cmd +/ Ctrl + 通过快捷键打开设置面板。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307123942788.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307123942788.jpeg)
 
 在设置面板左侧找到「规则技能」选项
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307123947082.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307123947082.jpeg)
 
 找到技能板块，点击右侧的「创建」按钮。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307123949746.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307123949746.jpeg)
 
 你会看到一个简洁的创建界面，包含三要素：**Skill 名称、Skill 描述、Skill 主体**。我们以创建一个“按规范提交 git commit”的 Skill 为例，填入相应内容后点击「确认」即可。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307123952721.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307123952721.jpeg)
 
 填入我们需要的内容「确认」即可。
 
@@ -430,11 +430,11 @@ RAE 支持在设置页面可以快速创建一个 Skill
 
 选择Builder模式。
 
-![image-20260307122326091](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307122327968.png)
+![image-20260307122326091](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307122327968.png)
 
 在对话框中输入：帮我创建一个xxx技能。
 
-![image-20260307122654027](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307122655340.png)
+![image-20260307122654027](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307122655340.png)
 
 然后它就会**自动调用**Skills-creator创建你所需要的Skills，期间你只需要授权创建一下目录，最后审查接受文件即可。
 
@@ -442,7 +442,7 @@ RAE 支持在设置页面可以快速创建一个 Skill
 
 接下来在技能上点击刷新按钮后，会看到刚刚创建的技能就加载进来了。
 
-![image-20260307122859730](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307122900683.png)
+![image-20260307122859730](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307122900683.png)
 
 接下来我们在对话框进行对话时，涉及用到这个Skills时，Trae则会进行调用我们自己创建的Skill了。
 
@@ -479,15 +479,15 @@ skills目录下有各种各样的skills，每个文件夹都对应一个**skill�
 | **theme-factory**        | 提供 10 种预设主题或动态生成自定义主题，为各类制品（如幻灯片、文档）提供样式。 | 适用于需要对产出物进行专业视觉风格化的场景。                 |
 | **webapp-testing**       | 使用 Playwright 与本地 Web 应用进行交互和测试，支持验证前端功能、调试 UI 行为和捕获浏览器日志。 | 适用于 webapp AI 自动化测试场景                              |
 
-![image-20260307123156808](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307123158029.png)
+![image-20260307123156808](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307123158029.png)
 
 将自己需要的技能进行打包成zip压缩包，然后上传到Trae上传技能区域。
 
-![image-20260307123233000](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307123234426.png)
+![image-20260307123233000](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307123234426.png)
 
 上传后，trae能自动解析识别并填充技能名称、描述、指令等信息，点击确认按钮，技能就创建好了。
 
-![image-20260307123256372](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307123257348.png)
+![image-20260307123256372](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307123257348.png)
 
 在技能列表刷新，可以看到刚刚上传的技能。
 
@@ -497,7 +497,7 @@ skills目录下有各种各样的skills，每个文件夹都对应一个**skill�
 
 在trae中使用Skills也非常简单，我们只需在对话框中用日常语言说明你的需求就行。
 
-![image-20260307123407433](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307123408394.png)
+![image-20260307123407433](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307123408394.png)
 
 可以看到它会自动调用了前面创建的ppt生成技能进行生成PPT。
 
@@ -511,7 +511,7 @@ skills目录下有各种各样的skills，每个文件夹都对应一个**skill�
 
 系统会自动分析你的需求，加载技能文档，还会一步步指导你完成任务！
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307124049692.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307124049692.jpeg)
 
 ### 9.5 进阶：创建多角色skills
 
@@ -535,21 +535,21 @@ skills目录下有各种各样的skills，每个文件夹都对应一个**skill�
 
 #### 工作流程
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307124223473.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307124223473.jpeg)
 
 按照上述的表格与流程我们就可以大致明确我们需要的 Skills 该如何实现了。
 
 - 本次只作为一个例子大家可以参考上面创建 Skill 的教程自己完成一下这个多角色 Skills 的创建和调试，当然正如上面所述好的 Skill 需要在实践中逐渐优化并通过场景调用不断进行优化的。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307124253295.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307124253295.jpeg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307124256144.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307124256144.jpeg)
 
 **飞书文档使用 Skill**
 
 飞书文档的格式是 markdown 的超集，**我们 Skill 的目的则是教会 Agent 飞书文档的语法**，便于 Agent 写出符合格式的 md 文件。并通过约束 Agent 行为，**充分利用飞书文档的评论的读写完成多人协作审阅的过程**，用户通过在飞书文档评论完成相关建议的提出，Agent 重新阅读文档和评论，根据建议进一步优化文档，**实现文档协作工作流。**
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307124301099.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307124301099.jpeg)
 
 **Spec Coding Skill**
 
@@ -557,9 +557,9 @@ skills目录下有各种各样的skills，每个文件夹都对应一个**skill�
 
 如此我们就能快速搭建一个规格编码工作流程，完成基础开发。当然也可以参考上面的逻辑，用技能来重新复刻社区里的规格编码实践（如 SpecKit、OpenSpec 等）。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307124305862.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307124305862.jpeg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260307124348985.jpeg)
+![img](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260307124348985.jpeg)
 
 上述场景提到了两种不同风格的 Skill（角色型，工具型），利用**Skill 的动态加载机制**（取代固定规则的一次性加载方式），完成了复杂场景下的任务分解；通过**不同角色技能的分工协作**（避免 Agent 什么都做导致执行混乱）；尝试借助**飞书文档形成协作闭环**（打通人机交互的最后一步），有效解决了 Agent “不听话、执行乱、工具少” 的问题，让 AI 从 “对话助手” 真正转变为 “可信赖的实干家”，实现从需求提出到代码产出的高效、精准、协作式交付。
 
@@ -601,17 +601,17 @@ On Window system:
 }
 ```
 
-![image-20260210161622175](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210161623372.png)
+![image-20260210161622175](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210161623372.png)
 
 3. 需要使用 【Builder with MCP】 就会自动关联 MCP 服务 
 
-![image-20260210161730267](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210161731359.png)
+![image-20260210161730267](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210161731359.png)
 
-![image-20260210161904233](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210161905364.png)
+![image-20260210161904233](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210161905364.png)
 
 sales_data.md 中是表格数据：
 
-![image-20260210162014814](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210162015974.png)
+![image-20260210162014814](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210162015974.png)
 
 ```
 #File:sales_data.md 请帮我只做2023年各类商品销售数据对比的柱状图
@@ -621,11 +621,11 @@ sales_data.md 中是表格数据：
 
 扩展：
 
-![image-20260210162331171](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210162332397.png)
+![image-20260210162331171](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210162332397.png)
 
 2025热词.md
 
-![image-20260210162450312](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210162451586.png)
+![image-20260210162450312](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210162451586.png)
 
 
 
@@ -649,7 +649,7 @@ sales_data.md 中是表格数据：
 - 代码结构清晰，包含适当注释，便于理解和维护
 ```
 
-![image-20260210162855521](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210162857182.png)
+![image-20260210162855521](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210162857182.png)
 
 
 
@@ -657,7 +657,7 @@ sales_data.md 中是表格数据：
 
 ### 10.3 案例3：坦克大战小游戏
 
-![image-20260210163410978](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210163412055.png)
+![image-20260210163410978](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210163412055.png)
 
 优化后的提示词：
 
@@ -744,15 +744,15 @@ Figma 是一款基于云端的界面设计和协作工具，主要用于用户�
 
 第三步：Trae 中添加 Figma MCP，需要填入 `token` 才能添加成功。
 
-![image-20260210170224013](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210170225375.png)
+![image-20260210170224013](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210170225375.png)
 
-![image-20260210171225666](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210171226823.png)
+![image-20260210171225666](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210171226823.png)
 
 第四步：在 Figma 中找到要生成的页面设计风格（也可以自己创建对应的风格 或 导入 UI 设计），打开页面风格详情→`复制链接地址`（Copy link to selection）
 
-![image-20260210171307247](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210171156609.jpg)
+![image-20260210171307247](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210171156609.jpg)
 
-![image-20260210171307248](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210171308409.png)
+![image-20260210171307248](https://janycode.github.io/img/posts/Trae-IDE-SOLO浅尝/20260210171308409.png)
 
 
 

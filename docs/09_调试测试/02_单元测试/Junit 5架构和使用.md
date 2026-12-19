@@ -10,7 +10,7 @@ categories:
 - 02_单元测试
 ---
 
-![image-20220226112743888](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220226112744.png)
+![image-20220226112743888](https://janycode.github.io/img/posts/Junit-5架构和使用/20220226112744.png)
 
 参考资料:
 
@@ -79,7 +79,7 @@ JUnit Vintage 本身由两个模块组成：
 - junit：junit 是用于 JUnit 3 和 JUnit 4 的 API。
 - junit-vintage-engine：是在 JUnit Platform 上运行 JUnit 3 和 JUnit 4 测试的测试引擎。
 
-![JUnit](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151246.jpg)
+![JUnit](https://janycode.github.io/img/posts/Junit-5架构和使用/20230316151246.jpg)
 
 
 

@@ -13,7 +13,7 @@ categories:
 - 06_Node.js
 ---
 
-![image-20260113102144733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113102145988.png)
+![image-20260113102144733](https://janycode.github.io/img/posts/Node.js-WebSocket通信/20260113102145988.png)
 
 参考：
 
@@ -173,7 +173,7 @@ app.listen(3000)
 
 #### 简易效果
 
-![image-20260119120111670](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260119120113242.png)
+![image-20260119120111670](https://janycode.github.io/img/posts/Node.js-WebSocket通信/20260119120113242.png)
 
 #### 实现
 

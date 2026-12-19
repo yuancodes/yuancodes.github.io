@@ -10,7 +10,7 @@ categories:
 - 10_小程序
 ---
 
-![image-20260201221415938](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202194534866.png)
+![image-20260201221415938](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202194534866.png)
 
 参考：
 
@@ -29,13 +29,13 @@ categories:
 | 安卓             | V8             | chromium定制内核 |
 | 小程序开发者工具 | NWJS           | Chrome WebView   |
 
-![image-20260202110625791](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202110627517.png)
+![image-20260202110625791](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202110627517.png)
 
 ### 1.2 官方小程序功能体验
 
 可以查看到微信小程序所有的功能。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202110734472.jpg)
+![img](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202110734472.jpg)
 
 
 
@@ -49,15 +49,15 @@ categories:
    - 默认 `JS Skyline 模板`是微信小程序的「新一代性能版模板」，在兼容原有开发体验的前提下，实现了渲染性能的跨越式提升，是目前微信小程序开发的**主流推荐选择**。
    - 本文示例以 `JS 基础模版` 为准。
 
-![image-20260202112210691](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202112212090.png)
+![image-20260202112210691](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202112212090.png)
 
 6. 点击创建
 7. 多人开发设置：【**管理**】-【**成员管理**】添加项目成员（多人开发）、体验成员（测试人员）
 8. 预览、上传，小程序后台：【**管理**】-【**版本管理**】查看开发版本上传情况，按需 **选为体验版本** 或 **提交审核**（上线）
 
-![image-20260202113121682](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202113123168.png)
+![image-20260202113121682](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202113123168.png)
 
-![image-20260202113517796](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202113519562.png)
+![image-20260202113517796](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202113519562.png)
 
 ### 1.4 快捷键映射
 
@@ -109,7 +109,7 @@ categories:
 }
 ```
 
-![image-20260202124900084](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202124901107.png)
+![image-20260202124900084](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202124901107.png)
 
 ### 2.2 window
 
@@ -130,7 +130,7 @@ categories:
 }
 ```
 
-![image-20260202124942244](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202124943411.png)
+![image-20260202124942244](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202124943411.png)
 
 ### 2.3 tabbar
 
@@ -160,7 +160,7 @@ categories:
 }
 ```
 
-![image-20260202125411320](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202125412211.png)
+![image-20260202125411320](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202125412211.png)
 
 
 
@@ -241,7 +241,7 @@ Page({
 })
 ```
 
-![image-20260202170450838](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202170452155.png)
+![image-20260202170450838](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202170452155.png)
 
 
 
@@ -490,7 +490,7 @@ Page({
 })
 ```
 
-![image-20260202182134064](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202182135613.png)
+![image-20260202182134064](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202182135613.png)
 
 ### eg：高亮切换 - evt.currentTarget
 
@@ -649,9 +649,9 @@ module.exports = goodFilter
 >
 > 只能在微信开发工具中看到，无法手机预览 和 上线查看到。
 >
-> ![image-20260202201051152](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202201052479.png)
+> ![image-20260202201051152](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202201052479.png)
 >
-> ![image-20260202201204851](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202201206233.png)
+> ![image-20260202201204851](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202201206233.png)
 >
 > 方式二：`用于上线`
 >
@@ -659,7 +659,7 @@ module.exports = goodFilter
 >
 > 配置生效：检查项目配置中的合法域名、并重新编译项目。
 >
-> ![image-20260202193018479](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202193019882.png)
+> ![image-20260202193018479](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202193019882.png)
 
 
 
@@ -703,7 +703,7 @@ Page({
 })
 ```
 
-![image-20260202194941693](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202194943007.png)
+![image-20260202194941693](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202194943007.png)
 
 ## 8. 组件
 
@@ -766,7 +766,7 @@ Page({
 })
 ```
 
-![image-20260202200605637](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202200607104.png)
+![image-20260202200605637](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202200607104.png)
 
 ### 8.2 swiper
 
@@ -774,7 +774,7 @@ Page({
 
 `swiper` 滑块视图容器(轮播图)。其中只可放置[swiper-item](https://developers.weixin.qq.com/miniprogram/dev/component/swiper-item.html)组件，否则会导致未定义的行为。
 
-> ![image-20260202202624168](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202202625698.png)
+> ![image-20260202202624168](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202202625698.png)
 >
 > swiper 组件会有默认的 `150px 固定高度`，需要单独给 swiper 进行高度 rpx 值。
 >
@@ -823,7 +823,7 @@ Page({
 })
 ```
 
-![image-20260202203045142](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202203046342.png)
+![image-20260202203045142](https://janycode.github.io/img/posts/wechat微信小程序基础/20260202203046342.png)
 
 ### 8.3 scroll-view
 
@@ -930,7 +930,7 @@ app.json
 }
 ```
 
-![image-20260203163530441](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203163531985.png)
+![image-20260203163530441](https://janycode.github.io/img/posts/wechat微信小程序基础/20260203163531985.png)
 
 下拉刷新触发事件：都需要在具体的 page.js 中处理 `onPullDownRefresh()` 下拉逻辑。
 
@@ -1048,7 +1048,7 @@ Page({
 })
 ```
 
-![image-20260203102352328](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203102353919.png)
+![image-20260203102352328](https://janycode.github.io/img/posts/wechat微信小程序基础/20260203102353919.png)
 
 
 
@@ -1132,7 +1132,7 @@ Component({                     // 注册一个组件
 <navbar></navbar>
 ```
 
-![image-20260203104730120](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203104731270.png)
+![image-20260203104730120](https://janycode.github.io/img/posts/wechat微信小程序基础/20260203104731270.png)
 
 
 
@@ -1237,7 +1237,7 @@ Component({
 
 效果：当前是滑动 swiper 可以从父传子，给到 navbar 同步 current 索引值，高亮 navbar（但是点击 navbar 去切换 swiper 需要子传父）。
 
-![image-20260203111230836](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203111232050.png)
+![image-20260203111230836](https://janycode.github.io/img/posts/wechat微信小程序基础/20260203111232050.png)
 
 
 
@@ -1322,7 +1322,7 @@ Component({
 
 效果：当前滑动 swiper 可以从父传子，给到 navbar 同步 current 索引值，高亮 navbar。而且点击 navbar 也可以同步切换 swiper 内容。
 
-![image-20260203111230836](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203111232050.png)
+![image-20260203111230836](https://janycode.github.io/img/posts/wechat微信小程序基础/20260203111232050.png)
 
 
 
@@ -1386,7 +1386,7 @@ Page({
 }
 ```
 
-![image-20260203115548746](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203115550260.png)
+![image-20260203115548746](https://janycode.github.io/img/posts/wechat微信小程序基础/20260203115550260.png)
 
 #### 生命周期-自定义组件
 

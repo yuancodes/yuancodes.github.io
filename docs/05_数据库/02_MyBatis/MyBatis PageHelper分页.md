@@ -12,7 +12,7 @@ categories:
 
 
 
-![001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/001.png)
+![001](https://janycode.github.io/img/posts/MyBatis-PageHelper分页/001.png)
 
 
 
@@ -87,7 +87,7 @@ public void testPagehelper(){
 }
 ```
 
-![image-20200618084555457](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200618084557.png)
+![image-20200618084555457](https://janycode.github.io/img/posts/MyBatis-PageHelper分页/20200618084557.png)
 
 
 
@@ -97,7 +97,7 @@ PageInfo对象中包含了分页操作中的所有相关数据。
 
 |                        PageInfo结构图                        |
 | :----------------------------------------------------------: |
-| ![image-20200116145234073](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/注入.jpg) |
+| ![image-20200116145234073](https://janycode.github.io/img/posts/MyBatis-PageHelper分页/注入.jpg) |
 
 
 
@@ -130,7 +130,7 @@ public void testPageHelper() throws Exception {
 }
 ```
 
-![image-20200615164841158](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200615164841158.png)
+![image-20200615164841158](https://janycode.github.io/img/posts/MyBatis-PageHelper分页/image-20200615164841158.png)
 
 
 
@@ -359,5 +359,5 @@ public void testPageHelper() throws Exception {
 
 #### 5. 测试
 
-![image-20200629002053456](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200629002054.png)
+![image-20200629002053456](https://janycode.github.io/img/posts/MyBatis-PageHelper分页/20200629002054.png)
 

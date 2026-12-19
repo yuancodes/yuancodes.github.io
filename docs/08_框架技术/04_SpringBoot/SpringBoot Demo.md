@@ -15,7 +15,7 @@ categories:
 
 
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-Demo/20200708160946.png)
 
 参考资料1：https://www.springcloud.cc/spring-boot.html
 
@@ -61,13 +61,13 @@ Spring Boot 的自动配置是一个运行时（应用程序启动时）的过�
 
 **网站创建地址：https://start.spring.io/**
 
- ![image-20200708225318607](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708225319.png)
+ ![image-20200708225318607](https://janycode.github.io/img/posts/SpringBoot-Demo/20200708225319.png)
 
-![image-20200708225711351](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708225712.png)
+![image-20200708225711351](https://janycode.github.io/img/posts/SpringBoot-Demo/20200708225712.png)
 
-![image-20200708225754561](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708225755.png)
+![image-20200708225754561](https://janycode.github.io/img/posts/SpringBoot-Demo/20200708225755.png)
 
-![image-20200708225830246](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708225831.png)
+![image-20200708225830246](https://janycode.github.io/img/posts/SpringBoot-Demo/20200708225831.png)
 
 项目创建完成！
 
@@ -98,7 +98,7 @@ Spring Boot 的自动配置是一个运行时（应用程序启动时）的过�
 
 运行配置类 `DemoApplication`，看到如下页面，表示启动成功！
 
-![image-20200708230009770](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708230011.png)
+![image-20200708230009770](https://janycode.github.io/img/posts/SpringBoot-Demo/20200708230011.png)
 
 手动编写 Controller 进行进一步测试：
 
@@ -136,11 +136,11 @@ success
 
 然后配置自动编译
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708165042.png)
+![img](https://janycode.github.io/img/posts/SpringBoot-Demo/20200708165042.png)
 
 最后 `Shift+Ctrl+Alt+/` 选择`Registry...`（选完之后再次查看一下是否勾选上 running）
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708165052.png)
+![img](https://janycode.github.io/img/posts/SpringBoot-Demo/20200708165052.png)
 
 再次重新运行一次配置类即可！`每次修改工程中任何一处，等待 5s 即可自动编译。`
 

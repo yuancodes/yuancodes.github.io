@@ -11,7 +11,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React企业级应用框架选型/20260128100650181.png)
 
 ### 一、主流 React 前后端一体企业级框架（按落地度排序）
 

@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20200721101643278](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721101644.png)
+![image-20200721101643278](https://janycode.github.io/img/posts/RabbitMQ-高级教程/20200721101644.png)
 
 # 1. MQ 的相关概念
 
@@ -29,19 +29,19 @@ MQ(message queue)，从字面意思上看，本质是个队列，**FIFO 先入�
 
 举个例子，如果订单系统最多能处理一万次订单，这个处理能力应付正常时段的下单时绰绰有余，正常时段我们下单一秒后就能返回结果。但是在高峰期，如果有两万次下单操作系统是处理不了的，只能限制订单超过一万后不允许用户下单。使用消息队列做缓冲，我们可以取消这个限制，把一秒内下的订单分散成一段时间来处理，这时有些用户可能在下单十几秒后才能收到下单成功的操作，但是比不能下单的体验要好。
 
-![image-20211230172619942](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172619942.png)
+![image-20211230172619942](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172619942.png)
 
 ### 1.2.2 应用解耦
 
 以电商应用为例，应用中有订单系统、库存系统、物流系统、支付系统。用户创建订单后，如果耦合调用库存系统、物流系统、支付系统，任何一个子系统出了故障，都会造成下单操作异常。当转变成基于消息队列的方后，系统间调用的问题会减少很多，比如物流系统因为发生故障，需要几分钟来修复。在这几分钟的时间里，物流系统要处理的内存被缓存在消息队列中，用户的下单操作可以正常完成。当物流系统恢复后，继续处理订单信息即可，中单用户感受不到物流系统的故障，提升系统的可用性。
 
-![image-20211230172643280](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172643280.png)
+![image-20211230172643280](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172643280.png)
 
 ### 1.2.3 异步处理
 
 有些服务间调用是异步的，例如 A 调用 B，B 需要花费很长时间执行，但是 A 需要知道 B 什么时候可以执行完，以前一般有两种方式，A 过一段时间去调用 B 的查询 api 查询。或者 A 提供一个 callback api， B 执行完之后调用 api 通知 A 服务。这两种方式都不是很优雅，使用消息总线，可以很方便解决这个问题，A 调用 B 服务后，只需要监听 B 处理完成的消息，当 B 处理完成后，会发送一条消息给 MQ，MQ 会将此消息转发给 A 服务。这样 A 服务既不用循环调用 B 的查询 api，也不用提供 callback api。同样 B 服务也不用做这些操作。A 服务还能及时的得到异步处理成功的消息。
 
-![image-20211230172653752](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172653752.png)
+![image-20211230172653752](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172653752.png)
 
 ### 1.2.4 广播
 
@@ -107,7 +107,7 @@ Kafka 主要特点是基于 Pull 的模式来处理消息消费，追求高吞�
 
 RabbitMQ 是一个消息中间件：它接受并转发消息。你可以把它当做一个快递站点，当你要发送一个包时，你把你的包裹放到快递站，快递员最终会把你的快递送到收件人那里，按照这种逻辑 RabbitMQ 是 一个快递站，一个快递员帮你传递快件。RabbitMQ 与快递站的主要区别在于，它不处理快件而是接收， 存储和转发消息数据。
 
-![image-20211230172733814](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172733814.png)
+![image-20211230172733814](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172733814.png)
 
 **（AMQP 0-9-1 模型）**
 
@@ -131,7 +131,7 @@ RabbitMQ 是一个消息中间件：它接受并转发消息。你可以把它�
 
 ## 2.3 各个名词介绍 
 
-![image-20211230172747783](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172747783.png)
+![image-20211230172747783](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172747783.png)
 
 **Broker：**接收和分发消息的应用，RabbitMQ Server 就是 Message Broker。 
 
@@ -178,13 +178,13 @@ RabbitMQ 是一个消息中间件：它接受并转发消息。你可以把它�
 
 将消息中的Routing key与该Exchange关联的所有Binding中的Routing key进行比较，**如果相等**，则发送到该Binding对应的Queue中。
 
-![image-20211230172801166](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172801166.png)
+![image-20211230172801166](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172801166.png)
 
 ### 2.4.2 Topic Exchange
 
 将消息中的Routing key与该Exchange关联的所有Binding中的Routing key进行对比，**如果匹配上了**，则发送到该Binding对应的Queue中。
 
-![image-20211230172811483](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172811483.png)
+![image-20211230172811483](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172811483.png)
 
 #### topic要求
 
@@ -207,7 +207,7 @@ RabbitMQ 是一个消息中间件：它接受并转发消息。你可以把它�
 
 直接将消息转发到所有binding的对应queue中，这种exchange在路由转发的时候，**忽略Routing key**。
 
-![image-20211230172824713](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172824713.png)
+![image-20211230172824713](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172824713.png)
 
 ### 2.4.4 Headers Exchange
 
@@ -217,27 +217,27 @@ RabbitMQ 是一个消息中间件：它接受并转发消息。你可以把它�
 
 **简单模式**
 
-![image-20211230172833658](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172833658.png)
+![image-20211230172833658](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172833658.png)
 
 **工作模式**
 
-![image-20211230172845711](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172845711.png)
+![image-20211230172845711](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172845711.png)
 
 **发布订阅模式**
 
-![image-20211230172957861](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230172957861.png)
+![image-20211230172957861](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230172957861.png)
 
 **路由模式**
 
-![image-20211230173014717](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230173014717.png)
+![image-20211230173014717](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230173014717.png)
 
 **主题模式**
 
-![image-20211230173025614](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230173025614.png)
+![image-20211230173025614](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230173025614.png)
 
 **RPC模式**
 
-![image-20211230173036138](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230173036138.png)
+![image-20211230173036138](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230173036138.png)
 
 ------
 
@@ -245,7 +245,7 @@ RabbitMQ 是一个消息中间件：它接受并转发消息。你可以把它�
 
 binding 其实是 **exchange 和 queue 之间的桥梁**，它告诉我们 exchange 和那个 queue 进行了绑定关系。如果要指示交换机“E”将消息路由给队列“Q”，那么“Q”就需要与“E”进行绑定。绑定操作需要定义一个可选的路由键（routing key）属性给某些类型的交换机。路由键的意义在于从发送给交换机的众多消息中选择出某些消息，将其路由给绑定的队列。
 
-![image-20211230173046913](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230173046913.png)
+![image-20211230173046913](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230173046913.png)
 
 如果AMQP的消息无法路由到队列（例如，发送到的交换机没有绑定队列），消息会被就地销毁或者返还给发布者。如何处理取决于发布者设置的消息属性。
 
@@ -486,7 +486,7 @@ propsBuilder.deliveryMode(durable ? 2 : 1);
 
 #### 设置死信队列
 
-![image-20211230173628371](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230173628371.png)
+![image-20211230173628371](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230173628371.png)
 
 ```java
 //声明死信和普通交换机 类型为 direct
@@ -556,7 +556,7 @@ channel.queueDeclare(queue_name, queue_durable, false, false, args);
 
 #### 内存开销对比
 
-![image-20211230173648687](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230173648687.png)
+![image-20211230173648687](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230173648687.png)
 
 在发送 1 百万条消息，每条消息大概占 1KB 的情况下，普通队列占用内存是 1.2GB，而惰性队列仅仅占用 1.5MB。
 
@@ -984,29 +984,29 @@ class ConsumerWorker extends Worker {
 
 ### 3.7.1 添加配置文件
 
-![image-20211230173928711](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230173928711.png)
+![image-20211230173928711](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230173928711.png)
 
 ### 3.7.2 注册bean
 
-![image-20211230173958940](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230173958940.png)
+![image-20211230173958940](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230173958940.png)
 
 ### 3.7.3 绑定订阅关系
 
-![image-20211230174013729](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230174013729.png)
+![image-20211230174013729](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230174013729.png)
 
 ### 3.7.4 发布消息
 
 - **及时发布**
 
-![image-20211230174030274](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230174030274.png)
+![image-20211230174030274](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230174030274.png)
 
-![image-20211230174056057](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230174056057.png)
+![image-20211230174056057](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230174056057.png)
 
 - **延时发布**
 
-![image-20211230174112828](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230174112828.png)
+![image-20211230174112828](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230174112828.png)
 
-![image-20211230174131123](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230174131123.png)
+![image-20211230174131123](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230174131123.png)
 
 **注意：**
 
@@ -1018,7 +1018,7 @@ class ConsumerWorker extends Worker {
 
 ### 3.7.5 订阅消费消息
 
-![image-20211230174156402](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211230174156402.png)
+![image-20211230174156402](https://janycode.github.io/img/posts/RabbitMQ-高级教程/image-20211230174156402.png)
 
 # 4. Q&A
 

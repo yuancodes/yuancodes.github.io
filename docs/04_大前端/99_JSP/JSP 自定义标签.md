@@ -117,7 +117,7 @@ newc 是自定义的名字。
 </html>
 ```
 
-![image-20200629160926042](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200629160927.png)
+![image-20200629160926042](https://janycode.github.io/img/posts/JSP-自定义标签/20200629160927.png)
 
 
 

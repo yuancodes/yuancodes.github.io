@@ -83,7 +83,7 @@ list.stream().filter(s -> s.startsWith("a")).sorted().limit(3)
 
 事实上 Stream 只是一个接口，并没有操作的缺省实现。最主要的实现是`ReferencePipeline`，而 `ReferencePipeline` 继承自`AbstractPipeline` ，`AbstractPipeline` 实现了 BaseStream 接口并实现了它的方法。但 `ReferencePipeline` 仍然是一个抽象类，因为它并没有实现所有的抽象方法，比如 `AbstractPipeline` 中的 `opWrapSink`。`ReferencePipeline`内部定义了三个静态内部类，分别是：`Head, StatelessOp, StatefulOp`，但只有 Head 不再是抽象类。
 
-![image-20230530211937664](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530211939.png)
+![image-20230530211937664](https://janycode.github.io/img/posts/Stream实现原理分析/20230530211939.png)
 
 流水线的结构有点像双向链表，节点之间通过引用连接。节点可以分为三类，控制数据输入的节点、操作数据的中间节点和控制数据输出的节点。
 
@@ -160,7 +160,7 @@ public final Stream<P_OUT> filter(Predicate<? super P_OUT> predicate) {
 >
 > 所以各个节点组成了一个双向链表的结构。
 
-![image-20230530212447616](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530212449.png)
+![image-20230530212447616](https://janycode.github.io/img/posts/Stream实现原理分析/20230530212449.png)
 
 
 
@@ -219,7 +219,7 @@ public <P_IN> R evaluateSequential(PipelineHelper<T> helper, Spliterator<P_IN> s
 
 所以这个 for 循环是从最后一个节点开始，到第二个节点结束。每一次循环都是将上一节点的 `combinedFlags` 和当前的 Sink 包起来生成一个新的 Sink 。这和前面拼接各个操作很类似，只不过拼接的是 Sink 的实现类的实例，方向相反。
 
-![image-20230530212535434](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530212536.png)
+![image-20230530212535434](https://janycode.github.io/img/posts/Stream实现原理分析/20230530212536.png)
 
 > (Head.combinedFlags, (StatelessOp.combinedFlags, (StatefulOp.combinedFlags,(StatefulOp.combinedFlags ,TerminalOp.sink)))
 
@@ -264,7 +264,7 @@ final <P_IN> void copyInto(Sink<P_IN> wrappedSink, Spliterator<P_IN> spliterator
 
 > 突然想到宋丹丹老师的要把大象放冰箱要几步?
 
-![image-20230530212841146](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530212842.png)
+![image-20230530212841146](https://janycode.github.io/img/posts/Stream实现原理分析/20230530212842.png)
 
 > 注：图中蓝色线表示数据实际的处理流程。
 

@@ -9,7 +9,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React组件状态与属性/20260128100650181.png)
 
 参考：
 
@@ -678,7 +678,7 @@ input {
 
 效果：
 
-![image-20260121185119940](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260121185121273.png)
+![image-20260121185119940](https://janycode.github.io/img/posts/React组件状态与属性/20260121185121273.png)
 
 ### 案例：better-scroll 平滑滚动
 

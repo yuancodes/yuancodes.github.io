@@ -9,7 +9,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React-Hooks/20260128100650181.png)
 
 参考：
 
@@ -364,7 +364,7 @@ export default App;
 
 效果：
 
-![image-20260123090746539](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260123090747882.png)
+![image-20260123090746539](https://janycode.github.io/img/posts/React-Hooks/20260123090747882.png)
 
 > 不要对 Dependencies 撒谎, 如果你明明使用了某个变量，却没有申明在依赖中，你等于向 React 撒了谎，后果就是，当依赖的变量改变时，useEffect 也不会再次执行, eslint会报警告。
 >
@@ -622,7 +622,7 @@ export default function Cinema() {
 
 效果：
 
-![chrome-capture-2026-01-23](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260123094627395.gif)
+![chrome-capture-2026-01-23](https://janycode.github.io/img/posts/React-Hooks/20260123094627395.gif)
 
 
 
@@ -827,7 +827,7 @@ function FilmDetail() {
 
 效果：
 
-![chrome-capture-2026-01-22](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122120047193.gif)
+![chrome-capture-2026-01-22](https://janycode.github.io/img/posts/React-Hooks/20260122120047193.gif)
 
 
 
@@ -1016,7 +1016,7 @@ function FilmDetail() {
 
 效果：
 
-![chrome-capture-2026-01-22](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122120047193.gif)
+![chrome-capture-2026-01-22](https://janycode.github.io/img/posts/React-Hooks/20260122120047193.gif)
 
 
 
@@ -1096,7 +1096,7 @@ export default function Cinema() {
 
 效果：
 
-![chrome-capture-2026-01-23](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260123094627395.gif)
+![chrome-capture-2026-01-23](https://janycode.github.io/img/posts/React-Hooks/20260123094627395.gif)
 
 
 

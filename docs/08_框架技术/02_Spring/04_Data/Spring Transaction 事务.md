@@ -13,7 +13,7 @@ categories:
 
 
 
-![LOGO](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200617144911.png)
+![LOGO](https://janycode.github.io/img/posts/Spring-Transaction-事务/20200617144911.png)
 
 
 
@@ -80,11 +80,11 @@ categories:
 
 一般，存在两种类型的丢失更新，对于一个事务回滚另外一个事务提交而引发的数据不一致的情况称为第一类丢失更新。如：
 
-![image-20210218092218568](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218092219.png)
+![image-20210218092218568](https://janycode.github.io/img/posts/Spring-Transaction-事务/20210218092219.png)
 
 目前大部分数据库已经克服了第一类丢失更新的问题。如果多个事务并发提交，就会导致第二类丢失更新的情况：
 
-![image-20210218092234416](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218092235.png)
+![image-20210218092234416](https://janycode.github.io/img/posts/Spring-Transaction-事务/20210218092235.png)
 
 为了克服这类问题，数据库提出了事务之间的隔离级别。共有4类隔离级别：
 
@@ -92,17 +92,17 @@ categories:
 
 允许一个事务读取另外一个事务没有提交的数据，可能发生脏读场景。
 
-![image-20210218092250147](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218092251.png)
+![image-20210218092250147](https://janycode.github.io/img/posts/Spring-Transaction-事务/20210218092251.png)
 
 （2）读写提交
 
 指一个事务只能读取另外一个事务已经提交的数据，不能读取未提交的数据。
 
-![image-20210218092305424](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218092306.png)
+![image-20210218092305424](https://janycode.github.io/img/posts/Spring-Transaction-事务/20210218092306.png)
 
 但是读写提交也会产生下面问题（不可重复读）：
 
-![image-20210218092324953](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218092326.png)
+![image-20210218092324953](https://janycode.github.io/img/posts/Spring-Transaction-事务/20210218092326.png)
 
 为了克服这个不足，数据库的隔离级别还提出了可重复度的隔离级别，能够消除不可重复度问题。
 
@@ -110,7 +110,7 @@ categories:
 
 目标是克服读写提交中出现的不可重复读现象：
 
-![image-20210218092339271](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218092340.png)
+![image-20210218092339271](https://janycode.github.io/img/posts/Spring-Transaction-事务/20210218092340.png)
 
 （4）串行化
 

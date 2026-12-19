@@ -11,7 +11,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260128100650181.png)
 
 参考：
 
@@ -29,7 +29,7 @@ dva 首先是一个基于 redux 和 redux saga 的数据流方案（可以理解
 
 数据流图：
 
-![image-20260128140710609](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128140712476.png)
+![image-20260128140710609](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260128140712476.png)
 
 
 
@@ -53,7 +53,7 @@ dva 首先是一个基于 redux 和 redux saga 的数据流方案（可以理解
 
 #### 目录结构
 
-![image-20260129100509939](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129100511156.png)
+![image-20260129100509939](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260129100511156.png)
 
 #### 核心应用
 
@@ -204,7 +204,7 @@ export default connect((state) => {
 
 开箱即用，省去了搭框架的时间。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128175608413.png)
+![img](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260128175608413.png)
 
 
 
@@ -242,7 +242,7 @@ export default connect((state) => {
 
 目录：
 
-![image-20260128203415151](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128203416411.png)
+![image-20260128203415151](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260128203416411.png)
 
 
 
@@ -267,7 +267,7 @@ https://github.com/janycode/react-umi3-demo/commit/2fa98ef7d8a40dee0c02b5f72baec
 
 基础路由：
 
-![image-20260128182439005](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128182440329.png)
+![image-20260128182439005](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260128182440329.png)
 
 浏览器访问(`组件首字母大写、访问时 url 中使用纯小写`)： - 注意**index.tsx 首页需要为纯小写**。
 
@@ -277,7 +277,7 @@ http://localhost:8000/cinema
 
 http://localhost:8000/center
 
-![image-20260128182359587](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128182401188.png)
+![image-20260128182359587](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260128182401188.png)
 
 
 
@@ -303,7 +303,7 @@ export default function index() {
 
 `如果不好用，就重启一下。`
 
-![image-20260128203611936](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128203613090.png)
+![image-20260128203611936](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260128203613090.png)
 
 src/pages/film/_layout.tsx
 
@@ -364,7 +364,7 @@ http://localhost:8000/#/film/comingsoon
 
 #### 动态路由
 
-![image-20260128203850686](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128203851755.png)
+![image-20260128203850686](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260128203851755.png)
 
 src/pages/detail/[filmId].tsx
 
@@ -449,7 +449,7 @@ export default function Auth(props: any) {
 
 #### 声明式导航
 
-![image-20260128204355184](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128204356475.png)
+![image-20260128204355184](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260128204356475.png)
 
 src/layouts/index.tsx
 
@@ -724,7 +724,7 @@ export default function City(props: any) {
 
 效果：
 
-![image-20260128205413804](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128205415016.png)
+![image-20260128205413804](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260128205415016.png)
 
 
 
@@ -1002,5 +1002,5 @@ export default connect(MapStateToProps)(Cinema);
 
 Umi默认开启了 Redux 插件，可以追踪到数据流：
 
-![image-20260129105516093](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129105517442.png)
+![image-20260129105516093](https://janycode.github.io/img/posts/React-Dva-Umi框架/20260129105517442.png)
 

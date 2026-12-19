@@ -13,7 +13,7 @@ categories:
 
 
 
-![LOGO](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200617144911.png)
+![LOGO](https://janycode.github.io/img/posts/Spring-IoC-DI/20200617144911.png)
 
 
 
@@ -104,7 +104,7 @@ Spring架构由诸多模块组成，可分类为
 
 |                        Spring架构组成                        |
 | :----------------------------------------------------------: |
-| ![001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200617144906.png) |
+| ![001](https://janycode.github.io/img/posts/Spring-IoC-DI/20200617144906.png) |
 
 **Spring 依赖**：
 
@@ -311,7 +311,7 @@ applicationContext.xml
         destroy-method="destroy"/>
 ```
 
-![image-20200617151447537](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200617151448.png)
+![image-20200617151447537](https://janycode.github.io/img/posts/Spring-IoC-DI/20200617151448.png)
 
 
 
@@ -330,7 +330,7 @@ Dependency Injection(**`DI`**)，依赖注入：
 * 其他bean类型（在配置文件中或者注解配置过的bean）
 * 复杂类型/集合类型
 
-![Spring底层的IOC原理实现](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200619165717.bmp)
+![Spring底层的IOC原理实现](https://janycode.github.io/img/posts/Spring-IoC-DI/20200619165717.bmp)
 
 注入方式：
 
@@ -491,7 +491,7 @@ TestPojo.java
     * **@Resource** : 直接按照 bean 的 id 注入，等价于@Autowired+@Qualifier。它可以独立使用，name属性：用于指定bean的id，name必须书写（`如果该注解无法使用，则需要导入 javax.annotation-api 依赖`）
     * **@Value**：用于注入基本类型和String类型的数据
 
-![image-20200618100730140](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200618100731.png)
+![image-20200618100730140](https://janycode.github.io/img/posts/Spring-IoC-DI/20200618100731.png)
 
 > 注意：
 >

@@ -27,7 +27,7 @@ categories:
 实现接口：
 
 
-![image-20230603111614712](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230603111616.png)
+![image-20230603111614712](https://janycode.github.io/img/posts/ExecutorCompletionService的使用和实现/20230603111616.png)
 
 任务代码：
 

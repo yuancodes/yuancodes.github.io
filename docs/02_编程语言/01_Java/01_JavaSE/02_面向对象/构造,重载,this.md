@@ -91,7 +91,7 @@ class Dog {
 
 
 
-![image-20230316134936318](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134937.png)
+![image-20230316134936318](https://janycode.github.io/img/posts/构造-重载-this/20230316134937.png)
 
 
 

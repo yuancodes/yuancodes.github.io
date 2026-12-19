@@ -10,7 +10,7 @@ categories:
 - 08_AList
 ---
 
-![image-20230308130755019](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308130756.png)
+![image-20230308130755019](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308130756.png)
 
 参考资料：
 
@@ -22,7 +22,7 @@ RaiDrive: https://www.raidrive.com/
 >
 > 重点：`免费!`
 
-![image-20230308131007980](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308131008.png)
+![image-20230308131007980](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308131008.png)
 
 ## 1.安装AList
 
@@ -30,7 +30,7 @@ RaiDrive: https://www.raidrive.com/
 
 下载地址：https://github.com/alist-org/alist/releases
 
-![image-20230308131137406](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308131138.png)
+![image-20230308131137406](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308131138.png)
 
 
 
@@ -38,7 +38,7 @@ RaiDrive: https://www.raidrive.com/
 
 解压到指定目录，比如：`D:\Program Files (x86)\`
 
-![image-20230308131238926](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308131240.png)
+![image-20230308131238926](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308131240.png)
 
 
 
@@ -50,11 +50,11 @@ RaiDrive: https://www.raidrive.com/
 alist.exe server
 ```
 
-![image-20230308131651642](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308131652.png)
+![image-20230308131651642](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308131652.png)
 
 > 可以加入环境变量中，任意路径可启动。
 
-![image-20230308131914660](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308131916.png)
+![image-20230308131914660](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308131916.png)
 
 账号：admin
 
@@ -66,7 +66,7 @@ alist.exe server
 
 使用 admin 和 密码 登录。
 
-![image-20230308132126742](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308132127.png)
+![image-20230308132126742](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308132127.png)
 
 
 
@@ -74,13 +74,13 @@ alist.exe server
 
 在 `管理`  - `个人资料` 修改密码，并重新登陆。
 
-![image-20230308132217414](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308132219.png)
+![image-20230308132217414](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308132219.png)
 
-![image-20230308132308325](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308132309.png)
+![image-20230308132308325](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308132309.png)
 
 > 如果忘记密码可以使用命令 `alist.exe admin` 查看修改后的密码是多少：
 >
-> ![image-20230308132645035](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308132646.png)
+> ![image-20230308132645035](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308132646.png)
 
 ### 1.6 开机自启
 
@@ -111,7 +111,7 @@ Wscript.quit
 1. 脚本不会创建的可以自行下载：[**脚本下载**](https://www.aliyundrive.com/s/DHPMhRtKUzY/folder/63e0961eae317bd4d4d945cda69dbb00f9837fb7)
 2. 脚本不会使用的可以看看视频：[**参考视频**](https://www.bilibili.com/video/BV1DG411s7j5?t=266.2)
 
-![image-20230308133748940](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308133750.png)
+![image-20230308133748940](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308133750.png)
 
 非常小的CPU和内存占用，完全放心开启自启动。
 
@@ -123,7 +123,7 @@ Wscript.quit
 
 AList管理后台中 `存储` - `添加` - `阿里云盘Open` ，挂载路径可以自定义，比如我写的 `/阿里云盘`。
 
-![image-20230308143752603](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308143753.png)
+![image-20230308143752603](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308143753.png)
 
 ### 2.2 阿里云刷新令牌
 
@@ -131,14 +131,14 @@ AList管理后台中 `存储` - `添加` - `阿里云盘Open` ，挂载路径可
 
 1. 从该地址点击 `Go to login` 跳转阿里云盘登陆
    https://alist.nn.ci/tool/aliyundrive/request.html
-   ![image-20230308144158115](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308144159.png)
+   ![image-20230308144158115](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308144159.png)
 2. 任一方式登陆即可，比如我使用扫码登陆，登录后会点击`允许`
-   ![image-20230308144502071](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308144503.png)
+   ![image-20230308144502071](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308144503.png)
 
 3. 页面会自动跳转到 refresh_token 展示页
-   ![image-20230308144634995](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308144636.png)
+   ![image-20230308144634995](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308144636.png)
 4. 复制 - 粘贴 到 Alist 后台
-   ![image-20230308144713798](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308144714.png)
+   ![image-20230308144713798](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308144714.png)
 
 
 
@@ -146,9 +146,9 @@ AList管理后台中 `存储` - `添加` - `阿里云盘Open` ，挂载路径可
 
 添加成功后的样子如下图，点击主页查看云盘文件。
 
-![image-20230308144857319](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308144858.png)
+![image-20230308144857319](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308144858.png)
 
-![image-20230308144953647](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308144954.png)
+![image-20230308144953647](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308144954.png)
 
 其他网盘方法类似，如出一辙，傻瓜式按步骤配置即可。
 
@@ -166,7 +166,7 @@ AList管理后台中 `存储` - `添加` - `阿里云盘Open` ，挂载路径可
 
 一路下一步，设置好安装路径即可。安装好启动如图：
 
-![image-20230308151555807](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308151556.png)
+![image-20230308151555807](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308151556.png)
 
 ### 3.2 设置
 
@@ -178,13 +178,13 @@ AList管理后台中 `存储` - `添加` - `阿里云盘Open` ，挂载路径可
 * 账户：admin
 * 密码：xxx(自己改过的密码)
 
-![image-20230308151754445](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308151755.png)
+![image-20230308151754445](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308151755.png)
 
 连接即可，打开后可以看到挂载的盘和盘里的内容：
 
-![image-20230308160245458](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308160246.png)
+![image-20230308160245458](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308160246.png)
 
-![image-20230308160321035](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230308160321.png)
+![image-20230308160321035](https://janycode.github.io/img/posts/AList搭建网盘挂载硬盘并挂载网络资源/20230308160321.png)
 
 
 

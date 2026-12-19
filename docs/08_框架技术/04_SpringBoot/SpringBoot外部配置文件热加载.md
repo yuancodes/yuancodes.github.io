@@ -2,7 +2,7 @@
 order: 20
 title: SpringBoot外部配置文件热加载
 date: 2024-05-27 14:53:26
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241024154522.png
+index_img: https://janycode.github.io/img/posts/SpringBoot外部配置文件热加载/20241024154522.png
 tags:
 - SpringBoot
 - 热加载
@@ -11,7 +11,7 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot外部配置文件热加载/20200708160946.png)
 
 
 

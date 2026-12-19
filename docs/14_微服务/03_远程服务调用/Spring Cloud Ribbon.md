@@ -14,7 +14,7 @@ categories:
 
 
 
-![image-20200729130824878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200729130826.png)
+![image-20200729130824878](https://janycode.github.io/img/posts/Spring-Cloud-Ribbon/20200729130826.png)
 
 GitHub地址：https://github.com/Netflix/ribbon
 
@@ -30,7 +30,7 @@ Ribbon，是一个客户端的`负载均衡`器，它提供对大量的HTTP和TC
 
 7 种负载均衡策略：
 
-![image-20200730212521771](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200730212522.png)
+![image-20200730212521771](https://janycode.github.io/img/posts/Spring-Cloud-Ribbon/20200730212522.png)
 
 
 

@@ -14,7 +14,7 @@ categories:
 
 
 
-![1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223170317.png)
+![1](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230223170317.png)
 
 ## 1、规范命名
 
@@ -96,7 +96,7 @@ try catch代码有时会干扰我们阅读核心的代码逻辑，这时就可�
 
 如下图是Eureka服务端源码中服务下线的实现中的一段代码。
 
-![image-20230224092223150](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224092224.png)
+![image-20230224092223150](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224092224.png)
 
 整个方法非常长，try中代码是真正的服务下线的代码实现，finally可以保证读锁最终一定可以释放。
 
@@ -383,7 +383,7 @@ public static String formatDateTime(Date date) {
 
 就拿Nacos来说，在Nacos1.x的版本中，有这么一个接口HttpAgent
 
-![image-20230224093345048](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224093346.png)
+![image-20230224093345048](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224093346.png)
 
 这个类只干了一件事，那就是封装http请求参数，向Nacos服务端发送请求，接收响应，这其实就是单一职责原则的体现。
 
@@ -599,7 +599,7 @@ public void sayHello(String province) {
 
 比如在使用一个api类锁或者进行IO操作的时候，需要主动写代码需释放资源，为了能够保证资源能够被真正释放，那么就需要在finally中写代码保证资源释放。
 
-![image-20230224093506726](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224093507.png)
+![image-20230224093506726](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224093507.png)
 
 如图所示，就是CopyOnWriteArrayList的add方法的实现，最终是在finally中进行锁的释放。
 
@@ -617,7 +617,7 @@ public void sayHello(String province) {
 
 在日志打印的时候，日志是可以把线程的名字给打印出来。
 
-![image-20230224093522519](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224093523.png)
+![image-20230224093522519](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224093523.png)
 
 如上图，日志打印出来的就是tom猫的线程。
 
@@ -627,7 +627,7 @@ public void sayHello(String province) {
 
 在RocketMQ源码中有这么一段代码
 
-![image-20230224093539893](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224093540.png)
+![image-20230224093539893](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224093540.png)
 
 在消费者在从服务端拉取消息的时候，会单独开一个线程，执行while循环，只要stopped状态一直为false，那么就会一直循环下去，线程就一直会运行下去，拉取消息。
 
@@ -635,7 +635,7 @@ public void sayHello(String province) {
 
 针对这种可见性的问题，java提供了一个volatile关键字来保证线程间的可见性。
 
-![image-20230224093559814](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224093600.png)
+![image-20230224093559814](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224093600.png)
 
 所以，源码中就加了volatile关键字。
 
@@ -657,7 +657,7 @@ public void sayHello(String province) {
 
 针对这种问题，可以使用`double check机制来优化获取token`的问题。
 
-![image-20230224093848409](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224093849.png)
+![image-20230224093848409](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224093849.png)
 
 所以，在实际中，需要多考虑考虑业务是否有线程安全问题，有集合读写安全问题，那么就用线程安全的集合，业务有安全的问题，那么就可以通过加锁的手段来解决。
 
@@ -683,7 +683,7 @@ public void sayHello(String province) {
 
 减小锁的范围就是给需要加锁的代码加锁，不需要加锁的代码不要加锁。这样就能减少加锁的时间，从而可以较少锁互斥的时间，提高效率。
 
-![image-20230224093925185](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224093926.png)
+![image-20230224093925185](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224093926.png)
 
 比如CopyOnWriteArrayList的addAll方法的实现，lock.lock(); 代码完全可以放到代码的第一行，但是作者并没有，因为前面判断的代码不会有线程安全的问题，不放到加锁代码中可以减少锁抢占和占有的时间。
 
@@ -739,7 +739,7 @@ String str = sb.append("123").append("456").append("789").toString();
 
 平时在写代码的时候需要通过rollbackFor显示指定需要对什么异常回滚，原因在这：
 
-![image-20230224095227407](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224095228.png)
+![image-20230224095227407](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224095228.png)
 
 默认是只能回滚RuntimeException和Error异常，所以需要手动指定，比如指定成Expection等。
 
@@ -854,7 +854,7 @@ public List<PersonVO> selectPersons(List<Long> personIds) {
 
 如上面代码所示，原本也可以将两张表根据人员的id进行关联查询。但是不推荐这么，阿里也禁止多表join的操作
 
-![image-20230224095448190](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224095449.png)
+![image-20230224095448190](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224095449.png)
 
 而之所以会禁用，是因为join的效率比较低。
 
@@ -864,7 +864,7 @@ MySQL是使用了嵌套循环的方式来实现关联查询的，也就是for循
 
 我们平时写代码由于各种因为，比如什么领导啊，项目经理啊，会一直催进度，导致写代码都来不及思考，怎么快怎么来，cv大法上线，虽然有心想写好代码，但是手确不听使唤。所以我建议装一个阿里的代码规范插件，如果有代码不规范，会有提醒，这样就可以知道哪些是可以优化的了。
 
-![image-20230224095532707](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224095533.png)
+![image-20230224095532707](https://janycode.github.io/img/posts/45条Java代码优化技巧/20230224095533.png)
 
 如果你有强迫症，相信我，装了这款插件，你的代码会写的很漂亮。
 

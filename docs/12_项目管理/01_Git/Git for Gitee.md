@@ -11,7 +11,7 @@ categories:
 
  
 
-![image-20200616223337238](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200616223339.png)
+![image-20200616223337238](https://janycode.github.io/img/posts/Git-for-Gitee/20200616223339.png)
 
 
 ### 一、引言
@@ -38,7 +38,7 @@ Git 是 Linus Torvalds 为了帮助管理 Linux 内核开发而开发的一个�
 
 |                           下载git                            |
 | :----------------------------------------------------------: |
-| ![install1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/暂存区.jpg) |
+| ![install1](https://janycode.github.io/img/posts/Git-for-Gitee/暂存区.jpg) |
 
 #### 3.2 安装
 
@@ -75,7 +75,7 @@ git version
 
 |                            架构图                            |
 | :----------------------------------------------------------: |
-| ![暂存区](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/查看状态1.jpg) |
+| ![暂存区](https://janycode.github.io/img/posts/Git-for-Gitee/查看状态1.jpg) |
 
 ### 五、仓库
 
@@ -91,7 +91,7 @@ git version
 
 |                           新建仓库                           |                           仓库目录                           |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| ![新建仓库](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/install1.jpg) | ![新建仓库2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/新建仓库2.jpg) |
+| ![新建仓库](https://janycode.github.io/img/posts/Git-for-Gitee/install1.jpg) | ![新建仓库2](https://janycode.github.io/img/posts/Git-for-Gitee/新建仓库2.jpg) |
 
 #### 5.2 工作区
 
@@ -117,7 +117,7 @@ git version
 
 |                 未记录过的文件，是未跟踪状态                 |
 | :----------------------------------------------------------: |
-| ![查看状态1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/新建仓库.jpg) |
+| ![查看状态1](https://janycode.github.io/img/posts/Git-for-Gitee/新建仓库.jpg) |
 
 #### 6.2 暂存文件
 
@@ -125,7 +125,7 @@ git version
 
 |                  将工作区中的文件存入暂存区                  |
 | :----------------------------------------------------------: |
-| ![暂存文件](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/提交文件.jpg) |
+| ![暂存文件](https://janycode.github.io/img/posts/Git-for-Gitee/提交文件.jpg) |
 
 #### 6.3 提交文件
 
@@ -133,13 +133,13 @@ git version
 
 |                    提交文件，形成一个版本                    |
 | :----------------------------------------------------------: |
-| ![提交文件](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/暂存文件.jpg) |
+| ![提交文件](https://janycode.github.io/img/posts/Git-for-Gitee/暂存文件.jpg) |
 
 #### 6.4 查看日志
 
 执行 `git log` 或 `git log --pretty=oneline` 显示提交记录信息。
 
-![image-20200616110822970](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200616110822970.png)
+![image-20200616110822970](https://janycode.github.io/img/posts/Git-for-Gitee/image-20200616110822970.png)
 
 
 
@@ -152,7 +152,7 @@ git version
 输入命令：`git reflog [文件名]`，查看历史记录的版本号
 输入命令：`git reset --hard [版本号]`
 
-![image-20200616112114751](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200616112114751.png)
+![image-20200616112114751](https://janycode.github.io/img/posts/Git-for-Gitee/image-20200616112114751.png)
 
 #### 6.7 检出文件
 
@@ -172,7 +172,7 @@ git version
 
 
 
-![image-20200616115303905](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200616115303905.png)
+![image-20200616115303905](https://janycode.github.io/img/posts/Git-for-Gitee/image-20200616115303905.png)
 
 ### 七、远程仓库
 
@@ -188,7 +188,7 @@ git version
 
 |                       远程仓库工作模式                       |
 | :----------------------------------------------------------: |
-| ![远程仓库](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/码云注册.jpg)<br />![image-20200616111033799](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200616111033799.png) |
+| ![远程仓库](https://janycode.github.io/img/posts/Git-for-Gitee/码云注册.jpg)<br />![image-20200616111033799](https://janycode.github.io/img/posts/Git-for-Gitee/image-20200616111033799.png) |
 
 #### 7.2 远程仓库选型
 
@@ -212,11 +212,11 @@ git version
 
 |                    点击注册，完成注册过程                    |      |
 | :----------------------------------------------------------: | :--: |
-| ![码云注册](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/创建远程仓库1.jpg) |      |
+| ![码云注册](https://janycode.github.io/img/posts/Git-for-Gitee/创建远程仓库1.jpg) |      |
 
 |                        登录后显示主页                        |
 | :----------------------------------------------------------: |
-| ![码云登录](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/码云登录.jpg) |
+| ![码云登录](https://janycode.github.io/img/posts/Git-for-Gitee/码云登录.jpg) |
 
 
 
@@ -224,15 +224,15 @@ git version
 
 |                     创建远程私有仓库-01                      |
 | :----------------------------------------------------------: |
-| ![创建远程仓库1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/创建远程仓库2.jpg) |
+| ![创建远程仓库1](https://janycode.github.io/img/posts/Git-for-Gitee/创建远程仓库2.jpg) |
 
 |                     创建远程私有仓库-02                      |
 | :----------------------------------------------------------: |
-| ![创建远程仓库2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/关联远程仓库.jpg) |
+| ![创建远程仓库2](https://janycode.github.io/img/posts/Git-for-Gitee/关联远程仓库.jpg) |
 
 |                     创建远程私有仓库-03                      |
 | :----------------------------------------------------------: |
-| ![创建远程仓库3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/创建远程仓库3.jpg) |
+| ![创建远程仓库3](https://janycode.github.io/img/posts/Git-for-Gitee/创建远程仓库3.jpg) |
 
 ##### 7.3.3 本地关联远程仓库
 
@@ -240,7 +240,7 @@ git version
 
 |           如此后，本地即可用“origin” 代指远程仓库            |
 | :----------------------------------------------------------: |
-| ![关联远程仓库](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/push到远程.jpg) |
+| ![关联远程仓库](https://janycode.github.io/img/posts/Git-for-Gitee/push到远程.jpg) |
 
 ##### 7.3.4 推送文件到远程仓库
 
@@ -248,11 +248,11 @@ git version
 
 |                             push                             |
 | :----------------------------------------------------------: |
-| ![push到远程](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/远程仓库.jpg) |
+| ![push到远程](https://janycode.github.io/img/posts/Git-for-Gitee/远程仓库.jpg) |
 
 |           输入凭证，如此码云才能接受此次上传的内容           |
 | :----------------------------------------------------------: |
-| ![push到远程_输入凭证](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/push到远程_输入凭证.jpg) |
+| ![push到远程_输入凭证](https://janycode.github.io/img/posts/Git-for-Gitee/push到远程_输入凭证.jpg) |
 
 
 
@@ -262,11 +262,11 @@ git version
 
 |          新建目录“repo2”，然后在其中执行 git clone           |
 | :----------------------------------------------------------: |
-| ![clone远程仓库](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/clone远程仓库.jpg) |
+| ![clone远程仓库](https://janycode.github.io/img/posts/Git-for-Gitee/clone远程仓库.jpg) |
 
 |       远程仓库，复制到本地，并自动初始化为一个本地仓库       |
 | :----------------------------------------------------------: |
-| ![clone远程仓库2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/clone远程仓库2.jpg) |
+| ![clone远程仓库2](https://janycode.github.io/img/posts/Git-for-Gitee/clone远程仓库2.jpg) |
 
 ##### 7.3.6 代码共享
 
@@ -274,11 +274,11 @@ git version
 
 |           有人再次将本地仓库内容，上传到了远程仓库           |
 | :----------------------------------------------------------: |
-| ![pull远程仓库1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/pull远程仓库1.jpg) |
+| ![pull远程仓库1](https://janycode.github.io/img/posts/Git-for-Gitee/pull远程仓库1.jpg) |
 
 | 重点：此时另一方如果想获得更新，则需要做一次拉取 `git pull`  |
 | :----------------------------------------------------------: |
-| ![pull远程仓库2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/分支图例1.jpg) |
+| ![pull远程仓库2](https://janycode.github.io/img/posts/Git-for-Gitee/分支图例1.jpg) |
 
 ##### 7.3.7 命令汇总
 
@@ -299,7 +299,7 @@ git version
 
 | 分支由多个提交点组成，分支上会有一个指针，默认总是指向最新的提交点 |
 | :----------------------------------------------------------: |
-|             ![分支图例1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/pull远程仓库2.jpg)             |
+|             ![分支图例1](https://janycode.github.io/img/posts/Git-for-Gitee/pull远程仓库2.jpg)             |
 
 #### 8.2 分支操作
 
@@ -313,7 +313,7 @@ git version
 
 |                      默认只有master分支                      |
 | :----------------------------------------------------------: |
-| ![查看分支-master](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/查看分支-master.jpg) |
+| ![查看分支-master](https://janycode.github.io/img/posts/Git-for-Gitee/查看分支-master.jpg) |
 
 ##### 8.2.2 创建分支
 
@@ -327,7 +327,7 @@ git version
 
 |                           创建分支                           |
 | :----------------------------------------------------------: |
-| ![新建分支](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/新建分支.jpg) |
+| ![新建分支](https://janycode.github.io/img/posts/Git-for-Gitee/新建分支.jpg) |
 
 ##### 8.2.3 切换分支
 
@@ -337,11 +337,11 @@ git version
 
 |                           切换分支                           |
 | :----------------------------------------------------------: |
-| ![切换分支](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/切换分支.jpg) |
+| ![切换分支](https://janycode.github.io/img/posts/Git-for-Gitee/切换分支.jpg) |
 
 |                       再次查看分支情况                       |
 | :----------------------------------------------------------: |
-| ![查看分支](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/查看分支.jpg) |
+| ![查看分支](https://janycode.github.io/img/posts/Git-for-Gitee/查看分支.jpg) |
 
 #### 8.3 新建分支细节
 
@@ -357,7 +357,7 @@ git version
 
 |    每个分支都有一个指针，新建一个分支，首先是新建一个指针    |
 | :----------------------------------------------------------: |
-| ![新建分支细节1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/新建分支细节2.jpg) |
+| ![新建分支细节1](https://janycode.github.io/img/posts/Git-for-Gitee/新建分支细节2.jpg) |
 
 ##### 8.3.2 多分支走向
 
@@ -367,11 +367,11 @@ git version
 
 |           master分支未动，在dev分支增加一次commit            |
 | :----------------------------------------------------------: |
-| ![新建分支细节2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/新建分支细节1.jpg) |
+| ![新建分支细节2](https://janycode.github.io/img/posts/Git-for-Gitee/新建分支细节1.jpg) |
 
 |      master分支增加一个commit，dev分支再增加一个commit       |
 | :----------------------------------------------------------: |
-| ![新建分支细节3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/新建分支细节3.jpg) |
+| ![新建分支细节3](https://janycode.github.io/img/posts/Git-for-Gitee/新建分支细节3.jpg) |
 
 ##### 8.3.3 分支提交日志
 
@@ -379,11 +379,11 @@ git version
 
 |                         提交情况如下                         |
 | :----------------------------------------------------------: |
-| ![提交日志](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/提交日志.jpg) |
+| ![提交日志](https://janycode.github.io/img/posts/Git-for-Gitee/提交日志.jpg) |
 
 |                    查看当前分支的提交日志                    |
 | :----------------------------------------------------------: |
-| ![提交日志2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/提交日志2.jpg) |
+| ![提交日志2](https://janycode.github.io/img/posts/Git-for-Gitee/提交日志2.jpg) |
 
 
 
@@ -399,11 +399,11 @@ git version
 
 |                        合并前分支状态                        |
 | :----------------------------------------------------------: |
-| ![新建分支细节2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/新建分支细节1.jpg) |
+| ![新建分支细节2](https://janycode.github.io/img/posts/Git-for-Gitee/新建分支细节1.jpg) |
 
 |               快速合并效果（master 合并 dev）                |
 | :----------------------------------------------------------: |
-| ![快速分支合并](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/快速分支合并.jpg) |
+| ![快速分支合并](https://janycode.github.io/img/posts/Git-for-Gitee/快速分支合并.jpg) |
 
 ##### 8.4.2 三方合并
 
@@ -411,11 +411,11 @@ git version
 
 |                       合并前，分支状态                       |
 | :----------------------------------------------------------: |
-| ![新建分支细节3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/新建分支细节3.jpg) |
+| ![新建分支细节3](https://janycode.github.io/img/posts/Git-for-Gitee/新建分支细节3.jpg) |
 
 |   三方合并，将`2`和`3`的更改都累加在`1`上，形成新的提交点    |
 | :----------------------------------------------------------: |
-| ![三方合并](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/三方合并.jpg) |
+| ![三方合并](https://janycode.github.io/img/posts/Git-for-Gitee/三方合并.jpg) |
 
 ##### 8.4.3 合并冲突
 
@@ -427,23 +427,23 @@ git version
 
 |                  master分支修改hig.txt文件                   |
 | :----------------------------------------------------------: |
-| ![冲突1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/冲突1.jpg) |
+| ![冲突1](https://janycode.github.io/img/posts/Git-for-Gitee/冲突1.jpg) |
 
 |                      dev分支修改hig.txt                      |
 | :----------------------------------------------------------: |
-| ![冲突2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/冲突2.jpg) |
+| ![冲突2](https://janycode.github.io/img/posts/Git-for-Gitee/冲突2.jpg) |
 
 在master分支 合并 dev分支
 
 |                         合并dev分支                          |
 | :----------------------------------------------------------: |
-| ![冲突3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/冲突3.jpg) |
+| ![冲突3](https://janycode.github.io/img/posts/Git-for-Gitee/冲突3.jpg) |
 
 此时，打开hig.txt 文件：
 
 |         冲突后，git会将两个分支的内容都展示在文件中          |
 | :----------------------------------------------------------: |
-| ![冲突4](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/冲突4.jpg) |
+| ![冲突4](https://janycode.github.io/img/posts/Git-for-Gitee/冲突4.jpg) |
 
 ###### 8.4.3.2 冲突解决
 
@@ -458,11 +458,11 @@ git version
 
 |                    根据协商，再次编辑文件                    |
 | :----------------------------------------------------------: |
-| ![冲突5](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/冲突5.jpg) |
+| ![冲突5](https://janycode.github.io/img/posts/Git-for-Gitee/冲突5.jpg) |
 
 |                    提交 再次编辑后的文件                     |
 | :----------------------------------------------------------: |
-| ![冲突6](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-关联git.jpg) |
+| ![冲突6](https://janycode.github.io/img/posts/Git-for-Gitee/idea-关联git.jpg) |
 
 ### 九、Idea关联Git
 
@@ -472,7 +472,7 @@ git version
 
 |                 此处关联是Idea可以自动完成的                 |
 | :----------------------------------------------------------: |
-| ![idea-关联git](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/冲突6.jpg) |
+| ![idea-关联git](https://janycode.github.io/img/posts/Git-for-Gitee/冲突6.jpg) |
 
 #### 9.2 创建仓库
 
@@ -488,12 +488,12 @@ git version
 
 |                  创建仓库前，先添加忽略文件                  |
 | :----------------------------------------------------------: |
-| ![idea-创建仓库0](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-创建仓库2.jpg) |
+| ![idea-创建仓库0](https://janycode.github.io/img/posts/Git-for-Gitee/idea-创建仓库2.jpg) |
 
 |                  将项目目录初始化为一个仓库                  |
 | :----------------------------------------------------------: |
-| ![idea-创建仓库1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-创建仓库0.jpg) |
-| ![idea-创建仓库2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-创建仓库1.jpg) |
+| ![idea-创建仓库1](https://janycode.github.io/img/posts/Git-for-Gitee/idea-创建仓库0.jpg) |
+| ![idea-创建仓库2](https://janycode.github.io/img/posts/Git-for-Gitee/idea-创建仓库1.jpg) |
 
 #### 9.3 提交-commit
 
@@ -501,15 +501,15 @@ git version
 
 |                         选择提交菜单                         |
 | :----------------------------------------------------------: |
-| ![idea-commit](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-commit2.jpg) |
+| ![idea-commit](https://janycode.github.io/img/posts/Git-for-Gitee/idea-commit2.jpg) |
 
 |                  选择提交文件，定义提交信息                  |
 | :----------------------------------------------------------: |
-| ![idea-commit2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-commit.jpg) |
+| ![idea-commit2](https://janycode.github.io/img/posts/Git-for-Gitee/idea-commit.jpg) |
 
 |       之后会有些友好提示，可以忽略，点击`“commit”`即可       |
 | :----------------------------------------------------------: |
-| ![idea-commit3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-commit3.jpg) |
+| ![idea-commit3](https://janycode.github.io/img/posts/Git-for-Gitee/idea-commit3.jpg) |
 
 #### 9.4 创建分支
 
@@ -517,15 +517,15 @@ git version
 
 |                     点击右下角链接，即可                     |
 | :----------------------------------------------------------: |
-| ![idea-新建分支](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-新建分支3.jpg) |
+| ![idea-新建分支](https://janycode.github.io/img/posts/Git-for-Gitee/idea-新建分支3.jpg) |
 
 |                           新建分支                           |
 | :----------------------------------------------------------: |
-| ![idea-新建分支2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-新建分支2.jpg) |
+| ![idea-新建分支2](https://janycode.github.io/img/posts/Git-for-Gitee/idea-新建分支2.jpg) |
 
 |                         查看当前分支                         |
 | :----------------------------------------------------------: |
-| ![idea-新建分支3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-push3.jpg) |
+| ![idea-新建分支3](https://janycode.github.io/img/posts/Git-for-Gitee/idea-push3.jpg) |
 
 #### 9.5 上传到远程仓库(push)
 
@@ -533,19 +533,19 @@ git version
 
 |                        选择`push`菜单                        |
 | :----------------------------------------------------------: |
-| ![idea-push](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-push.jpg) |
+| ![idea-push](https://janycode.github.io/img/posts/Git-for-Gitee/idea-push.jpg) |
 
 |                       定义远程仓库地址                       |
 | :----------------------------------------------------------: |
-| ![idea-push3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-push5.jpg) |
+| ![idea-push3](https://janycode.github.io/img/posts/Git-for-Gitee/idea-push5.jpg) |
 
 |                        执行，push操作                        |
 | :----------------------------------------------------------: |
-| ![idea-push4](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-push4.jpg) |
+| ![idea-push4](https://janycode.github.io/img/posts/Git-for-Gitee/idea-push4.jpg) |
 
 |                    push成功后 ，弹窗提示                     |
 | :----------------------------------------------------------: |
-| ![idea-push5](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-clone1.jpg) |
+| ![idea-push5](https://janycode.github.io/img/posts/Git-for-Gitee/idea-clone1.jpg) |
 
 #### 9.6 复制到本地仓库(clone)
 
@@ -555,19 +555,19 @@ git version
 
 |                         点击克隆菜单                         |
 | :----------------------------------------------------------: |
-| ![idea-clone](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-clone2.jpg) |
+| ![idea-clone](https://janycode.github.io/img/posts/Git-for-Gitee/idea-clone2.jpg) |
 
 |                      输入如远程仓库地址                      |
 | :----------------------------------------------------------: |
-| ![idea-clone2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-clone3.jpg) |
+| ![idea-clone2](https://janycode.github.io/img/posts/Git-for-Gitee/idea-clone3.jpg) |
 
 |                           打开项目                           |
 | :----------------------------------------------------------: |
-| ![idea-clone3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-pull1.jpg) |
+| ![idea-clone3](https://janycode.github.io/img/posts/Git-for-Gitee/idea-pull1.jpg) |
 
 |                        打开项目，选项                        |
 | :----------------------------------------------------------: |
-| ![idea-clone4](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-clone4.jpg) |
+| ![idea-clone4](https://janycode.github.io/img/posts/Git-for-Gitee/idea-clone4.jpg) |
 
 #### 9.7 更新本地项目
 
@@ -575,15 +575,15 @@ git version
 
 |                         选择pull菜单                         |
 | :----------------------------------------------------------: |
-| ![idea-pull1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-pull2.jpg) |
+| ![idea-pull1](https://janycode.github.io/img/posts/Git-for-Gitee/idea-pull2.jpg) |
 
 |                        执行 pull操作                         |
 | :----------------------------------------------------------: |
-| ![idea-pull2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-pull3.jpg) |
+| ![idea-pull2](https://janycode.github.io/img/posts/Git-for-Gitee/idea-pull3.jpg) |
 
 |                         更新日志显示                         |
 | :----------------------------------------------------------: |
-| ![idea-pull3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-冲突.jpg) |
+| ![idea-pull3](https://janycode.github.io/img/posts/Git-for-Gitee/idea-冲突.jpg) |
 
 #### 9.8 冲突解决
 
@@ -591,11 +591,11 @@ git version
 
 |                 冲突出现，弹窗中可以选择如下                 |
 | :----------------------------------------------------------: |
-| ![idea-冲突](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-冲突2.jpg) |
+| ![idea-冲突](https://janycode.github.io/img/posts/Git-for-Gitee/idea-冲突2.jpg) |
 
 |            也可以直接修改冲突文件，然后commit即可            |
 | :----------------------------------------------------------: |
-| ![idea-冲突2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/添加开发成员.jpg) |
+| ![idea-冲突2](https://janycode.github.io/img/posts/Git-for-Gitee/添加开发成员.jpg) |
 
 
 
@@ -615,19 +615,19 @@ git version
 
 |                         点击添加成员                         |
 | :----------------------------------------------------------: |
-| ![添加开发成员](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea-新建分支.jpg) |
+| ![添加开发成员](https://janycode.github.io/img/posts/Git-for-Gitee/idea-新建分支.jpg) |
 
 |                         选择直接添加                         |
 | :----------------------------------------------------------: |
-| ![添加开发成员2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/添加开发成员2.jpg) |
+| ![添加开发成员2](https://janycode.github.io/img/posts/Git-for-Gitee/添加开发成员2.jpg) |
 
 |                             提交                             |
 | :----------------------------------------------------------: |
-| ![添加开发成员3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/添加开发成员3.jpg) |
+| ![添加开发成员3](https://janycode.github.io/img/posts/Git-for-Gitee/添加开发成员3.jpg) |
 
 |                     查看已添加的开发成员                     |
 | :----------------------------------------------------------: |
-| ![添加开发成员4](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/添加开发成员4.jpg) |
+| ![添加开发成员4](https://janycode.github.io/img/posts/Git-for-Gitee/添加开发成员4.jpg) |
 
 
 
@@ -635,11 +635,11 @@ git version
 
 |                         进入分支设置                         |
 | :----------------------------------------------------------: |
-| ![保护分支1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/保护分支1.jpg) |
+| ![保护分支1](https://janycode.github.io/img/posts/Git-for-Gitee/保护分支1.jpg) |
 
 |            设置保护分支，让master分支不能被随更改            |
 | :----------------------------------------------------------: |
-| ![保护分支2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/坑2.jpg) |
+| ![保护分支2](https://janycode.github.io/img/posts/Git-for-Gitee/坑2.jpg) |
 
 #### 10.2 开发人员
 
@@ -659,11 +659,11 @@ git version
 
 |                      使用https协议报错                       |
 | :----------------------------------------------------------: |
-| ![坑1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/保护分支2.jpg) |
+| ![坑1](https://janycode.github.io/img/posts/Git-for-Gitee/保护分支2.jpg) |
 
 > 解决方案:  **控制面板**  > **凭据管理器** > 删除对应凭证，再次使用时会提示重新输入密码。
 
 |             删除之前的码云凭证，然后重新push即可             |
 | :----------------------------------------------------------: |
-| ![坑2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/坑1.jpg) |
+| ![坑2](https://janycode.github.io/img/posts/Git-for-Gitee/坑1.jpg) |
 

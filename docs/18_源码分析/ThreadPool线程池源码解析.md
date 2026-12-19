@@ -66,13 +66,13 @@ public class ThreadPoolTest {
 
 对于 10 万个线程同时跑，如果使用 new 的方式耗时：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241227100740.png)
+![img](https://janycode.github.io/img/posts/ThreadPool线程池源码解析/20241227100740.png)
 
 
 
 使用线程池耗时：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241227100744.png)
+![img](https://janycode.github.io/img/posts/ThreadPool线程池源码解析/20241227100744.png)
 
 
 
@@ -86,7 +86,7 @@ public class ThreadPoolTest {
 
 我们先了解线程池的思路，哪怕你重来没了解过什么是线程池，所以不会一上来就给你讲一堆线程池的参数。我尝试多种想法来解释它的设计思路，但都过于官方，但在查找资料的时候在博客上看到了非常通俗易懂的描述，它是这样描述的，先假想一个工厂的生产流程：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241227100758.png)
+![img](https://janycode.github.io/img/posts/ThreadPool线程池源码解析/20241227100758.png)
 
 工厂中有固定的一批工人，称为正式工人，工厂接收的订单由这些工人去完成。当订单增加，正式工人已经忙不过来了，工厂会将生产原料暂时堆积在仓库中，等有空闲的工人时再处理（因为工人空闲了也不会主动处理仓库中的生产任务，所以需要调度员实时调度）。仓库堆积满了后，订单还在增加怎么办？工厂只能临时扩招一批工人来应对生产高峰，而这批工人高峰结束后是要清退的，所以称为临时工。当时临时工也以招满后（受限于工位限制，临时工数量有上限），后面的订单只能忍痛拒绝了。
 
@@ -103,7 +103,7 @@ public class ThreadPoolTest {
 
 映射后，形成线程池流程图如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241227100835.png)
+![img](https://janycode.github.io/img/posts/ThreadPool线程池源码解析/20241227100835.png)
 
 
 
@@ -113,7 +113,7 @@ public class ThreadPoolTest {
 
 在线程池的编程模式下，任务是提交给整个线程池，而不是直接提交给某个线程，线程池在拿到任务后，**在内部寻找是否有空闲的线程**，如果有，则将任务交给某个空闲的线程。如果不存在空闲线程，即线程池中的线程数大于核心线程 **corePoolSize**，则将任务添加到任务队列中 **workQueue**，如果任务队列有界且满了之后则会判断线程池中的线程数是否大于最大线程数 **maximumPoolSize**，如果小于则会创建新的线程来执行任务，否则在没有空闲线程的情况下就会执行决绝策略 **handler**。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241227100936.png)
+![img](https://janycode.github.io/img/posts/ThreadPool线程池源码解析/20241227100936.png)
 
 
 
@@ -123,7 +123,7 @@ public class ThreadPoolTest {
 
 线程池的真正实现类是 **ThreadPoolExecutor**，类的集成关系如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241227101043.png)
+![img](https://janycode.github.io/img/posts/ThreadPool线程池源码解析/20241227101043.png)
 
 
 
@@ -824,7 +824,7 @@ if (isRunning(c) && workQueue.offer(command)) {
 
 runWorker 的流程：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241227114128.png)
+![img](https://janycode.github.io/img/posts/ThreadPool线程池源码解析/20241227114128.png)
 
 ### processWorkerExit
 

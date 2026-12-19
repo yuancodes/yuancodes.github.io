@@ -12,7 +12,7 @@ categories:
 
 
 
-![001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/001.png)
+![001](https://janycode.github.io/img/posts/MyBatis-动态SQL-缓存/001.png)
 
 
 
@@ -222,11 +222,11 @@ MyBatis的映射文件中支持在基础SQL上添加一些逻辑操作，并动�
 
 | `无缓存`<br />用户在访问相同数据时，需要发起多次对数据库的直接访问，产生大量IO、读写硬盘操作，效率低下 |
 | :---------------------------------------------------------- |
-| ![012](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200116145234073.png) |
+| ![012](https://janycode.github.io/img/posts/MyBatis-动态SQL-缓存/image-20200116145234073.png) |
 
 | `有缓存`<br />首次访问时，查询数据库，将数据存储到缓存中；<br />再次访问时，直接访问缓存，减少IO、硬盘读写次数、提高效率 |
 | :---------------------------------------------------------- |
-| ![013](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/013.png) |
+| ![013](https://janycode.github.io/img/posts/MyBatis-动态SQL-缓存/013.png) |
 
 
 

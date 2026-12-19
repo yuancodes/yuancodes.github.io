@@ -15,7 +15,7 @@ categories:
 
 
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-YML/20200708160946.png)
 
 参考资料：https://www.springcloud.cc/spring-boot.html
 
@@ -25,7 +25,7 @@ categories:
 
 ### 1. SpringBoot 默认配置
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708165445.png)
+![img](https://janycode.github.io/img/posts/SpringBoot-YML/20200708165445.png)
 
 可以从 jar 包中找到 SpringBoot 的默认配置文件位置。
 
@@ -37,25 +37,25 @@ YML 文件是以数据为核心的，比传统的 xml 方式更加简洁，YML �
 
 * pom 中 配置文件的加载顺序：
 
-![image-20200710082528176](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200710082529.png)
+![image-20200710082528176](https://janycode.github.io/img/posts/SpringBoot-YML/20200710082529.png)
 
-![image-20200710082635699](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200710082636.png)
+![image-20200710082635699](https://janycode.github.io/img/posts/SpringBoot-YML/20200710082636.png)
 
 * application.properties 方式修改默认配置：
 
-![image-20200708213826823](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708213828.png)
+![image-20200708213826823](https://janycode.github.io/img/posts/SpringBoot-YML/20200708213828.png)
 
 
 
 * application.yml 方式修改默认配置：（注意：yml 文件中空格表示层级关系）
 
-![image-20200708214208076](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708214209.png)
+![image-20200708214208076](https://janycode.github.io/img/posts/SpringBoot-YML/20200708214209.png)
 
  
 
 查找 spring boot 集成的依赖：
 
-![image-20200709092042727](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200709092044.png)
+![image-20200709092042727](https://janycode.github.io/img/posts/SpringBoot-YML/20200709092044.png)
 
 
 
@@ -192,7 +192,7 @@ map = {key1=value1, key2=value2}
 
 如果使用 @ConfigurationProperties 注解时提示以下信息：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708220033.png)
+![img](https://janycode.github.io/img/posts/SpringBoot-YML/20200708220033.png)
 
  
 

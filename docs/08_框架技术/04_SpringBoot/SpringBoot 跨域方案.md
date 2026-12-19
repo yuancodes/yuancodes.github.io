@@ -10,7 +10,7 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-跨域方案/20200708160946.png)
 
 
 

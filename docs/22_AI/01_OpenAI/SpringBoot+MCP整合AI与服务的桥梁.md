@@ -2,7 +2,7 @@
 order: 10
 title: SpringBoot+MCP整合AI与服务的桥梁
 date: 2025-04-08 19:40:49
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250206172444.png
+index_img: https://janycode.github.io/img/posts/SpringBoot-MCP整合AI与服务的桥梁/20250206172444.png
 tags:
   - 第三方
   - OpenAI
@@ -34,7 +34,7 @@ MCP解决了这个问题 - 它就像一个统一的翻译官，让AI只需学一
 
 假设开发了一个天气服务，用户想要查询深圳的天气，这里分别以传统API方式和MCP方式进行对比：
 
-![image-20250408164310704](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408164311.png)
+![image-20250408164310704](https://janycode.github.io/img/posts/SpringBoot-MCP整合AI与服务的桥梁/20250408164311.png)
 
 ### 对现有SpringBoot服务改造
 
@@ -505,7 +505,7 @@ publicclass DataInitializer  implements CommandLineRunner {
 
 接下来通过请求接口进行如下测试：
 
-![image-20250408164954348](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408164955.png)
+![image-20250408164954348](https://janycode.github.io/img/posts/SpringBoot-MCP整合AI与服务的桥梁/20250408164955.png)
 
 可以看到此时返回结果是数据库中的测试数据内容。这里是根据用户输入的问题，大模型会判断开放的工具方法中是否有匹配的，如果有则进行调用并返回。
 

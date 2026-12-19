@@ -2,7 +2,7 @@
 order: 3
 title: 基于AOP拆分IN查询提高查询效率
 date: 2025-1-6 18:32:22
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241026113946.png
+index_img: https://janycode.github.io/img/posts/基于AOP拆分IN查询提高查询效率/20241026113946.png
 tags:
 - AOP
 - 性能优化
@@ -11,7 +11,7 @@ categories:
 - 03_场景设计
 ---
 
-![AOP-API](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241026113946.png)
+![AOP-API](https://janycode.github.io/img/posts/基于AOP拆分IN查询提高查询效率/20241026113946.png)
 
 ## 背景
 

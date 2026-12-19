@@ -35,9 +35,9 @@ MyBatisCodeHelper-Pro是IDEA下的一个插件，功能类似 mybatis plugin。
 
 ### 4. 安装
 
-![image-20230316111119523](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316111121.png)
+![image-20230316111119523](https://janycode.github.io/img/posts/IDEA-MyBatisCodeHelper插件/20230316111121.png)
 
-![image-20230316111142429](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316111143.png)
+![image-20230316111142429](https://janycode.github.io/img/posts/IDEA-MyBatisCodeHelper插件/20230316111143.png)
 
 点击 `离线激活` ，在离线激活码中输入 `任意字符` ，点击 `激活` 即可激活。
 

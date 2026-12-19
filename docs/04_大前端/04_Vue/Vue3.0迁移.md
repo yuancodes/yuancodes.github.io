@@ -10,7 +10,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/Vue3.0迁移/20200723170735.png)
 
 参考资料：
 
@@ -31,7 +31,7 @@ categories:
 vue create my-app-vue3
 ```
 
-![image-20251229174550313](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251229174551701.png)
+![image-20251229174550313](https://janycode.github.io/img/posts/Vue3.0迁移/20251229174551701.png)
 
 
 
@@ -668,7 +668,7 @@ export { useCount }
 
 hooks 封装使用示例：
 
-![image-20251230122310013](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251230122311342.png)
+![image-20251230122310013](https://janycode.github.io/img/posts/Vue3.0迁移/20251230122311342.png)
 
 
 

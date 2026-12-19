@@ -10,7 +10,7 @@ categories:
 - 02_数据库性能优化
 ---
 
-![image-20200812132737977](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200812132738.png)
+![image-20200812132737977](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20200812132738.png)
 
 ### 1. 问题
 
@@ -81,7 +81,7 @@ order by data_length desc, index_length desc;
 
 查询结果如下：
 
-![image-20230223143344334](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223143353.png)
+![image-20230223143344334](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223143353.png)
 
 建议数据量`占磁盘使用率的70%以内`。同时，对于一些数据增长较快，可以考虑使用大的慢盘进行数据归档（归档可以参考方案三）
 
@@ -97,7 +97,7 @@ InnoDB存储引擎最小储存单元是`页`，一页大小就是`16k`。
 
 `B+树叶子存的是数据，内部节点存的是键值+指针`。索引组织表通过非叶子节点的二分查找法以及指针确定数据在哪个页中，进而再去数据页中找到需要的数据。
 
-![image-20230223143948316](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223143949.png)
+![image-20230223143948316](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223143949.png)
 
 
 
@@ -170,13 +170,13 @@ mysql 分表分为两种 水平分表和垂直分表。
 
 定义：数据表行的拆分，通俗点就是把数据按照某些规则拆分成多张表或者多个库来存放。分为库内分表和分库。 比如一个表有4000万数据，查询很慢，可以分到四个表，每个表有1000万数据。
 
-![image-20230223145112497](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223145113.png)
+![image-20230223145112497](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223145113.png)
 
 ##### 垂直分表
 
 定义：列的拆分，根据表之间的相关性进行拆分。常见的就是一个表把不常用的字段和常用的字段就行拆分，然后利用主键关联。或者一个数据库里面有订单表和用户表，数据量都很大，进行垂直拆分，用户库存用户表的数据，订单库存订单表的数据。
 
-![image-20230223145548983](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223145549.png)
+![image-20230223145548983](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223145549.png)
 
 缺点：垂直分隔的缺点比较明显，数据不在一张表中，会增加join 或 union之类的操作。
 
@@ -188,7 +188,7 @@ mysql 分表分为两种 水平分表和垂直分表。
 
 注意：进行水平拆分后的表要去掉auto_increment自增长。这时候的id可以用一个id 自增长临时表获得，或者使用 redis incr 的方法。
 
-![image-20230223150105274](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223150106.png)
+![image-20230223150105274](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223150106.png)
 
 优点： 数据均匀的分到各个表中，出现热点问题的概率很低。
 
@@ -198,7 +198,7 @@ mysql 分表分为两种 水平分表和垂直分表。
 
 以范围进行拆分数据，就是在某个范围内的订单，存放到某个表中。比如id=12存放到user1表，id=1300万的存放到user2 表。
 
-![image-20230223150439132](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223150440.png)
+![image-20230223150439132](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223150440.png)
 
 优点：有利于将来对数据的扩容
 
@@ -210,7 +210,7 @@ mysql 分表分为两种 水平分表和垂直分表。
 
 假如id为15000 然后对10取模（为啥对10 取模 因为有10个表），取0 然后 落在DB_0, 然后在根据range 范围，落在Table_0 里面。
 
-![image-20230223150754228](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223150755.png)
+![image-20230223150754228](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223150755.png)
 
 总结：采用hash取模和range方案结合，既可以避免热点数据的问题，也有利于将来对数据的扩容。
 
@@ -263,18 +263,18 @@ mysql 分表分为两种 水平分表和垂直分表。
 1. 创建归档表 创建的归档表 原则上要与原表保持一致
 2. 归档表数据的初始化
 
-![image-20230223151456496](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223151458.png)
+![image-20230223151456496](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223151458.png)
 
 
 
 1、业务增量数据处理过程
 
-![image-20230223151646769](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223151647.png)
+![image-20230223151646769](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223151647.png)
 
 2、数据的获取过程
 
-![image-20230223151657311](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223151658.png)
+![image-20230223151657311](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223151658.png)
 
 三种方案的选型：
 
-![image-20230223151735006](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223151736.png)
+![image-20230223151735006](https://janycode.github.io/img/posts/MySQL上2000w数据大表优化方案/20230223151736.png)

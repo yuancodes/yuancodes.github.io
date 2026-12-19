@@ -2,7 +2,7 @@
 order: 2
 title: Trae IDE多角色Skills技能包
 date: 2025-12-01 22:39:57
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210171959188.png
+index_img: https://janycode.github.io/img/posts/Trae-IDE多角色Skills技能包/20260210171959188.png
 tags: 
 - ai
 - Trae
@@ -12,7 +12,7 @@ categories:
 - 09_Trae
 ---
 
-![image-20260210171725390](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210171726358.png)
+![image-20260210171725390](https://janycode.github.io/img/posts/Trae-IDE多角色Skills技能包/20260210171726358.png)
 
 
 

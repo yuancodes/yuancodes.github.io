@@ -25,7 +25,7 @@ categories:
 
 Set集合中**元素不重复**的基本逻辑判断示意图：
 
-![image-20230316135310477](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316135311.png)
+![image-20230316135310477](https://janycode.github.io/img/posts/hashCode与哈希冲突/20230316135311.png)
 
 ### 2. hashCode的算法
 1. 对象类型的数据，返回的一串字符；
@@ -102,7 +102,7 @@ hashCode在上面扮演的角色为**寻域**（寻找某个对象在集合中�
 哈希函数：hash(key) = key% 表长; //这里的key为每一个元素的值，表长为10
 
 
-![image-20230531170707674](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230531170708.png)
+![image-20230531170707674](https://janycode.github.io/img/posts/hashCode与哈希冲突/20230531170708.png)
 
 对于上面的hash表来说，如果现在先插入一个元素为14，这时候通过hash函数计算出来的hash地址为4，很明显地址为4已经有了一个元素4，这时候就会发生哈希冲突。首先由于我们底层的数组一般是小于需要存储关键字的数量，所以引起哈希冲突是不可避免的。
 
@@ -185,7 +185,7 @@ Hash(key) = key%p //这里的p&lt;=哈希表的长度
 ##### （1）线性探测法
 
 
-![image-20230531171805958](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230531171806.png)
+![image-20230531171805958](https://janycode.github.io/img/posts/hashCode与哈希冲突/20230531171806.png)
 
 
 
@@ -210,7 +210,7 @@ Hash(key) = key%p //这里的p&lt;=哈希表的长度
 ##### （2）哈希桶图示
 
 
-![image-20230531171834110](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230531171835.png)
+![image-20230531171834110](https://janycode.github.io/img/posts/hashCode与哈希冲突/20230531171835.png)
 
 
 

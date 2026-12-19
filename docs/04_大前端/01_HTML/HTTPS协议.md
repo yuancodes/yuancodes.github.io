@@ -14,7 +14,7 @@ categories:
 
 * HTTPS协议工作流程 `443 端口`
 
-![20190609230605501-HTTPS协议流程](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200807083116.png)
+![20190609230605501-HTTPS协议流程](https://janycode.github.io/img/posts/HTTPS协议/20200807083116.png)
 
 
 

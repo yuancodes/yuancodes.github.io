@@ -14,7 +14,7 @@ categories:
 
 
 
-![image-20200620175456961](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200620175458.png)
+![image-20200620175456961](https://janycode.github.io/img/posts/SpringMVC-Demo/20200620175458.png)
 
 参考资料：https://spring-mvc.linesh.tw/
 
@@ -47,7 +47,7 @@ Spring Web MVC的中央处理器 `DispatcherServlet` 处理请求的工作流：
 10. DispatcherServlet 对 View 进行渲染视图（即将模型数据填充至视图中）
 11. DispatcherServlet 响应用户
 
-![springmvc架构图](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200620091254.png)
+![springmvc架构图](https://janycode.github.io/img/posts/SpringMVC-Demo/20200620091254.png)
 
 #### 2.2 组件说明
 
@@ -83,7 +83,7 @@ Spring Web MVC的中央处理器 `DispatcherServlet` 处理请求的工作流：
 
 1. 创建一个 web 工程，导入 SpringMVC 核心依赖 `spring-webmvc`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200611104019-Maven%E5%88%9B%E5%BB%BAweb%E9%A1%B9%E7%9B%AE.png)
+![img](https://janycode.github.io/img/posts/SpringMVC-Demo/20200611104019-Maven创建web项目.png)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

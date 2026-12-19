@@ -14,7 +14,7 @@ SSM 分模块整合
 
 如3层：ssm-main { ssm-dao, ssm-service, ssm-web }
 
-![image-20200624144939003](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200624144939.png)
+![image-20200624144939003](https://janycode.github.io/img/posts/SSM分模块整合/20200624144939.png)
 
 
 

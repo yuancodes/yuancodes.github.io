@@ -9,7 +9,7 @@ categories:
 - 03_JavaScript
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/Cookie-跨域-闭包/20251128131801.png)
 
 
 
@@ -232,13 +232,13 @@ test({name:"jerry123"})
 
 效果：
 
-![chrome-capture-2025-12-15 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251215133626.gif)
+![chrome-capture-2025-12-15 (1)](https://janycode.github.io/img/posts/Cookie-跨域-闭包/20251215133626.gif)
 
 ## 3. 闭包
 
 ### 3.1 背景
 
-![image-20251215154912724](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251215154913.png)
+![image-20251215154912724](https://janycode.github.io/img/posts/Cookie-跨域-闭包/20251215154913.png)
 
 百度搜索时，输入搜索词 common，每一个字母都会触发 callback 函数去执行搜索和搜索结果展示，但是输入比较快的时候前面的字母均会被打断，显示失败，之后最后输入完毕时，触发正常 callback 执行。
 
@@ -278,7 +278,7 @@ test({name:"jerry123"})
 
 缺点：内存泄露风险，记得赋值 func = null (则会被回收) 即可。
 
-![image-20251215164446738](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251215164447.png)
+![image-20251215164446738](https://janycode.github.io/img/posts/Cookie-跨域-闭包/20251215164447.png)
 
 闭包应用：`函数的柯里化`
 
@@ -409,7 +409,7 @@ fetch 闭包的封装：
 
 效果：
 
-![chrome-capture-2025-12-15 (2)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251215163914.gif)
+![chrome-capture-2025-12-15 (2)](https://janycode.github.io/img/posts/Cookie-跨域-闭包/20251215163914.gif)
 
 
 
@@ -458,7 +458,7 @@ fetch 闭包的封装：
 
 效果：
 
-![image-20251215165942552](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251215165943.png)
+![image-20251215165942552](https://janycode.github.io/img/posts/Cookie-跨域-闭包/20251215165943.png)
 
 
 

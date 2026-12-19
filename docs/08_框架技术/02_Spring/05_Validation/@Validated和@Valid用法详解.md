@@ -12,7 +12,7 @@ categories:
 - 05_Validation
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20200708160946.png)
 
 
 
@@ -71,7 +71,7 @@ SpringBoot，SpringMvc 常用参数校验用法详解
 
 现在网络上都是旧的内容，用的是：
 
-![image-20231224102554480](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102555.png)
+![image-20231224102554480](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102555.png)
 
 完全没有必要，使用第一个jar包就可以了。
 
@@ -79,7 +79,7 @@ SpringBoot，SpringMvc 常用参数校验用法详解
 
 **@Valid和@Validated的区别**
 
-![image-20231224102616717](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102617.png)
+![image-20231224102616717](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102617.png)
 
 ### 3.具体实现
 
@@ -91,7 +91,7 @@ SpringBoot，SpringMvc 常用参数校验用法详解
 
 必须在Controller类上标注@Validated注解，在方法或者参数前添加无效！
 
-![image-20231224102628702](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102629.png)
+![image-20231224102628702](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102629.png)
 
 如果校验失败，会抛出ConstraintViolationException异常。
 
@@ -99,23 +99,23 @@ SpringBoot，SpringMvc 常用参数校验用法详解
 
 将请求入参一一在请求方法()内，进行罗列，并将校验注解添加在对应入参的前面。
 
-![image-20231224102638705](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102639.png)
+![image-20231224102638705](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102639.png)
 
 @RequestParam注解的required属性的默认值为true，也就是，要求该参数是必传项；
 
 如果可以为空的话，需要将其值改成false：
 
-![image-20231224102659680](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102700.png)
+![image-20231224102659680](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102700.png)
 
 否则的话，会报非空错误！
 
-![image-20231224102731176](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102732.png)
+![image-20231224102731176](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102732.png)
 
 另外，如果请求参数与自己定义的接收的变量名称不一样的话，可以进行映射；
 
 即：只要@RequestParam里面的名称和请求入参名称保持一致即可。
 
-![image-20231224102750470](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102751.png)
+![image-20231224102750470](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102751.png)
 
 可以看到，只要对照好参数映射关系，就能接收到数据。
 
@@ -129,15 +129,15 @@ SpringBoot，SpringMvc 常用参数校验用法详解
 
 如果接收请求入参的变量被@RequestParam注解修饰，knife4j就将接口类型展示为：form表单格式；
 
-![image-20231224102856206](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102856.png)
+![image-20231224102856206](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102856.png)
 
-![image-20231224102908148](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102908.png)
+![image-20231224102908148](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102908.png)
 
 当没有@RequestParam注解修饰时，展示为JSON格式。
 
-![image-20231224102924325](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102925.png)
+![image-20231224102924325](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102925.png)
 
-![image-20231224102938824](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102939.png)
+![image-20231224102938824](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102939.png)
 
 #### 用法2：pathVariable参数校验
 
@@ -151,7 +151,7 @@ SpringBoot，SpringMvc 常用参数校验用法详解
 
 用法：校验注解可以放在@PathVariable前面也可以放在它的后面。
 
-![image-20231224102956628](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224102957.png)
+![image-20231224102956628](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224102957.png)
 
 #### 用法3：responseBody参数校验（application/json）
 
@@ -159,7 +159,7 @@ SpringBoot，SpringMvc 常用参数校验用法详解
 
 **第1步：在实体类的字段上加上约束注解；**
 
-![image-20231224103010708](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103011.png)
+![image-20231224103010708](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103011.png)
 
 **第2步：在方法参数上声明校验注解。**
 
@@ -167,7 +167,7 @@ SpringBoot，SpringMvc 常用参数校验用法详解
 
 或者：@RequestBody+@Valid+实体类
 
-![image-20231224103023594](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103024.png)
+![image-20231224103023594](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103024.png)
 
 这种情况下，使用@Valid和@Validated都可以（只能用@Valid或@Validated的地方，下面会讲）。
 
@@ -177,11 +177,11 @@ SpringBoot，SpringMvc 常用参数校验用法详解
 
 **第1步：在实体类的字段上加上约束注解；**
 
-![image-20231224103047412](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103048.png)
+![image-20231224103047412](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103048.png)
 
 **第2步：在方法参数上声明校验注解。**
 
-![image-20231224103059109](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103059.png)
+![image-20231224103059109](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103059.png)
 
 同样地，使用@Valid和@Validated都可以。
 
@@ -338,13 +338,13 @@ public class CzWebExceptionHandler {
 
 @NotBlank：只用在String上，表示：传进来的值不能为null，而且调用trim()后，长度必须大于0，即：必须有实际字符；
 
-![image-20231224103326583](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103327.png)
+![image-20231224103326583](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103327.png)
 
 #### @NotNull
 
 @NotNull：不能为null，但值可以为empty(分配了内存空间)，只能校验String类型和对象；
 
-![image-20231224103340529](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103341.png)
+![image-20231224103340529](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103341.png)
 
 不能校验：八大基本数据类型（因为基本数据类型有默认值：byte,short,int,long,double,flot,char,boolean）;
 
@@ -352,11 +352,11 @@ public class CzWebExceptionHandler {
 
 如果非得用基础数据类型接收的话
 
-![image-20231224103355614](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103356.png)
+![image-20231224103355614](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103356.png)
 
 那就只能和基本数据类型的默认值比较，进行判断啦。
 
-![image-20231224103411873](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103412.png)
+![image-20231224103411873](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103412.png)
 
 或者：把基本数据类型改成String，然后，在需要的时候，再将其进行数据类型转换，转成自己所需的数据类型。
 
@@ -380,15 +380,15 @@ public class CzWebExceptionHandler {
 
 用于接收的数据类型既可以是数值类型，也可以是字符串类型。
 
-![image-20231224103431289](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103432.png)
+![image-20231224103431289](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103432.png)
 
-![image-20231224103448681](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103449.png)
+![image-20231224103448681](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103449.png)
 
 #### @Length
 
 @Length：校验字符串长度。
 
-![image-20231224103500221](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103500.png)
+![image-20231224103500221](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103500.png)
 
 @Size：校验数组、集合大小（java，经测试无效）；
 
@@ -398,7 +398,7 @@ public class CzWebExceptionHandler {
 
 使用标准的正则表达式用法，带反斜杠\的会自动转义。
 
-![image-20231224103513040](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224103513.png)
+![image-20231224103513040](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224103513.png)
 
 #### **常用正则表达式**
 
@@ -451,7 +451,7 @@ A方法要求参数1的值必须为1，B方法则要求其值必须为2，如何
 
 由于spring校验的groups只能这样用，没有办法。
 
-![image-20231224104009267](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104010.png)
+![image-20231224104009267](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104010.png)
 
 **第1步：在约束注解里，添加该注解生效的的分组信息groups。**
 
@@ -459,19 +459,19 @@ A方法要求参数1的值必须为1，B方法则要求其值必须为2，如何
 
 并且，组必须以".class"进行结尾。
 
-![image-20231224104133498](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104134.png)
+![image-20231224104133498](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104134.png)
 
 针对不同的组，可以添加不同的校验规则。
 
 **第2步：@Validated注解上指定校验分组。**
 
-![image-20231224104147962](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104148.png)
+![image-20231224104147962](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104148.png)
 
 注意：分组校验只能使用注解@Validated，不能使用@Valid！
 
 另外，方法上使用了分组校验，实体类需要多组共用的字段规则校验，也必须添加组，即使是：校验规则一致的。
 
-![image-20231224104203277](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104204.png)
+![image-20231224104203277](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104204.png)
 
 否则的话，该校验规则将会失效。
 
@@ -481,11 +481,11 @@ A方法要求参数1的值必须为1，B方法则要求其值必须为2，如何
 
 此时，入参实体类的对应的字段对象，必须标记@Valid注解。
 
-![image-20231224104223668](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104224.png)
+![image-20231224104223668](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104224.png)
 
 嵌套的实体类，示例：
 
-![image-20231224104236896](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104237.png)
+![image-20231224104236896](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104237.png)
 
 #### 延伸3：集合校验（list）
 
@@ -545,15 +545,15 @@ public Result saveList(@RequestBody @Validated(UserDTO.Save.class) ValidationLis
 
 hibernate-validator.jar又依赖了：validation-api.jar。
 
-![image-20231224104429080](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104429.png)
+![image-20231224104429080](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104429.png)
 
 当spring-boot-starter-web.jar的版本为2.X时，该jar包没有依赖hibernate-validator.jar，也没有依赖：validation-api.jar；
 
-![image-20231224104439849](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104440.png)
+![image-20231224104439849](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104440.png)
 
 此时只能使用注解@Validated
 
-![image-20231224104451544](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104452.png)
+![image-20231224104451544](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104452.png)
 
 但是，只有它的话，并不能完成参数的校验。
 
@@ -572,7 +572,7 @@ hibernate-validator.jar包的引入有两种方式：
 </dependency>
 ```
 
-![image-20231224104501159](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104501.png)
+![image-20231224104501159](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104501.png)
 
 **方式二：org.hibernate**
 
@@ -585,7 +585,7 @@ hibernate-validator.jar包的引入有两种方式：
 </dependency>
 ```
 
-![image-20231224104509910](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104510.png)
+![image-20231224104509910](https://janycode.github.io/img/posts/Validated和-Valid用法详解/20231224104510.png)
 
 可以看到：这两种方式引入的hibernate-validator.jar都对jakarta.validation-api.jar有依赖；
 

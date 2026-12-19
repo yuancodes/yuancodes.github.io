@@ -59,7 +59,7 @@ categories:
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123209722.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123209722.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/flex/ThreeRow.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/flex/ThreeRow.vue)
@@ -98,7 +98,7 @@ categories:
 
 可以看到，就仅仅计算下高度即可。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123216240.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123216240.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/calc/ThreeColumn.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/calc/ThreeColumn.vue)
@@ -198,7 +198,7 @@ categories:
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123223818.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123223818.jpg)
 
 这些不同的方案描述： 1. 左右两栏设置不同的宽度比例。 2. 宽度比例由calc计算得出。 3. 左侧设置固定宽度，右侧占满剩余宽度。 4. 四栏实例，为上面方案的组合。
 
@@ -266,7 +266,7 @@ categories:
 
 为了方便查看，我使用了四个css变量来标明上下左右四边的宽度。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123230458.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123230458.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/calc/MultiRowColumn.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/calc/MultiRowColumn.vue)
@@ -308,7 +308,7 @@ categories:
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123237016.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123237016.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/calc/ThreeRow.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/calc/ThreeRow.vue)
@@ -349,7 +349,7 @@ categories:
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123243156.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123243156.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/flex/ThreeColumn.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/flex/ThreeColumn.vue)
@@ -463,7 +463,7 @@ categories:
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123252482.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123252482.jpg)
 
 这些不同的方案描述：
 
@@ -530,7 +530,7 @@ categories:
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123300938.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123300938.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/flex/multiRowColumn.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/flex/multiRowColumn.vue)
@@ -572,7 +572,7 @@ grid是一种强大的网格布局方法，将页面元素划分为一个一个�
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123308610.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123308610.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/grid/ThreeRow.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/grid/ThreeRow.vue)
@@ -610,7 +610,7 @@ grid是一种强大的网格布局方法，将页面元素划分为一个一个�
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123315837.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123315837.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/grid/ThreeColumn.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/grid/ThreeColumn.vue)
@@ -706,7 +706,7 @@ grid布局的强大，使其可以有更多两栏甚至N栏布局的方式，这
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123322624.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123322624.jpg)
 
 这些不同的方案描述：
 
@@ -770,7 +770,7 @@ grid布局的强大，使其可以有更多两栏甚至N栏布局的方式，这
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123329964.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123329964.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/grid/MultiRowColumnNest.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/grid/MultiRowColumnNest.vue)
@@ -821,7 +821,7 @@ grid本身就支持这种网格布局方式，上面对grid进行嵌套有点画
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123338265.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123338265.jpg)
 
 可以看到，利用网格合并，可以直接实现一样的效果。
 
@@ -936,7 +936,7 @@ grid本身就支持这种网格布局方式，上面对grid进行嵌套有点画
 
 到这里，我们已经做到了左右三栏布局的效果，且中间区域先渲染。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123346964.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123346964.jpg)
 
 ### 圣杯布局源码
 
@@ -1048,7 +1048,7 @@ grid本身就支持这种网格布局方式，上面对grid进行嵌套有点画
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123406502.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123406502.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/holyGrail/MultiRowColumn.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/holyGrail/MultiRowColumn.vue)
@@ -1131,7 +1131,7 @@ grid本身就支持这种网格布局方式，上面对grid进行嵌套有点画
 
 到这里我们的布局就已经完成了。这时候我们改变浏览器的宽度，中间区域也能自适应缩放，且对于中间区域的宽度没有大小要求。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123413322.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123413322.jpg)
 
 ### 双飞翼布局源码
 
@@ -1249,7 +1249,7 @@ grid本身就支持这种网格布局方式，上面对grid进行嵌套有点画
 </style>
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260222123425652.jpg)
+![img](https://janycode.github.io/img/posts/CSS三栏自适应布局集锦/20260222123425652.jpg)
 
 - 完整实现源码(vue3)：
 - [https://github.com/jzplp/CSS-Layout/blob/main/src/views/flyingSwing/MultiRowColumn.vue](https://github.com/jzplp/CSS-Layout/blob/main/src/views/flyingSwing/MultiRowColumn.vue)

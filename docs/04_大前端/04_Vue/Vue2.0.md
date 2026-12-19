@@ -10,7 +10,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/Vue2.0/20200723170735.png)
 
 参考资料：
 
@@ -75,7 +75,7 @@ var vm = new Vue({
 >
 > `针对这些缺点，ES6 Proxy都能完美解决，唯一缺点就是对IE不友好，所以vue3如果检测到使用IE(包括IE11都不支持)时，会自动降级为 Object.defineProperty 的数据监听系统。`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251217182853.png)
+![img](https://janycode.github.io/img/posts/Vue2.0/20251217182853.png)
 
 示例：
 
@@ -98,7 +98,7 @@ var vm = new Vue({
     </script>
 ```
 
-![image-20251217155425506](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251217155426.png)
+![image-20251217155425506](https://janycode.github.io/img/posts/Vue2.0/20251217155426.png)
 
 
 
@@ -175,7 +175,7 @@ var vm = new Vue({
 
 效果：
 
-![chrome-capture-2025-12-17](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251217163722.gif)
+![chrome-capture-2025-12-17](https://janycode.github.io/img/posts/Vue2.0/20251217163722.gif)
 
 ### 2.2 style | class
 
@@ -364,7 +364,7 @@ vue3 书写方式和默认解决属性拦截问题：
 
 效果：
 
-![chrome-capture-2025-12-17 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251217170141.gif)
+![chrome-capture-2025-12-17 (1)](https://janycode.github.io/img/posts/Vue2.0/20251217170141.gif)
 
 
 
@@ -456,7 +456,7 @@ template示例：
 * 跟踪每个节点的身份，从而复用和重新排序现有元素，利用vue的**虚拟dom**进行对比和标记和最小补丁更新
 * 理想的key值是每项都有的且唯一的id，如`item.id`
 
-![image-20251219161815156](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251219161816.png)
+![image-20251219161815156](https://janycode.github.io/img/posts/Vue2.0/20251219161816.png)
 
 `数组更新检测` - 用于页面动态渲染
 
@@ -573,7 +573,7 @@ template示例：
 
 效果：
 
-![chrome-capture-2025-12-17 (2)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251217194450.gif)
+![chrome-capture-2025-12-17 (2)](https://janycode.github.io/img/posts/Vue2.0/20251217194450.gif)
 
 
 
@@ -716,7 +716,7 @@ Vue 通过由点 **`.`** 符号表示的指令后缀来调用修饰符。
 
 效果：（点击半透明的蒙版区域，窗口才会消失）
 
-![image-20251218101723326](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251218101731.png)
+![image-20251218101723326](https://janycode.github.io/img/posts/Vue2.0/20251218101731.png)
 
 
 
@@ -769,7 +769,7 @@ Vue 通过由点 **`.`** 符号表示的指令后缀来调用修饰符。
 
 `v-model` 指令在表单控件元素上创建双向数据绑定。
 
-![image-20251218110521167](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251218110522.png)
+![image-20251218110521167](https://janycode.github.io/img/posts/Vue2.0/20251218110522.png)
 
 * text / textarea 文本框，绑定字符串
 * checkbox 复选框，单个绑定布尔值，多个绑定数组
@@ -829,7 +829,7 @@ Vue 通过由点 **`.`** 符号表示的指令后缀来调用修饰符。
 
 效果：
 
-![image-20251218111112041](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251218111112.png)
+![image-20251218111112041](https://janycode.github.io/img/posts/Vue2.0/20251218111112.png)
 
 
 
@@ -967,7 +967,7 @@ Vue 通过由点 **`.`** 符号表示的指令后缀来调用修饰符。
 
 效果：
 
-![image-20251218125738841](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251218125740.png)
+![image-20251218125738841](https://janycode.github.io/img/posts/Vue2.0/20251218125740.png)
 
 
 
@@ -1082,7 +1082,7 @@ Vue 通过由点 **`.`** 符号表示的指令后缀来调用修饰符。
 
 购物车实现，使用计算属性：
 
-![image-20251218132903771](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251218132904.png)
+![image-20251218132903771](https://janycode.github.io/img/posts/Vue2.0/20251218132904.png)
 
 
 

@@ -11,7 +11,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React单元测试/20260128100650181.png)
 
 参考：
 

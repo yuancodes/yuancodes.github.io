@@ -10,21 +10,21 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-事件监听机制/20200708160946.png)
 
 
 
-![image-20220319155642419](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220319155643.png)
+![image-20220319155642419](https://janycode.github.io/img/posts/SpringBoot-事件监听机制/20220319155643.png)
 
 > 背景：
 >
 > 知道什么叫“以增量的方式应对变化的需求”吗？听过Spring监听机制吗？
 >
-> ![image-20220319160420380](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220319160421.png)
+> ![image-20220319160420380](https://janycode.github.io/img/posts/SpringBoot-事件监听机制/20220319160421.png)
 
 ### 1. Spring事件机制
 
-![image-20220319162914908](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220319162916.png)
+![image-20220319162914908](https://janycode.github.io/img/posts/SpringBoot-事件监听机制/20220319162916.png)
 
 #### 1.1 环境准备
 
@@ -248,7 +248,7 @@ public class SpringEventTest {
 }
 ```
 
-![image-20220319162953304](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220319162954.png)
+![image-20220319162953304](https://janycode.github.io/img/posts/SpringBoot-事件监听机制/20220319162954.png)
 
 
 

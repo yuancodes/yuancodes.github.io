@@ -11,7 +11,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/pinia公共状态管理/20200723170735.png)
 
 参考资料：
 

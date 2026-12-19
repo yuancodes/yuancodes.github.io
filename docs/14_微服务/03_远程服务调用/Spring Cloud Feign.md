@@ -13,7 +13,7 @@ categories:
 
 
 
-![image-20200729130824878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200729130826.png)
+![image-20200729130824878](https://janycode.github.io/img/posts/Spring-Cloud-Feign/20200729130826.png)
 
 官网文档：https://spring.io/projects/spring-cloud-openfeign
 
@@ -27,7 +27,7 @@ Feign是实现服务的远程调用技术。主要是作用在服务客户端，
 
 Feign有两个主要注解： `@EnableFeignClients` 用于开启feign功能，`@FeignClient` 用于定义feign 接口  
 
-![image-20200730203801522](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200730203802.png)
+![image-20200730203801522](https://janycode.github.io/img/posts/Spring-Cloud-Feign/20200730203802.png)
 
 
 

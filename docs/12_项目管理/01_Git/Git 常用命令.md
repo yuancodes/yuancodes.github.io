@@ -9,11 +9,11 @@ categories:
 - 01_Git
 ---
 
-![image-20200616223337238](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200616223339.png)
+![image-20200616223337238](https://janycode.github.io/img/posts/Git-常用命令/20200616223339.png)
 
 速查：
 
-![image-20251229151805779](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251229151807481.png)
+![image-20251229151805779](https://janycode.github.io/img/posts/Git-常用命令/20251229151807481.png)
 
 ## **1. 同步操作**
 

@@ -12,7 +12,7 @@ categories:
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204182332703.png)
+![img](https://janycode.github.io/img/posts/uniapp-vue3打包上线/20260204182332703.png)
 
 参考：
 
@@ -194,7 +194,7 @@ index.html
 1. 【运行】->【运行到手机或模拟器】->【`制作自定义基座`】（*注意：HBuilderX需要账号绑定 手机号 才能打包*）
 2. 【运行】->【运行到手机或模拟器】->【运行到Android App基座】->【☑使用自定义基座运行】->刷新，选择 ip
 
-![image-20260208134036472](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260208134037796.png)
+![image-20260208134036472](https://janycode.github.io/img/posts/uniapp-vue3打包上线/20260208134037796.png)
 
 
 
@@ -202,7 +202,7 @@ index.html
 
 【`发行`】->【`原生App-云打包`】
 
-菜单中其他不变，只需要勾选打正式包：![image-20260208134645206](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260208134646751.png)
+菜单中其他不变，只需要勾选打正式包：![image-20260208134645206](https://janycode.github.io/img/posts/uniapp-vue3打包上线/20260208134646751.png)
 
 打包完成后会生成一个下载地址：该临时地址只能下载 5 次，所以需要将 `.apk 文件保存到本地`，上传到 `OSS` 服务器中，再生成`二维码`供用户下载。
 
@@ -443,7 +443,7 @@ public class AppController extends BaseController {
 > }
 > ```
 >
-> ![image-20260208141817415](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260208141818900.png)
+> ![image-20260208141817415](https://janycode.github.io/img/posts/uniapp-vue3打包上线/20260208141818900.png)
 
 
 

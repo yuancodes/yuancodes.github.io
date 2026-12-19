@@ -10,13 +10,13 @@ categories:
 - 05_Document
 ---
 
-![image-20210213102723819](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213102724.png)
+![image-20210213102723819](https://janycode.github.io/img/posts/项目任务分解WBS/20210213102724.png)
 
 附件下载：https://janycode.github.io/files/document_record.xls
 
 
 
-![QQ图片20210219164037](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210219164050.png)
+![QQ图片20210219164037](https://janycode.github.io/img/posts/项目任务分解WBS/20210219164050.png)
 
 
 
@@ -26,11 +26,11 @@ WBS任务排期：[https://janycode.github.io/files/项目计划流程WBS示例.
 
 * 企业微信智能表格模版样例：
 
-![项目任务表格字段模版](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218164958.png)
+![项目任务表格字段模版](https://janycode.github.io/img/posts/项目任务分解WBS/20250218164958.png)
 
 * 【任务状态】枚举：
 
-![任务状态枚举模版](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218165043.png)
+![任务状态枚举模版](https://janycode.github.io/img/posts/项目任务分解WBS/20250218165043.png)
 
 * 【进度】公式：
 

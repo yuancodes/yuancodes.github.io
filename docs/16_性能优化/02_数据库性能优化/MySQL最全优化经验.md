@@ -10,19 +10,19 @@ categories:
 - 02_数据库性能优化
 ---
 
-![image-20200812132737977](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200812132738.png)
+![image-20200812132737977](https://janycode.github.io/img/posts/MySQL最全优化经验/20200812132738.png)
 
 ### 1. MySQL查询过程
 
-![chaxunguocheng](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/chaxunguocheng.jpg)
+![chaxunguocheng](https://janycode.github.io/img/posts/MySQL最全优化经验/chaxunguocheng.jpg)
 
 
 
 ### 2. 优化工具
 
-![001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125101548.png)
+![001](https://janycode.github.io/img/posts/MySQL最全优化经验/20220125101548.png)
 
-![002](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125101605.png)
+![002](https://janycode.github.io/img/posts/MySQL最全优化经验/20220125101605.png)
 
 ### 3. 解决问题思路
 

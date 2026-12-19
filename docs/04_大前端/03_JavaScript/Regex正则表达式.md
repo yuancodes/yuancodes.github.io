@@ -9,7 +9,7 @@ categories:
 - 03_JavaScript
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/Regex正则表达式/20251128131801.png)
 
 > 正则表达式在线测试+代码生成：[https://c.runoob.com/front-end/854](https://c.runoob.com/front-end/854)
 >
@@ -461,7 +461,7 @@ reg.test(str)   //判断是否符合正则表达式规则，返回 true/false
 
 效果：
 
-![chrome-capture-2025-12-10 (4)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210193550.gif)
+![chrome-capture-2025-12-10 (4)](https://janycode.github.io/img/posts/Regex正则表达式/20251210193550.gif)
 
 
 

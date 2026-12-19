@@ -10,7 +10,7 @@ categories:
 - 04_Redis
 ---
 
-![image-20200815230439632](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815230440.png)
+![image-20200815230439632](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200815230440.png)
 
 官网教程：https://www.redis.net.cn/tutorial/3515.html
 
@@ -22,7 +22,7 @@ categories:
 
 默认情况下，每台 Redis 服务器都是主节点，且一个主节点可以有多个从节点（或没有从节点），但一个从节点只能有一个主节点。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707201558.png)
+![img](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200707201558.png)
 
 主从复制的作用：
 
@@ -40,18 +40,18 @@ categories:
 
 三台 CentOS 虚拟机：`192.168.247.128`、`192.168.247.129`、`192.168.247.130`
 
-![image-20200707205023182](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707205024.png)
+![image-20200707205023182](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200707205024.png)
 
 XShell 同时开启三台虚拟机的 3 个 SSH 窗口：
 
-![image-20200707205849119](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707205851.png)
+![image-20200707205849119](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200707205851.png)
 
 1. 查看当前库的信息：
     (ip后缀128)[ /usr/local/redis-5.0.4/bin]# `./redis-server`
     (ip后缀128 新 SSH)[ /usr/local/redis-5.0.4/bin]# `./redis-cli`
     (ip后缀128) 127.0.0.1:6379> `info replication`  (默认 server 启动为单线程主机角色)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707201907.png)
+![img](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200707201907.png)
 
 2. 拷贝配置并修改配置：
     (ip后缀128)[ /usr/local/redis-5.0.4/bin]# `cp ../redis.conf .`
@@ -156,7 +156,7 @@ Slave 启动成功连接到 master 后会发送一个 sync 同步命令，Master
 
 当主服务器宕机后，并且我们并没有及时发现，这时候就可能会出现数据丢失或程序无法运行。此时，redis 的哨兵模式就派上用场了，可以用它`来做 redis 的高可用`。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707211159.png)
+![img](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200707211159.png)
 
 功能作用：
 
@@ -206,18 +206,18 @@ Slave 启动成功连接到 master 后会发送一个 sync 同步命令，Master
     (ip后缀129 SSH)[ /usr/local/redis-5.0.4/bin]# `./redis-cli -h 192.168.247.129 -p 26379 info sentinel` (此命令用于查看哨兵相关信息)
     (ip后缀130 SSH)[ /usr/local/redis-5.0.4/bin]# `./redis-cli -h 192.168.247.130 -p 26379 info sentinel` (此命令用于查看哨兵相关信息)
 
-![image-20200707212354803](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707212356.png)
+![image-20200707212354803](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200707212356.png)
 
-![image-20200707212559944](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707212600.png)
+![image-20200707212559944](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200707212600.png)
 
 4. 主机模拟宕机，查看从机被投票成为新的主机
     **128主机**：127.0.0.1:6379> `shutdown`
     not connected>
     129从机与130从机 哨兵 日志信息：`已自动投票将 130 ip的设置为主机，剩余从机1台即 129 ip`
 
-![image-20200707212830057](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707212831.png)
+![image-20200707212830057](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200707212831.png)
 
-![image-20200707213018917](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707213019.png)
+![image-20200707213018917](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200707213019.png)
 
 > 【注意事项】
 >
@@ -229,7 +229,7 @@ Slave 启动成功连接到 master 后会发送一个 sync 同步命令，Master
 
 如下图：
 
-![image-20200707213535994](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707213537.png)
+![image-20200707213535994](https://janycode.github.io/img/posts/Redis-主从复制-哨兵模式/20200707213537.png)
 
 
 

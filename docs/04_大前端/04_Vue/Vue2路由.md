@@ -12,7 +12,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/Vue2路由/20200723170735.png)
 
 参考资料：
 
@@ -394,7 +394,7 @@ const routes = [
 
 效果：
 
-![image-20251223161555257](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251223161559.png)
+![image-20251223161555257](https://janycode.github.io/img/posts/Vue2路由/20251223161559.png)
 
 
 
@@ -449,7 +449,7 @@ const routes = [
 
 效果：
 
-![image-20251223161739814](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251223161740.png)
+![image-20251223161739814](https://janycode.github.io/img/posts/Vue2路由/20251223161740.png)
 
 
 
@@ -766,7 +766,7 @@ export default {
 
 效果：
 
-![chrome-capture-2025-12-23](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251223175838.gif)
+![chrome-capture-2025-12-23](https://janycode.github.io/img/posts/Vue2路由/20251223175838.gif)
 
 
 
@@ -860,7 +860,7 @@ const routes = [
 ...
 ```
 
-![image-20251223190307239](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251223190308.png)
+![image-20251223190307239](https://janycode.github.io/img/posts/Vue2路由/20251223190308.png)
 
 
 

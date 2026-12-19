@@ -98,4 +98,4 @@ public class MyTomcatServer {
 </body>
 </html>
 ```
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316153527.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/自写Tomcat服务器/20230316153527.png)

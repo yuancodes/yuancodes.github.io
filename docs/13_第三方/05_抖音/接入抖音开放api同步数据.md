@@ -2,7 +2,7 @@
 order: 1
 title: 接入抖音开放api同步店铺数据
 date: 2024-11-13 15:54:23
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241115134719.png
+index_img: https://janycode.github.io/img/posts/接入抖音开放api同步数据/20241115134719.png
 tags:
 - 第三方
 - 抖音
@@ -11,7 +11,7 @@ categories:
 - 05_抖音
 ---
 
-![image-20241115134718073](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241115134719.png)
+![image-20241115134718073](https://janycode.github.io/img/posts/接入抖音开放api同步数据/20241115134719.png)
 
 参考资料:
 
@@ -85,9 +85,9 @@ b. ​自营开发者可以搭建自己的**网站**或**移动应用**等，将
 
 如：
 
-![image-20241115140159182](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241115140200.png)
+![image-20241115140159182](https://janycode.github.io/img/posts/接入抖音开放api同步数据/20241115140200.png)
 
-![image-20241115140215576](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241115140216.png)
+![image-20241115140215576](https://janycode.github.io/img/posts/接入抖音开放api同步数据/20241115140216.png)
 
 
 
@@ -108,7 +108,7 @@ b. ​自营开发者可以搭建自己的**网站**或**移动应用**等，将
 1. 注册账号: https://developer.open-douyin.com/docs/resource/zh-CN/developer/join/register
 2. 入驻认证: https://developer.open-douyin.com/docs/resource/zh-CN/developer/join/join-into-developer-platform
 
-![image-20241115142439404](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241115142440.png)
+![image-20241115142439404](https://janycode.github.io/img/posts/接入抖音开放api同步数据/20241115142440.png)
 
 
 

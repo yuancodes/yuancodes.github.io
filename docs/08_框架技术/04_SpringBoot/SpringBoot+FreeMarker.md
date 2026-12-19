@@ -11,7 +11,7 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20220306114112047](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220306114113.png)
+![image-20220306114112047](https://janycode.github.io/img/posts/SpringBoot-FreeMarker/20220306114113.png)
 
 官方文档: http://freemarker.foofun.cn/toc.html
 

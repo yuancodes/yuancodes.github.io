@@ -8,7 +8,7 @@ categories:
 - 02_Svn
 ---
 
-![svn](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711092153.jpg)
+![svn](https://janycode.github.io/img/posts/Svn-常用操作/20200711092153.jpg)
 
 
 
@@ -20,9 +20,9 @@ categories:
 > * `仓库名与项目名必须保持一致`，否则会导致 pom.xml 中无法找到父目录而报错！
 > * `删除 .idea 目录`，为了不影响 maven 仓库的路径设置。
 
-![image-20200819133339197](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200819133340.png)
+![image-20200819133339197](https://janycode.github.io/img/posts/Svn-常用操作/20200819133340.png)
 
-![image-20200819133325245](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200819133326.png)
+![image-20200819133325245](https://janycode.github.io/img/posts/Svn-常用操作/20200819133326.png)
 
 
 
@@ -30,19 +30,19 @@ categories:
 
 * 设置
 
-![image-20200818135759375](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200818135800.png)
+![image-20200818135759375](https://janycode.github.io/img/posts/Svn-常用操作/20200818135800.png)
 
 * 通过 SVN 版本库中的项目代码 → 创建项目
 
-![image-20200818133915712](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200818133916.png)
+![image-20200818133915712](https://janycode.github.io/img/posts/Svn-常用操作/20200818133916.png)
 
-![image-20200818135147660](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200818135148.png)
+![image-20200818135147660](https://janycode.github.io/img/posts/Svn-常用操作/20200818135148.png)
 
-![image-20200818134115659](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200818134116.png)
+![image-20200818134115659](https://janycode.github.io/img/posts/Svn-常用操作/20200818134116.png)
 
 * IDEA设置SVN自动忽略的文件
 
-![image-20200820201056298](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200820201057.png)
+![image-20200820201056298](https://janycode.github.io/img/posts/Svn-常用操作/20200820201057.png)
 
 
 
@@ -170,7 +170,7 @@ fi
 
 【安装注意事项】`一定一定一定要勾选，否则IDEA无法关联使用SVN！`
 
-![image-20200818134345888](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200818134347.png)
+![image-20200818134345888](https://janycode.github.io/img/posts/Svn-常用操作/20200818134347.png)
 
 
 

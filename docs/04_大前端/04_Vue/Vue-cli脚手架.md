@@ -10,7 +10,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/Vue-cli脚手架/20200723170735.png)
 
 参考资料：
 
@@ -51,23 +51,23 @@ vue create my-project
 vue ui
 ```
 
-![image-20251222124107668](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222124115.png)
+![image-20251222124107668](https://janycode.github.io/img/posts/Vue-cli脚手架/20251222124115.png)
 
-![image-20251222124322537](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222124323.png)
+![image-20251222124322537](https://janycode.github.io/img/posts/Vue-cli脚手架/20251222124323.png)
 
-![image-20251222124333470](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222124334.png)
+![image-20251222124333470](https://janycode.github.io/img/posts/Vue-cli脚手架/20251222124334.png)
 
-![image-20251222124451920](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222124452.png)
+![image-20251222124451920](https://janycode.github.io/img/posts/Vue-cli脚手架/20251222124452.png)
 
-![image-20251222124514115](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222124515.png)
+![image-20251222124514115](https://janycode.github.io/img/posts/Vue-cli脚手架/20251222124515.png)
 
-![image-20251222124615133](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222124615.png)
+![image-20251222124615133](https://janycode.github.io/img/posts/Vue-cli脚手架/20251222124615.png)
 
-![image-20251222124752661](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222124753.png)
+![image-20251222124752661](https://janycode.github.io/img/posts/Vue-cli脚手架/20251222124753.png)
 
 生成文件结构：
 
-![image-20251222124814788](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222124815.png)
+![image-20251222124814788](https://janycode.github.io/img/posts/Vue-cli脚手架/20251222124815.png)
 
 #### 1.1.3 启动项目
 
@@ -108,7 +108,7 @@ npm run lint
 
 ### 1.2 项目目录
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222154236.png)
+![img](https://janycode.github.io/img/posts/Vue-cli脚手架/20251222154236.png)
 
 ```bash
 .
@@ -675,7 +675,7 @@ export default {
 
 效果：
 
-![chrome-capture-2025-12-22](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222195258.gif)
+![chrome-capture-2025-12-22](https://janycode.github.io/img/posts/Vue-cli脚手架/20251222195258.gif)
 
 
 

@@ -12,7 +12,7 @@ categories:
 - 02_CSS
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251128131801.png)
 
 
 
@@ -25,7 +25,7 @@ categories:
 
 就是说，为元素指定的任何内边距和边框都将在`已设定的宽度和高度内进行绘制`，通过从已设定的宽度和高度分别减去边框和内边距才能得到内容的宽度和高度。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201122032.png)
+![img](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201122032.png)
 
 示例：
 
@@ -70,7 +70,7 @@ categories:
 
 效果：
 
-![image-20251201122748148](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201122749.png)
+![image-20251201122748148](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201122749.png)
 
 
 
@@ -113,7 +113,7 @@ categories:
 </html>
 ```
 
-![image-20251201123252797](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201123253.png)
+![image-20251201123252797](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201123253.png)
 
 
 
@@ -133,13 +133,13 @@ categories:
 
 **主轴与侧轴**，并不对应X轴或Y轴，主、侧只是参照物，比如 竖向也可以设置为主轴，那么横向为侧轴。
 
-![image-20251201160154267](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201160202.png)
+![image-20251201160154267](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201160202.png)
 
 调试小技巧：
 
 > 开发者工具中，样式内可以针对 flex 弹性盒子布局`快捷点击效果图`，进行子元素排列方式的对比和比较。
 
-![image-20251201195107078](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201195108.png)
+![image-20251201195107078](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201195108.png)
 
 
 
@@ -160,7 +160,7 @@ categories:
 * **column**：主轴为垂直方向，起点在上沿。
 * **column-reverse**：主轴为垂直方向，起点在下沿。
 
-![image-20251201162019813](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201162021.png)
+![image-20251201162019813](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201162021.png)
 
 ### 2.2 justify-content 主轴对齐方向★
 
@@ -179,7 +179,7 @@ categories:
 * [space-around](https://www.runoob.com/try/playit.php?f=playcss_justify-content&preval=space-around)：间隔相等，收尾占元素间距的一半。
 * [space-evenly](https://www.runoob.com/try/playit.php?f=playcss_justify-content&preval=space-evenly)：间隔相等。
 
-![image-20251201161618087](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201161619.png)
+![image-20251201161618087](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201161619.png)
 
 ### 2.3 align-items 侧轴对齐方向★
 
@@ -197,7 +197,7 @@ categories:
 * **center**：居中，侧轴的中点对齐（与 **justify-content: center** 一起，也可以 水平垂直居中）
 * **baseline**: 项目的第一行文字的基线对齐。
 
-![image-20251201163604090](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201163605.png)
+![image-20251201163604090](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201163605.png)
 
 
 
@@ -215,7 +215,7 @@ categories:
 - **wrap**：换行，第一行在上方。
 - **wrap-reverse**：换行，第一行在下方。
 
-![image-20251201162654336](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201162655.png)
+![image-20251201162654336](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201162655.png)
 
 
 
@@ -236,11 +236,11 @@ categories:
 * **space-between**：与交叉轴两端对齐，轴线之间的间隔平均分布。
 * **space-around**：每根轴线两侧的间隔都相等。所以，轴线之间的间隔比轴线与边框的间隔大一倍。
 
-![image-20251201163535914](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201163537.png)
+![image-20251201163535914](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201163537.png)
 
 ### 案例：京东手机端金刚区
 
-![image-20251201164822795](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201164823.png)
+![image-20251201164822795](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201164823.png)
 
 ```html
 <!DOCTYPE html>
@@ -408,7 +408,7 @@ categories:
 </html>
 ```
 
-![image-20251201170439748](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201170440.png)
+![image-20251201170439748](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201170440.png)
 
 
 
@@ -468,7 +468,7 @@ categories:
 </html>
 ```
 
-![image-20251201170813870](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201170814.png)
+![image-20251201170813870](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201170814.png)
 
 
 
@@ -482,7 +482,7 @@ categories:
 }
 ```
 
-![image-20251201171406797](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201171408.png)
+![image-20251201171406797](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201171408.png)
 
 ### 2.8 flex 项目剩余宽高★
 
@@ -555,7 +555,7 @@ flex: 1;  /* 占满剩余空间(横or纵)。如果同级多个元素都设置了
 </html>
 ```
 
-![image-20251201172624513](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201172625.png)
+![image-20251201172624513](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201172625.png)
 
 
 
@@ -601,7 +601,7 @@ flex: 1;  /* 占满剩余空间(横or纵)。如果同级多个元素都设置了
 
 效果：
 
-![image-20251201174455211](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201174456.png)
+![image-20251201174455211](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201174456.png)
 
 ### 案例：三栏布局-横
 
@@ -646,7 +646,7 @@ flex: 1;  /* 占满剩余空间(横or纵)。如果同级多个元素都设置了
 
 效果：
 
-![image-20251201174438206](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201174439.png)
+![image-20251201174438206](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201174439.png)
 
 
 
@@ -928,7 +928,7 @@ flex: 1;  /* 占满剩余空间(横or纵)。如果同级多个元素都设置了
 
 效果：
 
-![image-20251201194822711](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201194823.png)
+![image-20251201194822711](https://janycode.github.io/img/posts/CSS3怪异盒-弹性盒布局/20251201194823.png)
 
 
 

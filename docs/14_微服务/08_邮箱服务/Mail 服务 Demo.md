@@ -9,7 +9,7 @@ categories:
 - 08_邮箱服务
 ---
 
-![image-20200816135654108](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200816135655.png)
+![image-20200816135654108](https://janycode.github.io/img/posts/Mail-服务-Demo/20200816135655.png)
 
 ### 1. 服务 demo
 
@@ -84,7 +84,7 @@ feign:
 
 * spring 邮箱服务配置（补充）
 
-![springboot-mail](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200822131121.png)
+![springboot-mail](https://janycode.github.io/img/posts/Mail-服务-Demo/20200822131121.png)
 
 
 

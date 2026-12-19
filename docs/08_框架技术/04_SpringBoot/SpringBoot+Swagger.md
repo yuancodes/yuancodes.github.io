@@ -10,7 +10,7 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-Swagger/20200708160946.png)
 
 参考资料：https://www.springcloud.cc/spring-boot.html
 
@@ -60,7 +60,7 @@ public class SwaggerConfig {
 
 然后启动测试运行，访问：`http://localhost:8080/swagger-ui.html`，看到如下页面：
 
-![swagger1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200709210204.png)
+![swagger1](https://janycode.github.io/img/posts/SpringBoot-Swagger/20200709210204.png)
 
 
 
@@ -107,7 +107,7 @@ public class SwaggerConfig {
 
 再次启动测试运行，访问：`http://localhost:8080/swagger-ui.html`，看到如下页面：
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200709210448.png)
+![](https://janycode.github.io/img/posts/SpringBoot-Swagger/20200709210448.png)
 
 
 

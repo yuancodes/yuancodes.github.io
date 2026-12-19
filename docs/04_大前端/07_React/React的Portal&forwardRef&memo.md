@@ -12,7 +12,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React的Portal-forwardRef-memo/20260128100650181.png)
 
 
 
@@ -188,7 +188,7 @@ export default class Dialog extends Component {
 
 效果：
 
-![chrome-capture-2026-01-27 (2)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260127194026459.gif)
+![chrome-capture-2026-01-27 (2)](https://janycode.github.io/img/posts/React的Portal-forwardRef-memo/20260127194026459.gif)
 
 
 
@@ -259,7 +259,7 @@ const Child = forwardRef((props, ref) => {
 
 效果：
 
-![chrome-capture-2026-01-27 (3)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260127200610922.gif)
+![chrome-capture-2026-01-27 (3)](https://janycode.github.io/img/posts/React的Portal-forwardRef-memo/20260127200610922.gif)
 
 
 

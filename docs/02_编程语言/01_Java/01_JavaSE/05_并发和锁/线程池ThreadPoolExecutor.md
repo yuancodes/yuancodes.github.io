@@ -34,23 +34,23 @@ categories:
 
 原理：
 
-![image-20230716213710862](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230716213712.png)
+![image-20230716213710862](https://janycode.github.io/img/posts/线程池ThreadPoolExecutor/20230716213712.png)
 
 整个过程就像下面这个有趣的动画：
 
-![d38d89315298edf89732cd931ad145b9](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140045.gif)
+![d38d89315298edf89732cd931ad145b9](https://janycode.github.io/img/posts/线程池ThreadPoolExecutor/20230316140045.gif)
 
-> ![image-20200818082017332](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200818082018.png)
+> ![image-20200818082017332](https://janycode.github.io/img/posts/线程池ThreadPoolExecutor/20200818082018.png)
 >
 > OOM: Out Of Memory.
 
 #### ThreadPoolExecutor
 
-![image-20200818081923059](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200818081924.png)
+![image-20200818081923059](https://janycode.github.io/img/posts/线程池ThreadPoolExecutor/20200818081924.png)
 
-![image-20200818081943000](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200818081944.png)
+![image-20200818081943000](https://janycode.github.io/img/posts/线程池ThreadPoolExecutor/20200818081944.png)
 
-![image-20220320092924604](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220320092926.png)
+![image-20220320092924604](https://janycode.github.io/img/posts/线程池ThreadPoolExecutor/20220320092926.png)
 
 > 参数 6 threadFactory 和 7 handler 为可选参数，有其默认值。
 
@@ -85,7 +85,7 @@ r -> new Thread(r, "XX_Thread_" + r.hashCode()),
 * **ThreadPoolExecutor.DiscardPolicy**：不处理新任务，直接[丢弃]()掉。
 * **ThreadPoolExecutor.DiscardOldestPolicy**：[丢弃队列中最近]()的一个任务，执行当前任务。
 
-![image-20230716221234384](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230716221235.png)
+![image-20230716221234384](https://janycode.github.io/img/posts/线程池ThreadPoolExecutor/20230716221235.png)
 
 
 
@@ -95,7 +95,7 @@ r -> new Thread(r, "XX_Thread_" + r.hashCode()),
 
 ThreadPoolExecutor执行execute()方法原理：
 
-![image-20220320092514228](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220320092515.png)
+![image-20220320092514228](https://janycode.github.io/img/posts/线程池ThreadPoolExecutor/20220320092515.png)
 
 #### 使用
 
@@ -146,7 +146,7 @@ try {
 Runtime.getRuntime().availableProcessors();
 ```
 
-![image-20220320094550957](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220320094552.png)
+![image-20220320094550957](https://janycode.github.io/img/posts/线程池ThreadPoolExecutor/20220320094552.png)
 
 * CPU密集型任务
   

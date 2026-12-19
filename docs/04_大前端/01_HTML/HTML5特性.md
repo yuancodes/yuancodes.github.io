@@ -11,7 +11,7 @@ categories:
 - 01_HTML
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251125100838.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/HTML5特性/20251125100838.png)
 
 
 
@@ -19,19 +19,19 @@ categories:
 
 ## HTML5 语法
 
-![image-20251128165926672](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128165928.png)
+![image-20251128165926672](https://janycode.github.io/img/posts/HTML5特性/20251128165928.png)
 
 
 
 ## HTML5 新增语义化标签
 
-![image-20251128170344285](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128170345.png)
+![image-20251128170344285](https://janycode.github.io/img/posts/HTML5特性/20251128170345.png)
 
 
 
 ## 案例：语义化标签
 
-![image-20251128170759436](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128170801.png)
+![image-20251128170759436](https://janycode.github.io/img/posts/HTML5特性/20251128170801.png)
 
 ```html
 <!DOCTYPE html>
@@ -152,7 +152,7 @@ categories:
 
 效果：
 
-![image-20251128173800998](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128173802.png)
+![image-20251128173800998](https://janycode.github.io/img/posts/HTML5特性/20251128173802.png)
 
 ```html
     <style>
@@ -165,7 +165,7 @@ categories:
 <video src="./video.mp4" controls loop autoplay muted poster="./poster.jpg"></video>
 ```
 
-![image-20251128174633097](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128174634.png)
+![image-20251128174633097](https://janycode.github.io/img/posts/HTML5特性/20251128174634.png)
 
 
 
@@ -242,7 +242,7 @@ input 增强 type 属性可取的值：
 
 效果：
 
-![image-20251128180609064](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128180610.png)
+![image-20251128180609064](https://janycode.github.io/img/posts/HTML5特性/20251128180610.png)
 
 
 
@@ -281,7 +281,7 @@ input 增强 type 属性可取的值：
     </form>
 ```
 
-![image-20251128182315518](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128182316.png)
+![image-20251128182315518](https://janycode.github.io/img/posts/HTML5特性/20251128182316.png)
 
 
 
@@ -304,9 +304,9 @@ input 增强 type 属性可取的值：
     </datalist>
 ```
 
-![image-20251128181035195](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128181036.png)
+![image-20251128181035195](https://janycode.github.io/img/posts/HTML5特性/20251128181036.png)
 
-![image-20251128181046230](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128181047.png)
+![image-20251128181046230](https://janycode.github.io/img/posts/HTML5特性/20251128181047.png)
 
 
 

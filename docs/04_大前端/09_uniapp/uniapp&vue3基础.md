@@ -12,7 +12,7 @@ categories:
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204182332703.png)
+![img](https://janycode.github.io/img/posts/uniapp-vue3基础/20260204182332703.png)
 
 
 
@@ -37,9 +37,9 @@ HBuild X 开发工具：https://hx.dcloud.net.cn/
 
 ### 1.2 创建项目
 
-![image-20260204184825609](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204184826896.png)
+![image-20260204184825609](https://janycode.github.io/img/posts/uniapp-vue3基础/20260204184826896.png)
 
-![image-20260204185517015](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204185518714.png)
+![image-20260204185517015](https://janycode.github.io/img/posts/uniapp-vue3基础/20260204185518714.png)
 
 ### 1.3 验证运行
 
@@ -49,9 +49,9 @@ HBuild X 开发工具：https://hx.dcloud.net.cn/
 
 ② 运行到 微信开发者工具：
 
-![image-20260204190948927](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204190950046.png)
+![image-20260204190948927](https://janycode.github.io/img/posts/uniapp-vue3基础/20260204190950046.png)
 
-![image-20260204191003894](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204191004968.png)
+![image-20260204191003894](https://janycode.github.io/img/posts/uniapp-vue3基础/20260204191004968.png)
 
 
 
@@ -98,7 +98,7 @@ common/iconfont.css
 </style>
 ```
 
-![image-20260204195511088](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204195517012.png)
+![image-20260204195511088](https://janycode.github.io/img/posts/uniapp-vue3基础/20260204195517012.png)
 
 
 
@@ -178,7 +178,7 @@ https://uniapp.dcloud.net.cn/component/view.html
 
 创建页面使用 vue3 + 组合式api 方式：`使用 scss 的页面(组合式)` + `导航栏标题 navigationBarTitleText`
 
-![image-20260205110041243](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260205110042692.png)
+![image-20260205110041243](https://janycode.github.io/img/posts/uniapp-vue3基础/20260205110042692.png)
 
 对应 [page.json](https://uniapp.dcloud.net.cn/collocation/pages.html#pages) 也会创建出来路由：
 
@@ -775,7 +775,7 @@ $uni-color-primary: #007aff;
   },
 ```
 
-![image-20260206105619468](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206105621025.png)
+![image-20260206105619468](https://janycode.github.io/img/posts/uniapp-vue3基础/20260206105621025.png)
 
 ### 3.4 配置 manifest.json
 
@@ -862,7 +862,7 @@ setTimeout(function () {
 }, 2000);
 ```
 
-![image-20260206115630709](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206115631762.png)
+![image-20260206115630709](https://janycode.github.io/img/posts/uniapp-vue3基础/20260206115631762.png)
 
 ### 3.8 showModal 模态框
 
@@ -887,7 +887,7 @@ setTimeout(function () {
   });
 ```
 
-![image-20260206115613147](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206115614475.png)
+![image-20260206115613147](https://janycode.github.io/img/posts/uniapp-vue3基础/20260206115614475.png)
 
 ### 3.9 showActionSheet 弹出菜单
 
@@ -911,7 +911,7 @@ setTimeout(function () {
   });
 ```
 
-![image-20260206115552150](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206115553872.png)
+![image-20260206115552150](https://janycode.github.io/img/posts/uniapp-vue3基础/20260206115553872.png)
 
 ### 3.10 动态设置导航条
 
@@ -928,9 +928,9 @@ setTimeout(() => {
 }, 2000);
 ```
 
-![image-20260206120057869](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206120059265.png)
+![image-20260206120057869](https://janycode.github.io/img/posts/uniapp-vue3基础/20260206120059265.png)
 
-![image-20260206120334426](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206120335688.png)
+![image-20260206120334426](https://janycode.github.io/img/posts/uniapp-vue3基础/20260206120335688.png)
 
 ### 3.11 setTabBar 和 下拉刷新
 
@@ -958,7 +958,7 @@ onLaunch: () => {
 </script>
 ```
 
-![image-20260206121857747](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206121859029.png)
+![image-20260206121857747](https://janycode.github.io/img/posts/uniapp-vue3基础/20260206121859029.png)
 
 ```js
 <script setup>

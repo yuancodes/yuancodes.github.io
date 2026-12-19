@@ -11,7 +11,7 @@ categories:
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204182332703.png)
+![img](https://janycode.github.io/img/posts/webpack入门/20260204182332703.png)
 
 参考：
 

@@ -67,7 +67,7 @@ categories:
 
 从未来的趋势来看，G1是官方维护和更为推崇的垃圾回收器。
 
-![image-20230224112701123](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224112702.png)
+![image-20230224112701123](https://janycode.github.io/img/posts/4Cpu8G的JVM参数设置方案/20230224112702.png)
 
 业务系统:
 
@@ -146,7 +146,7 @@ CMS主要是针对老年代的回收器，老年代是标记-清除，默认会�
 年轻代大小2g，eden与survivor的比例为8:1:1，也就是1.6g:0.2g:0.2g
 ```
 
-![image-20230224133903637](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224133905.png)
+![image-20230224133903637](https://janycode.github.io/img/posts/4Cpu8G的JVM参数设置方案/20230224133905.png)
 
 survivor达到200m，如果几十兆对象到底survivor， survivor 也不一定超过 50%
 
@@ -429,7 +429,7 @@ ZGC （Z Garbage Collector）是一款由Oracle公司研发的，以低延迟为
 
 先回顾一下**方法区**吧,看看虚拟机运行时数据内存图，如下:
 
-![image-20230224173756894](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224173758.png)
+![image-20230224173756894](https://janycode.github.io/img/posts/4Cpu8G的JVM参数设置方案/20230224173758.png)
 
 方法区和堆一样，是各个线程共享的内存区域，它用于存储已被虚拟机加载的类信息、常量、静态变量、即时编译后的代码等数据。
 
@@ -451,7 +451,7 @@ ZGC （Z Garbage Collector）是一款由Oracle公司研发的，以低延迟为
 
 永久代的方法区，和堆使用的物理内存是连续的。堆和方法区的物理存储：
 
-![image-20230224173824837](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224173825.png)
+![image-20230224173824837](https://janycode.github.io/img/posts/4Cpu8G的JVM参数设置方案/20230224173825.png)
 
 **永久代**是通过以下这两个参数配置大小的~
 
@@ -464,7 +464,7 @@ JDK8之后，方法区存在于元空间(Metaspace)。
 
 物理内存不再与堆连续，而是直接存在于本地内存中，理论上机器**内存有多大，元空间就有多大**。
 
-![image-20230224173915737](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230224173916.png)
+![image-20230224173915737](https://janycode.github.io/img/posts/4Cpu8G的JVM参数设置方案/20230224173916.png)
 
 可以通过以下的参数来设置元空间的大小：
 

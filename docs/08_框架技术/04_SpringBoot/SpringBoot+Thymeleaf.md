@@ -11,7 +11,7 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-Thymeleaf/20200708160946.png)
 
 参考资料：https://www.springcloud.cc/spring-boot.html
 
@@ -29,9 +29,9 @@ Freemarker、JSP差不多
 
 * 表达式：可以获取域中的的内容，并且进行技术处理
 
-![image-20200711001027129](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711001028.png)
+![image-20200711001027129](https://janycode.github.io/img/posts/SpringBoot-Thymeleaf/20200711001028.png)
 
-![image-20200711001043090](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711001044.png)
+![image-20200711001043090](https://janycode.github.io/img/posts/SpringBoot-Thymeleaf/20200711001044.png)
 
 ```html
    xmlns:th="http://www.thymeleaf.org"
@@ -45,7 +45,7 @@ Freemarker、JSP差不多
     th:xxx=“${属性名称}” 
 
 
-![image-20200711001151432](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711001152.png)
+![image-20200711001151432](https://janycode.github.io/img/posts/SpringBoot-Thymeleaf/20200711001152.png)
 
 * 分支和循环
     th:if="条件验证" 

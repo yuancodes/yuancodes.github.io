@@ -11,7 +11,7 @@ categories:
 
 
 
-![001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/001.png)
+![001](https://janycode.github.io/img/posts/MyBatis-逆向工程/001.png)
 
 
 
@@ -54,7 +54,7 @@ categories:
 
 其实 使用 JavaSE、或者 通过 Maven 创建 SpringMVC 的web工程也可以（pom导入依赖很方便），此处单独拷贝的 jar 包。
 
-![image-20200625075438785](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200625075439.png)
+![image-20200625075438785](https://janycode.github.io/img/posts/MyBatis-逆向工程/20200625075439.png)
 
 #### 3.2 GeneratorSqlmap
 
@@ -193,7 +193,7 @@ log4j.logger.java.sql.PreparedStatement=DEBUG
 
 #### 3.5 测试生成(图)
 
-![image-20200625075911068](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200625075932.png)
+![image-20200625075911068](https://janycode.github.io/img/posts/MyBatis-逆向工程/20200625075932.png)
 
 #### 3.6 检查确认
 
@@ -209,7 +209,7 @@ log4j.logger.java.sql.PreparedStatement=DEBUG
 
 如图：
 
-![image-20200628134209165](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200628134210.png)
+![image-20200628134209165](https://janycode.github.io/img/posts/MyBatis-逆向工程/20200628134210.png)
 
 
 
@@ -219,15 +219,15 @@ log4j.logger.java.sql.PreparedStatement=DEBUG
 
 1. superClass**:** 继承配置 extends `BaseEntityKey` 已经包含主键id、创建人、创建时间、更新人、更新时间
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260417202312735.png)
+![img](https://janycode.github.io/img/posts/MyBatis-逆向工程/20260417202312735.png)
 
 2. 类和xml中property都使用驼峰格式，@TableField 使用真实列注解
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260417202318599.png)
+![img](https://janycode.github.io/img/posts/MyBatis-逆向工程/20260417202318599.png)
 
 3. 生成结果，拷贝到代码规范的目录中
 
-![image-20260417202031912](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260417202329364.png)
+![image-20260417202031912](https://janycode.github.io/img/posts/MyBatis-逆向工程/20260417202329364.png)
 
 ### 2. 微改
 

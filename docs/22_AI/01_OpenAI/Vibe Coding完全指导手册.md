@@ -2,7 +2,7 @@
 order: 12
 title: Vibe Coding完全指导手册
 date: 2025-10-10 22:46:04
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260103104344816.png
+index_img: https://janycode.github.io/img/posts/Vibe-Coding完全指导手册/20260103104344816.png
 tags:
   - 第三方
   - OpenAI
@@ -12,7 +12,7 @@ categories:
   - 01_OpenAI
 ---
 
-![image-20260103104343566](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260103104344816.png)
+![image-20260103104343566](https://janycode.github.io/img/posts/Vibe-Coding完全指导手册/20260103104344816.png)
 
 ## Vibe Coding
 

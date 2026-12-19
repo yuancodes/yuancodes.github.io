@@ -13,7 +13,7 @@ categories:
 
 
 
-![image-20200620175456961](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200620175458.png)
+![image-20200620175456961](https://janycode.github.io/img/posts/SpringMVC-文件上传下载/20200620175458.png)
 
 参考资料：https://spring-mvc.linesh.tw/
 
@@ -24,7 +24,7 @@ categories:
 SpringMVC 框架提供了 `MultipartFile` 对象，该对象表示上传的文件，要求变量名称必须和表单 file 标签的
 name属性名称相同。
 
-![文件上传](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200623082811.jpg)
+![文件上传](https://janycode.github.io/img/posts/SpringMVC-文件上传下载/20200623082811.jpg)
 
 1. 在 pom.xml 文件中导入依赖 `commons-fileupload`
 

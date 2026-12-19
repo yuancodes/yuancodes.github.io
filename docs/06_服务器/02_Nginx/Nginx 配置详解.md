@@ -10,7 +10,7 @@ categories:
 - 02_Nginx
 ---
 
-![image-20200719221339233](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200719221340.png)
+![image-20200719221339233](https://janycode.github.io/img/posts/Nginx-配置详解/20200719221340.png)
 
 
 
@@ -28,7 +28,7 @@ categories:
 
 官网下载地址：https://nginx.org/en/download.html
 
-![image-20240730090645157](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240730090646.png)
+![image-20240730090645157](https://janycode.github.io/img/posts/Nginx-配置详解/20240730090646.png)
 
 如下载 1.18.0
 
@@ -263,7 +263,7 @@ location = /50x.html {
 
 阿里云域名解析配置：
 
-![image-20250327103058414](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250327103059.png)
+![image-20250327103058414](https://janycode.github.io/img/posts/Nginx-配置详解/20250327103059.png)
 
 nginx配置如下：
 

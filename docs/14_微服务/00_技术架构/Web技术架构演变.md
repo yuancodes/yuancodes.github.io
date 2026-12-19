@@ -18,7 +18,7 @@ categories:
 
 |                           单体架构                           |
 | :----------------------------------------------------------: |
-| ![1585843668063](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711140948.png) |
+| ![1585843668063](https://janycode.github.io/img/posts/Web技术架构演变/20200711140948.png) |
 
 > `单体架构（Monolithic）`
 >
@@ -34,7 +34,7 @@ categories:
 
 |                       单体架构搭建集群                       |
 | :----------------------------------------------------------: |
-| ![1585843906858](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711141051.png) |
+| ![1585843906858](https://janycode.github.io/img/posts/Web技术架构演变/20200711141051.png) |
 
 > `SOA 架构（Service-Oriented Architecture）`
 >
@@ -58,7 +58,7 @@ categories:
 
 |                          插入中间件                          |
 | :----------------------------------------------------------: |
-| ![1585844482529](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711141155.png) |
+| ![1585844482529](https://janycode.github.io/img/posts/Web技术架构演变/20200711141155.png) |
 
 
 
@@ -68,7 +68,7 @@ categories:
 
 |                          垂直架构图                          |
 | :----------------------------------------------------------: |
-| ![1585847030433](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711141300.png) |
+| ![1585847030433](https://janycode.github.io/img/posts/Web技术架构演变/20200711141300.png) |
 
 > `微服务架构（Microservices）`
 >
@@ -102,7 +102,7 @@ categories:
 
 |                         分布式架构图                         |
 | :----------------------------------------------------------: |
-| ![1585848961779](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711141409.png) |
+| ![1585848961779](https://janycode.github.io/img/posts/Web技术架构演变/20200711141409.png) |
 
 
 
@@ -112,7 +112,7 @@ categories:
 
 |                  分布式架构下，实现异步通讯                  |
 | :----------------------------------------------------------: |
-| ![1585849391375](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711141459.png) |
+| ![1585849391375](https://janycode.github.io/img/posts/Web技术架构演变/20200711141459.png) |
 
 
 
@@ -128,7 +128,7 @@ categories:
 
 |    Eureka 实现通讯地址维护，Robbin 实现服务之间的负载均衡    |
 | :----------------------------------------------------------: |
-| ![1585849876030](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711141619.png) |
+| ![1585849876030](https://janycode.github.io/img/posts/Web技术架构演变/20200711141619.png) |
 
 
 
@@ -140,7 +140,7 @@ categories:
 
 |        使用Hystrix帮提供断路器和隔离，并最终服务降级         |
 | :----------------------------------------------------------: |
-| ![1585897439571](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711141716.png) |
+| ![1585897439571](https://janycode.github.io/img/posts/Web技术架构演变/20200711141716.png) |
 
 
 
@@ -150,7 +150,7 @@ categories:
 
 |                    基于MyCat实现分库分表                     |
 | :----------------------------------------------------------: |
-| ![1585898484063](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711141745.png) |
+| ![1585898484063](https://janycode.github.io/img/posts/Web技术架构演变/20200711141745.png) |
 
 
 
@@ -162,7 +162,7 @@ categories:
 
 |           微服务架构，在分布式架构的基础上再次拆分           |
 | :----------------------------------------------------------: |
-| ![1585899589634](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711141827.png) |
+| ![1585899589634](https://janycode.github.io/img/posts/Web技术架构演变/20200711141827.png) |
 
 > `后微服务时代（Cloud Native）`
 >
@@ -176,7 +176,7 @@ categories:
 
 |                       Docker容器化技术                       |
 | :----------------------------------------------------------: |
-| ![1585909219218](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711141856.png) |
+| ![1585909219218](https://janycode.github.io/img/posts/Web技术架构演变/20200711141856.png) |
 
 
 
@@ -223,4 +223,4 @@ categories:
 
 是让开发者只需要纯粹地关注业务，不需要考虑技术组件，后端的技术组件是现成的，可以直接取用，没有采购、版权和选型的烦恼；不需要考虑如何部署，部署过程完全是托管到云端的，工作由云端自动完成；不需要考虑算力，有整个数据中心支撑，算力可以认为是无限的；也不需要操心运维，维护系统持续平稳运行是云计算服务商的责任而不再是开发者的责任。
 
-![image-20241113153532276](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241113153533.png)
+![image-20241113153532276](https://janycode.github.io/img/posts/Web技术架构演变/20241113153533.png)

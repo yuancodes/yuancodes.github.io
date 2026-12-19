@@ -11,7 +11,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React-AntDesign组件库/20260128100650181.png)
 
 参考：
 
@@ -248,7 +248,7 @@ const CarouselApp = () => (
 );
 ```
 
-![image-20260126105510077](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126105511293.png)
+![image-20260126105510077](https://janycode.github.io/img/posts/React-AntDesign组件库/20260126105511293.png)
 
 
 
@@ -324,7 +324,7 @@ export default function Tabbar() {
 }
 ```
 
-![image-20260126133109891](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126133110799.png)
+![image-20260126133109891](https://janycode.github.io/img/posts/React-AntDesign组件库/20260126133110799.png)
 
 
 
@@ -399,7 +399,7 @@ const mapDispatchToProps = {
 export default connect(mapStateToProps, mapDispatchToProps)(Cinema)
 ```
 
-![image-20260126133224073](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126133225220.png)
+![image-20260126133224073](https://janycode.github.io/img/posts/React-AntDesign组件库/20260126133225220.png)
 
 
 
@@ -466,7 +466,7 @@ export default function Film() {
 }
 ```
 
-![image-20260126133427912](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126133429206.png)
+![image-20260126133427912](https://janycode.github.io/img/posts/React-AntDesign组件库/20260126133429206.png)
 
 #### SearchBar 搜索框
 
@@ -533,7 +533,7 @@ export default function Search() {
 }
 ```
 
-![image-20260126133539597](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126133542776.png)
+![image-20260126133539597](https://janycode.github.io/img/posts/React-AntDesign组件库/20260126133542776.png)
 
 
 

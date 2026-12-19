@@ -11,7 +11,7 @@ categories:
 - 06_Servlet
 ---
 
-![request请求对象、response响应对象](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142521.png)
+![request请求对象、response响应对象](https://janycode.github.io/img/posts/request-response/20230316142521.png)
 
 ### 1. HttpServlet中 request 请求对象
 #### 1.1 操作请求行

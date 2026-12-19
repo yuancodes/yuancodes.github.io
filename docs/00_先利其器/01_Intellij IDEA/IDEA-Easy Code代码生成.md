@@ -14,7 +14,7 @@ categories:
 Easycode是idea的一个插件，可以直接对数据的表生成entity,controller,service,dao,mapper,无需任何编码，简单而强大。
 ### 1. 安装(EasyCode)
 我这里的话是已经装好了。
-![image-20230316112535426](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112536.png)
+![image-20230316112535426](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112536.png)
 
 
 建议再安装一个插件，叫做`Lombok`。  
@@ -39,24 +39,24 @@ SET FOREIGN_KEY_CHECKS = 1;
 在这个之前，新建一个Spring Boot项目，这个应该是比较简单的。
 
 建好Spring Boot项目之后，如下图所示，找到这个Database
-![image-20230316112736674](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112737.png)
+![image-20230316112736674](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112737.png)
 
 按照如下图所示进行操作：
-![image-20230316112749488](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112750.png)
+![image-20230316112749488](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112750.png)
 
 然后填写数据库名字，用户名，密码。点击OK即可。这样的话，IDEA连接数据库就完事了。
-![image-20230316112802344](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112803.png)
+![image-20230316112802344](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112803.png)
 
 ### 4. 开始生成代码
-![image-20230316112813421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112814.png)
+![image-20230316112813421](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112814.png)
 
 在这个里面找到你想生成的表，然后右键，就会出现如下所示的截面。
 
-![image-20230316112840137](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112840.png)
+![image-20230316112840137](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112840.png)
 
 勾选你需要生成的代码，点击OK。
 这样的话就完成了代码的生成了，生成的代码如下图所示：
-![image-20230316112852694](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112853.png)
+![image-20230316112852694](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112853.png)
 
 ### 5. 配置文件：pom.xml
 ```xml
@@ -126,11 +126,11 @@ mybatis:
 
 在启动项目之前，我们需要先修改两个地方。
 在dao层加上@mapper注解：
-![image-20230316112909030](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112909.png)
+![image-20230316112909030](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112909.png)
 在启动类里面加上@MapperScan("com.vue.demo.dao")注解：
-![image-20230316112920707](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112921.png)
+![image-20230316112920707](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112921.png)
 启动项目：
-![image-20230316112930140](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112931.png)
+![image-20230316112930140](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112931.png)
 
 测试一下：
-![image-20230316112942459](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112943.png)
+![image-20230316112942459](https://janycode.github.io/img/posts/IDEA-Easy-Code代码生成/20230316112943.png)

@@ -39,7 +39,7 @@ if (value == expectedValue) {
 CAS可以看做是`乐观锁`（对比数据库的悲观、乐观锁）的一种实现方式，Java原子类中的递增操 作就通过CAS自旋实现的。 CAS是一种`无锁算法`，**在不使用锁（没有线程被阻塞）的情况下实现多线程之间的变量同步**。
 
 
-![image-20230602175604387](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602175605.png)
+![image-20230602175604387](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602175605.png)
 
 - 首先读取内存中的实际值v 如果和自己的值E相等，计算赋值给更新的值 U 成功则返回 U 
 - 上面更新失败，则继续重试，成功则返回，失败则继续重试。
@@ -50,7 +50,7 @@ CAS可以看做是`乐观锁`（对比数据库的悲观、乐观锁）的一种
 
 CAS 操作是由 Unsafe 类提供支持的，该类定义了三种针对不同类型变量的 CAS 操 作
 
-![image-20230602212021484](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602212023.png)
+![image-20230602212021484](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602212023.png)
 
 可以看到是本地方法，是由 JVM 实现的。 接收四个参数分别是：
 
@@ -67,16 +67,16 @@ CAS 虽然解决了原子性，但是有一些问题：
 ### 4.1 ABA问题
 
 
-![image-20230602212115550](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602212116.png)
+![image-20230602212115550](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602212116.png)
 
 当有多个线程对一个原子类进行操作的时候，某个线程在短时间内将原子类的值A修改为B，又马上将其修改为A，此时其他线程不感知，还是会修改成功。
 
 
-![image-20230602212145427](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602212146.png)
+![image-20230602212145427](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602212146.png)
 
 main 线程不清楚另一个线程对这个变量进行了修改，可能误认为没有更改过。 
 
-![image-20230602212204663](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602212205.png)
+![image-20230602212204663](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602212205.png)
 
 ### 4.2 ABA问题的解决
 
@@ -130,7 +130,7 @@ main 线程不清楚另一个线程对这个变量进行了修改，可能误认
 
 可以看到结果最后值还是 1 但是版本号已经是 4 了，已经变了三个版本了。
 
-![image-20230602214322537](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602214324.png)
+![image-20230602214322537](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602214324.png)
 
 reference即我们实际存储的变量，stamp是版本，每次修改可以通过+1保证版本唯一性。这样就可以保证每次修改后的版本也会往上递增。
 
@@ -169,7 +169,7 @@ reference即我们实际存储的变量，stamp是版本，每次修改可以通
 ```
 
 
-![image-20230602214606736](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602214608.png)
+![image-20230602214606736](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602214608.png)
 
 ## 5.Atomic原子操作类
 
@@ -178,7 +178,7 @@ reference即我们实际存储的变量，stamp是版本，每次修改可以通
 Java 中已经有了 CAS 为什么还需要提供Atomic原子操作类操作。
 
 
-![image-20230602214758836](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602214800.png)
+![image-20230602214758836](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602214800.png)
 
 在 Java 并发编程中很容易出现一些并发安全问题，比如i++操作，多个线程并行就有可能获取不到正确的值，解决这个问题最基本的操作是加锁保证线程安全，但是锁这个操作太重了，不是一种很高效的解决方案。
 
@@ -218,7 +218,7 @@ public final int getAndSet(int newValue) {
 
 先比较计算，成功则返回，失败则继续重试：
 
-![image-20230602215410872](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602215412.png)
+![image-20230602215410872](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602215412.png)
 
 以原子的方式将实例中的原值进行加1操作，并返回最终相加后的结果
 
@@ -238,7 +238,7 @@ public final int addAndGet(int delta) {
 
 可以看到底层是使用unsasfe cpu指令级原子操作，并且值用 volatile 修饰对每个线程可见，保证可见性。
 
-![image-20230602215619829](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602215621.png)
+![image-20230602215619829](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602215621.png)
 
 
 
@@ -270,12 +270,12 @@ System.out.println(aiArray.compareAndSet(1, 2, 3));
 
 结果 
 
-![image-20230602220539080](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602220540.png)
+![image-20230602220539080](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602220540.png)
 
 可以看到基本方法一直，只不过数组是对 Index 操作的：
 
 
-![image-20230602220650127](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602220651.png)
+![image-20230602220650127](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602220651.png)
 
 ### 5.4 原子更新引用类型
 
@@ -362,24 +362,24 @@ AtomicLong中有个内部变量value保存着实际的long值，所有的操作�
 也就是说，高并发环境下，value变量其实是一个热点，也就是N个线程竞争 一个热点。LongAdder的基本思路就是分散热点，将value值分散到一个数组中，不同线程会命中到数组的不同槽中，各个线程只对自己槽中的那个值进行CAS操作，这样热点就被分散了，冲突的概率就小很多。如果要获取真正的long值，只要将各个槽中的变量值累加返回。
 
 
-![image-20230602221936354](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602221937.png)
+![image-20230602221936354](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602221937.png)
 
 LongAdder内部有一个base变量，一个Cell[]数组： base变量：非竞态条件下，直接累加到该变量上 Cell[]数组：竞态条件下，累加个各个线程自己的槽Cell[i]中。
 
 定义了一个内部Cell类，这就是我们之前所说的槽，每个Cell对象存有一个value值，可以通过 Unsafe来CAS操作它的值。
 
-![image-20230602222035631](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602222036.png)
+![image-20230602222035631](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602222036.png)
 
 LongAdder中add方法：
 
 
-![image-20230602222045851](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602222046.png)
+![image-20230602222045851](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602222046.png)
 
 Cell[] 是否初始化，cells是null 则没有则初始化，casBase 方法 b=base值，这个是cas原子操作，表明没有竞争。 如果出现了冲突，则再判断 cells 是否初始化，出现冲突更新base 更新base冲突则查看 一个线程base原子操作，另一个失败则进行 cells初始化 初始化了则 定位hash 指定到 Cell 数组指定曹中，使用cas更新每个槽里的值。
 
 最后将每个槽和base相加起来：
 
-![image-20230602222117092](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230602222118.png)
+![image-20230602222117092](https://janycode.github.io/img/posts/CAS与Atomic原子操作类/20230602222118.png)
 
 由于计算总和时没有对Cell数组进行加锁，所以在累加过程中可能有其他线程对Cell中的值进 行了修改，也有可能对数组进行了扩容，所以sum返回的值并不是非常精确的，其返回值并不是 一个调用sum方法时的原子快照值。
 

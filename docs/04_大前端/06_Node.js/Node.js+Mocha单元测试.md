@@ -12,7 +12,7 @@ categories:
 - 06_Node.js
 ---
 
-![image-20260113102144733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113102145988.png)
+![image-20260113102144733](https://janycode.github.io/img/posts/Node.js-Mocha单元测试/20260113102145988.png)
 
 参考：
 
@@ -161,7 +161,7 @@ npm test 单元测试结果：
 
 ### 2.3 断言库
 
-![image-20260119170715969](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260119170717405.png)
+![image-20260119170715969](https://janycode.github.io/img/posts/Node.js-Mocha单元测试/20260119170717405.png)
 
 mocha 允许使用你喜欢的断言库，如 assert 是 node 内置的断言库，如果能够抛出一个错误，它就能运行。上述断言库都可以使用。
 

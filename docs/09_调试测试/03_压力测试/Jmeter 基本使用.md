@@ -21,11 +21,11 @@ categories:
 
 2.选择进行下载，下载下来为一个压缩包，解压即可。
 
-![image-20201008222343114](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008222344.png)
+![image-20201008222343114](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008222344.png)
 
 3.下载jmeter5.3对应jdk1.8的版本。然后就进行解压。
 
-![image-20201008223522264](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008223523.png)
+![image-20201008223522264](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008223523.png)
 
 个人认为要注意3点：
 
@@ -41,13 +41,13 @@ categories:
 
  1.）  电脑桌面 >> “计算机”图标 >> 鼠标右键选择“属性” >> 点击高级系统设置 >> 高级---》环境变量页面
 
-![image-20201008223740595](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008223742.png)
+![image-20201008223740595](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008223742.png)
 
 2） 开始配置环境变量了。在系统变量框，点击“新建”一个系统变量：`JMETER_HOME`,值为解压的`jmeter安装路径`。然后点击确定保存即可
 
 3）配置`classpath`变量，没有的话也要按照上面步骤进行新建，有的话直接进行选中，点击编辑即可。变量值固定为：`;%JMETER_HOME%\lib\ext\ApacheJMeter_core.jar;%JMETER_HOME%\lib\jorphan.jar;%JMETER_HOME%\lib/logkit-2.0.jar` 做完之后一定要保存，不确定的话可以直接点击确定按钮直到退到我的电脑页面
 
-![image-20201008224031799](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224033.png)
+![image-20201008224031799](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224033.png)
 
 4）基本配置完成，然后验证一下是否配置正确，是否可用。
 
@@ -57,15 +57,15 @@ categories:
 
 2.还有一个界面是jmeter工作页面，可以在里面进行相关的操作.具体如图
 
- ![image-20201008224104966](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224105.png)
+ ![image-20201008224104966](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224105.png)
 
 5）确认安装是否成功，双击jmeter.bat或者以管理员方式运行，页面如下：
 
- ![image-20201008224130280](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224131.png)
+ ![image-20201008224130280](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224131.png)
 
 6）jmeter的工作区域如下：，我们每次使用jmeter的首先打开方式就是进入bin文件下双击这个jmeter.bat，如果觉得麻烦，可以鼠标右键快捷方式发送电脑桌面，就会方便很多。
 
-![image-20201008224146681](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224147.png)
+![image-20201008224146681](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224147.png)
 
  
 
@@ -73,43 +73,43 @@ categories:
 
 先设置中文：
 
-![image-20201008224512468](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224513.png)
+![image-20201008224512468](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224513.png)
 
 1、添加本次测试计划 （右键-->添加-->Threads（Users）-->线程组）
 
-![image-20201008224551355](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224552.png)
+![image-20201008224551355](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224552.png)
 
 2、设置线程数 （所谓线程数就是并发用户数）
 
-![image-20201008224609501](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224610.png)
+![image-20201008224609501](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224610.png)
 
 3、添加协议及相关配置信息
 
-![image-20201008224648099](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224649.png)
+![image-20201008224648099](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224649.png)
 
 如有参数，设置参数即可。
 
 4、为线程添加监听器
 
-![image-20201008224724705](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224725.png)
+![image-20201008224724705](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224725.png)
 
 5、启动测试
 
- ![image-20201008224815170](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224816.png)
+ ![image-20201008224815170](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224816.png)
 
 6、查看报告
 
 查看结果树
 
-![image-20201008224907619](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224908.png)
+![image-20201008224907619](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224908.png)
 
 聚合报告
 
-![image-20201008224954571](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008224955.png)
+![image-20201008224954571](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008224955.png)
 
 图形结果
 
-![image-20201008225024120](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008225025.png)
+![image-20201008225024120](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008225025.png)
 
 至此，基本测试已完成！
 
@@ -127,13 +127,13 @@ categories:
 >
 > 将参数赋值给另外的一个参数：
 >
-> ![image-20201008225528642](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008225530.png)
+> ![image-20201008225528642](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008225530.png)
 
 1.tools >> 打开函数助手 >> 选择_RandomString函数 >> 填入对应的参数
 
-![image-20201008225101197](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008225102.png)
+![image-20201008225101197](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008225102.png)
 
 2.拷贝生成的函数变量（点生成后实际自动拷贝了），在请求参数值里粘贴
 
-![image-20201008225223899](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201008225224.png)
+![image-20201008225223899](https://janycode.github.io/img/posts/Jmeter-基本使用/20201008225224.png)
 

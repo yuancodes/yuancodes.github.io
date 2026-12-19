@@ -9,7 +9,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React生命周期/20260128100650181.png)
 
 参考：
 
@@ -26,7 +26,7 @@ categories:
 * Updating(更新|运行中)：正在被重新渲染 (render` → `componentDidUpdate)
 * Unmounting(卸载|销毁)：已移出真实 DOM (componentWillUnmount)
 
-![react生命周期](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122125012698.png)
+![react生命周期](https://janycode.github.io/img/posts/React生命周期/20260122125012698.png)
 
 |       生命周期        |                   具体方法                   | React 17 支持情况  |                     React 19 支持情况                      |                           核心说明                           |
 | :-------------------: | :------------------------------------------: | :----------------: | :--------------------------------------------------------: | :----------------------------------------------------------: |
@@ -105,7 +105,7 @@ export default function App() {
 
 效果：
 
-![chrome-capture-2026-01-22 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122171233482.gif)
+![chrome-capture-2026-01-22 (1)](https://janycode.github.io/img/posts/React生命周期/20260122171233482.gif)
 
 
 
@@ -263,7 +263,7 @@ export default ParentComponent
 
 效果：
 
-![chrome-capture-2026-01-22 (2)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122172305582.gif)
+![chrome-capture-2026-01-22 (2)](https://janycode.github.io/img/posts/React生命周期/20260122172305582.gif)
 
 
 
@@ -331,7 +331,7 @@ export default Parent
 
 效果：
 
-![image-20260122172843733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122172844982.png)
+![image-20260122172843733](https://janycode.github.io/img/posts/React生命周期/20260122172844982.png)
 
 
 
@@ -441,7 +441,7 @@ export default ScrollList
 
 效果：
 
-![chrome-capture-2026-01-22 (3)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122174609168.gif)
+![chrome-capture-2026-01-22 (3)](https://janycode.github.io/img/posts/React生命周期/20260122174609168.gif)
 
 
 
@@ -548,7 +548,7 @@ class Box extends Component {
 
 效果：
 
-![image-20260122141721792](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122141722952.png)
+![image-20260122141721792](https://janycode.github.io/img/posts/React生命周期/20260122141722952.png)
 
 
 
@@ -690,7 +690,7 @@ export default App
 
 效果：
 
-![chrome-capture-2026-01-22 (4)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122175443844.gif)
+![chrome-capture-2026-01-22 (4)](https://janycode.github.io/img/posts/React生命周期/20260122175443844.gif)
 
 ## 2. 性能优化
 
@@ -875,7 +875,7 @@ export default class SwiperItem extends Component {
 
 效果：
 
-![chrome-capture-2026-01-22 (5)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122184231352.gif)
+![chrome-capture-2026-01-22 (5)](https://janycode.github.io/img/posts/React生命周期/20260122184231352.gif)
 
 
 

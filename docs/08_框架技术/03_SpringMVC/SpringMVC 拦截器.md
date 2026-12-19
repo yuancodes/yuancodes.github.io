@@ -14,7 +14,7 @@ categories:
 
 
 
-![image-20200620175456961](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200620175458.png)
+![image-20200620175456961](https://janycode.github.io/img/posts/SpringMVC-拦截器/20200620175458.png)
 
 参考资料：https://spring-mvc.linesh.tw/
 
@@ -113,7 +113,7 @@ public String testInterceptor(){
 > * (2个拦截器时) 拦截器1 preHandle 不放行，postHandle 和 afterCompletion 不会执行。
 > * (2个拦截器时) 拦截器1 preHandle 不放行，拦截器2不执行。
 
-![image-20200622192223998](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200622192226.png)
+![image-20200622192223998](https://janycode.github.io/img/posts/SpringMVC-拦截器/20200622192226.png)
 
 2个拦截器的执行流程：
 

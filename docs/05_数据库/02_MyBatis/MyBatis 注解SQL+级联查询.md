@@ -12,7 +12,7 @@ categories:
 
 
 
-![001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/001.png)
+![001](https://janycode.github.io/img/posts/MyBatis-注解SQL-级联查询/001.png)
 
 
 
@@ -145,7 +145,7 @@ List<User> ulist2 = userDao.selectAllUsers2("desc"); //调用时传入asc | desc
 
 |       注入攻击，拼接的内容，改变了原sql语义，被攻击！        |
 | :----------------------------------------------------------: |
-| ![注入](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/012.png) |
+| ![注入](https://janycode.github.io/img/posts/MyBatis-注解SQL-级联查询/012.png) |
 
 
 

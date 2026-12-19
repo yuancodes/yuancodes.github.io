@@ -10,7 +10,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React-immutable库/20260128100650181.png)
 
 参考：
 
@@ -38,7 +38,7 @@ categories:
 
 Immutable 实现的原理是 Persistent Data Structure（`持久化数据结构`），也就是**使用旧数据创建新数据时，要保证旧数据同时可用且不变**。同时为了避免 deepCopy 把所有节点都复制一遍带来的性能损耗，Immutable 使用了 Structural Sharing（`结构共享`），即如果对象树中一个节点发生变化，只修改这个节点和受它影响的父节点，其它节点则进行共享。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126135521375.gif)
+![img](https://janycode.github.io/img/posts/React-immutable库/20260126135521375.gif)
 
 
 
@@ -56,7 +56,7 @@ Immutable 实现的原理是 Persistent Data Structure（`持久化数据结构`
 
 #### Map
 
-![image-20260126150410920](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126150412628.png)
+![image-20260126150410920](https://janycode.github.io/img/posts/React-immutable库/20260126150412628.png)
 
 ```js
 import { Map } from 'immutable'

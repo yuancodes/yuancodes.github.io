@@ -10,7 +10,7 @@ categories:
 - 18_源码分析
 ---
 
-![image-20250118150118348](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250118150124.png)
+![image-20250118150118348](https://janycode.github.io/img/posts/SpringBoot启动全流程源码解析/20250118150124.png)
 
 
 
@@ -20,7 +20,7 @@ categories:
 ## SpringBoot启动过程流程图
 
 
-![20201104210411999](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527103706.png)
+![20201104210411999](https://janycode.github.io/img/posts/SpringBoot启动全流程源码解析/20230527103706.png)
 
 ## 源码解析
 
@@ -92,7 +92,7 @@ public SpringApplication(Class<?>... primarySources) {
 
 基本上就是做一些必要的属性初始化和赋值，接下来看下关键方法run
 
-![20201104211942771](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527104222.png)
+![20201104211942771](https://janycode.github.io/img/posts/SpringBoot启动全流程源码解析/20230527104222.png)
 
 ```java
 /**
@@ -164,7 +164,7 @@ public SpringApplication(Class<?>... primarySources) {
 
 1. 启动一个计时器，启动完成后会打印耗时
 
-   ![image-20230527104307752](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527104309.png) 
+   ![image-20230527104307752](https://janycode.github.io/img/posts/SpringBoot启动全流程源码解析/20230527104309.png) 
 
 2. 获取并启动监听器 SpringApplicationRunListeners 
 
@@ -172,7 +172,7 @@ public SpringApplication(Class<?>... primarySources) {
 
 4. Banner配置，就是控制台的那个spirng
 
-   ![image-20230527104320936](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527104322.png)
+   ![image-20230527104320936](https://janycode.github.io/img/posts/SpringBoot启动全流程源码解析/20230527104322.png)
 
 5. 应用上下文模块（前置处理、刷新、后置处理） ConfigurableApplicationContext 
 
@@ -439,7 +439,7 @@ public interface ConfigurableApplicationContext extends ApplicationContext, Life
 
 这是一个接口，且这个类是在spring框架中，非springboot，它的实现类共有三个
 
-![image-20230527104357784](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527104359.png)
+![image-20230527104357784](https://janycode.github.io/img/posts/SpringBoot启动全流程源码解析/20230527104359.png)
 
 AbstractApplicationContext是一个抽象类，其余两个类都继承了它，来看看这个抽象类的代码：
 

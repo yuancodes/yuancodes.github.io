@@ -14,14 +14,14 @@ categories:
 ### 1. ES是一个服务，采用C/S结构
 
 
-![image-20230617093331955](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617093332.png)
+![image-20230617093331955](https://janycode.github.io/img/posts/ES-Java-REST-Client/20230617093332.png)
 
 &nbsp;
 
 ### 2. 回顾 ES的架构
 
 
-![image-20230617093345473](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617093346.png)
+![image-20230617093345473](https://janycode.github.io/img/posts/ES-Java-REST-Client/20230617093346.png)
 
 ### 3. ES支持的客户端连接方式
 
@@ -30,19 +30,19 @@ categories:
 　　这种连接方式对应于架构图中的RESTful style API这一层，这种客户端的连接方式是RESTful风格的，使用http的方式进行连接
 
 
-![image-20230617093357302](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617093358.png)
+![image-20230617093357302](https://janycode.github.io/img/posts/ES-Java-REST-Client/20230617093358.png)
 
 3.2 Transport 连接 端口 9300
 
 &nbsp; &nbsp; &nbsp;&nbsp;这种连接方式对应于架构图中的Transport这一层，这种客户端连接方式是直接连接ES的节点，使用TCP的方式进行连接
 
 
-![image-20230617093406246](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617093407.png)
+![image-20230617093406246](https://janycode.github.io/img/posts/ES-Java-REST-Client/20230617093407.png)
 
 ### 4. ES提供了多种编程语言客户端
 
 
-![image-20230617093505994](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617093507.png)
+![image-20230617093505994](https://janycode.github.io/img/posts/ES-Java-REST-Client/20230617093507.png)
 
 官网可以了解详情：
 
@@ -142,7 +142,7 @@ public class InitDemo {
 注意使用ES的客户端时类比之前我们在Kibana进行的ES的相关操作，这样使用起来更加有效果：
 
 
-![image-20230617093538352](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617093539.png)
+![image-20230617093538352](https://janycode.github.io/img/posts/ES-Java-REST-Client/20230617093539.png)
 
 ### 1. Create index 创建索引
 
@@ -1234,7 +1234,7 @@ https://www.elastic.co/guide/en/elasticsearch/client/java-api/current/index.html
 ### 6. Init Client
 
 
-![image-20230617094306271](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617094307.png)
+![image-20230617094306271](https://janycode.github.io/img/posts/ES-Java-REST-Client/20230617094307.png)
 
 Init Client setting 可用参数说明：
 
@@ -1319,7 +1319,7 @@ public class InitDemo {
 注意使用ES的客户端时类比之前我们在Kibana进行的ES的相关操作，这样使用起来更加有效果：
 
 
-![image-20230617094612086](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617094613.png)
+![image-20230617094612086](https://janycode.github.io/img/posts/ES-Java-REST-Client/20230617094613.png)
 
 ### 1. Create index 创建索引
 

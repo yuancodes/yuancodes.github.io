@@ -14,7 +14,7 @@ categories:
 
 
 
-![image-20200620175456961](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200620175458.png)
+![image-20200620175456961](https://janycode.github.io/img/posts/SpringMVC-全局异常处理/20200620175458.png)
 
 参考资料：https://spring-mvc.linesh.tw/
 
@@ -22,7 +22,7 @@ categories:
 
 Controller 调用 service，service 调用 dao，异常都是向上抛出的，最终有 DispatcherServlet 找异常处理器进行异常的处理。
 
-![异常处理](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200623082830.jpg)
+![异常处理](https://janycode.github.io/img/posts/SpringMVC-全局异常处理/20200623082830.jpg)
 
 1. 创建自定义异常类
 

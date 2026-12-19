@@ -13,7 +13,7 @@ categories:
 
 
 
-![image-20200729130824878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200729130826.png)
+![image-20200729130824878](https://janycode.github.io/img/posts/Spring-Cloud-Gateway/20200729130826.png)
 
 
 
@@ -41,7 +41,7 @@ Spring Cloud Gateway 是 Spring Cloud 的一个全新项目，该项目是基于
 * **Filter（过滤器）**
     这是 org.springframework.cloud.gateway.filter.GatewayFilter 的实例，我们可以使用它修改请求和响应  
 
-![image-20200731133036595](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200731133038.png)
+![image-20200731133036595](https://janycode.github.io/img/posts/Spring-Cloud-Gateway/20200731133038.png)
 
 客户端向Spring Cloud Gateway发出请求。如果Gateway Handler Mapping确定请求与路由匹配，则将其发送到Gateway Web Handler。此handler通过特定于该请求的过滤器链处理请求。图中filters被虚线划分的原因是filters可以在发送代理请求之前或之后执行逻辑。先执行所有“pre filter”逻辑，然后进行请求代理。在请求代理执行完后，执行“post filter”逻辑。
 
@@ -50,7 +50,7 @@ Spring Cloud Gateway 是 Spring Cloud 的一个全新项目，该项目是基于
 
 #### 1.2 路由匹配规则
 
-![image-20200731133232265](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200731133233.png)
+![image-20200731133232265](https://janycode.github.io/img/posts/Spring-Cloud-Gateway/20200731133233.png)
 
 
 

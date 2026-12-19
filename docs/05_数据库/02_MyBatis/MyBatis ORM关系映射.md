@@ -10,7 +10,7 @@ categories:
 - 02_MyBatis
 ---
 
-![001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/001.png)
+![001](https://janycode.github.io/img/posts/MyBatis-ORM关系映射/001.png)
 
 
 
@@ -24,7 +24,7 @@ MyBatis 只能自动维护库表`列名与属性名相同`时的一一对应关�
 
 |                         自动ORM失效                          |
 | :----------------------------------------------------------: |
-| ![007](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/008.png) |
+| ![007](https://janycode.github.io/img/posts/MyBatis-ORM关系映射/008.png) |
 
 
 
@@ -104,15 +104,15 @@ Mapper.xml
 
 |                      Table建立外键关系                       |
 | :----------------------------------------------------------: |
-| ![008](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20191230174727813.png) |
+| ![008](https://janycode.github.io/img/posts/MyBatis-ORM关系映射/image-20191230174727813.png) |
 
 |                      Entity添加关系属性                      |
 | :----------------------------------------------------------: |
-| ![009_2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/009_2.jpg) |
+| ![009_2](https://janycode.github.io/img/posts/MyBatis-ORM关系映射/009_2.jpg) |
 
 |                   Mapper中将属性与列名对应                   |
 | :----------------------------------------------------------: |
-| ![010](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/010.png) |
+| ![010](https://janycode.github.io/img/posts/MyBatis-ORM关系映射/010.png) |
 
 
 
@@ -192,7 +192,7 @@ Mapper.xml
 
 |                       建立第三张关系表                       |
 | :----------------------------------------------------------: |
-| ![011_2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/011_2.jpg) |
+| ![011_2](https://janycode.github.io/img/posts/MyBatis-ORM关系映射/011_2.jpg) |
 
 ```xml
 <mapper namespace="com.mybatis.part2.many2many.StudentDao">

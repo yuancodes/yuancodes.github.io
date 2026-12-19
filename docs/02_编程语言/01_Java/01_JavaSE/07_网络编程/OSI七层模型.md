@@ -39,15 +39,15 @@ categories:
 >
 > 谐音：`武术网传会比较硬`！
 
-![image-20200530163510444](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530163510444.png)
+![image-20200530163510444](https://janycode.github.io/img/posts/OSI七层模型/image-20200530163510444.png)
 
-![image-20200530163520211](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530163520211.png)
+![image-20200530163520211](https://janycode.github.io/img/posts/OSI七层模型/image-20200530163520211.png)
 
 ### 3. TCP/IP模型
 
 TCP/IP 四层模型：`网络接口层、网络层、传输层、应用层`。
 
-![image-20200530163528162](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530163528162.png)
+![image-20200530163528162](https://janycode.github.io/img/posts/OSI七层模型/image-20200530163528162.png)
 
 
 
@@ -70,8 +70,8 @@ TCP/IP 四层模型：`网络接口层、网络层、传输层、应用层`。
 
 IPV4:4字节32位整数IPV6:16字节128位整数
 
-![image-20200530163600062](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530163600062.png)
+![image-20200530163600062](https://janycode.github.io/img/posts/OSI七层模型/image-20200530163600062.png)
 
 ### 6. Port
 
-![image-20200530163608178](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530163608178.png)
+![image-20200530163608178](https://janycode.github.io/img/posts/OSI七层模型/image-20200530163608178.png)

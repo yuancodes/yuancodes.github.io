@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20200729130824878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200729130826.png)
+![image-20200729130824878](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20200729130826.png)
 
 参考资料：
 
@@ -41,7 +41,7 @@ categories:
   - 简单来说，`SpringCloud Alibaba`是SpringCloud的子项目，它是SpringCloud第二代的实现；
   - 图示如下：
 
-![image-20260406195436896](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406195438123.png)
+![image-20260406195436896](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406195438123.png)
 
 - 总结来说：
   - 组件性能更强
@@ -75,7 +75,7 @@ categories:
 
 ### 2.1 本章概述
 
-![image-20260406195636875](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406195638049.png)
+![image-20260406195636875](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406195638049.png)
 
 
 
@@ -111,29 +111,29 @@ categories:
 - 使用Spring Initializr快速创建SpringBoot 应用
   - 点击Create New Project -> Spring Initializr -> 配置JDK-> 选择Default-> 点击Next，如图所示：
 
-![image-20260406195656435](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406195658194.png)
+![image-20260406195656435](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406195658194.png)
 
 
 
 - 根据自己实际配置好Group及Artifact，Type选Maven（若为Gradle项目也可以选Gradle），其他根据实际配置，如图所示：
 
-![image-20260406195709522](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406195710761.png)
+![image-20260406195709522](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406195710761.png)
 
 
 
 - 选择需要的依赖，同时选择SpringBoot版本，其中如图所示的，除了2.1.5外，上方的都不是正式版，所以我们选择版本为2.1.5，如图所示：
 
-![image-20260406195726641](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406195727985.png)
+![image-20260406195726641](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406195727985.png)
 
 
 
 > 我们可以自己部署一个Costom，结合官方文档和网上文章，当为内王环境时，自己就可以部署一个，如图所示：
 
-![image-20260406195800136](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406195801271.png)
+![image-20260406195800136](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406195801271.png)
 
 - 创建接口并启动访问，如图所示：
 
-![image-20260406195813897](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406195814917.png)
+![image-20260406195813897](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406195814917.png)
 
 
 
@@ -143,19 +143,19 @@ categories:
 
 - 依赖：
 
-![image-20260406195829579](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406195830952.png)
+![image-20260406195829579](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406195830952.png)
 
 
 
 - 注解：
 
-![image-20260406195846168](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406195847355.png)
+![image-20260406195846168](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406195847355.png)
 
 
 
 - 配置：
 
-![image-20260406195854977](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406195856111.png)
+![image-20260406195854977](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406195856111.png)
 
 
 
@@ -221,7 +221,7 @@ categories:
 
       - 如图所示：
 
-![image-20260406200014747](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200015882.png)
+![image-20260406200014747](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200015882.png)
 
 
 
@@ -237,13 +237,13 @@ categories:
 
 - info：不是用于监控的，我们一般用于描述应用，使用key-value形式去写，如图所示：
 
-![image-20260406200028535](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200029588.png)
+![image-20260406200028535](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200029588.png)
 
 
 
 - 展示内容如图：
 
-![image-20260406200040396](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200041326.png)
+![image-20260406200040396](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200041326.png)
 
 
 
@@ -253,13 +253,13 @@ categories:
 
 - 提供的监控端点如图（此处列的是常用的，可以去官方文档查看全部的）：
 
-![image-20260406200056150](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200100972.png)
+![image-20260406200056150](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200100972.png)
 
 
 
 - 激活所有的Acttuator端点，在application.yml中添加：
 
-![image-20260406200113351](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200114415.png)
+![image-20260406200113351](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200114415.png)
 
 
 
@@ -283,9 +283,9 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 - 环境变量：
   - 以 `${xxx}` 形式标记变量名，在IDEA中可在 Environment variables 中添加环境变量，如图所示：
 
-![image-20260406200229047](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200230197.png)
+![image-20260406200229047](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200230197.png)
 
-![image-20260406200239089](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200240145.png)
+![image-20260406200239089](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200240145.png)
 
 
 
@@ -308,7 +308,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
   - IDEA中：
 
-![image-20260406200314724](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200316417.png)
+![image-20260406200314724](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200316417.png)
 
 
 
@@ -320,19 +320,19 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
   - 方式一：
     - 配置如图：
 
-![image-20260406200329838](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200330913.png)
+![image-20260406200329838](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200330913.png)
 
 
 
 - 在IDEA中指定要启动的环境：
 
-![image-20260406200344705](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200345702.png)
+![image-20260406200344705](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200345702.png)
 
 
 
 - 不指定环境配置的时候，就只执行公共部分的配置，我们可以配置默认的环境配置方案，如图所示：
 
-![image-20260406200354792](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200355860.png)
+![image-20260406200354792](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200355860.png)
 
 
 
@@ -341,7 +341,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 - 方式二：
   - 我们也可以创建出多个profile配置文件，然后在配置的时候选择指定的配置文件，如图所示：
 
-![image-20260406200406857](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200407911.png)
+![image-20260406200406857](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200407911.png)
 
 
 
@@ -349,7 +349,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 ### 3.1 本章概述
 
-![image-20260406200435267](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200436416.png)
+![image-20260406200435267](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200436416.png)
 
 
 
@@ -393,7 +393,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 微服务架构图：
 
-![image-20260406200512339](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200513662.png)
+![image-20260406200512339](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200513662.png)
 
 
 
@@ -449,7 +449,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 ### 3.6 项目架构图
 
-![image-20260406200635671](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200637201.png)
+![image-20260406200635671](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200637201.png)
 
 
 
@@ -457,7 +457,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 建模，如图所示：
 
-![image-20260406200708847](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200710331.png)
+![image-20260406200708847](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200710331.png)
 
 
 
@@ -468,7 +468,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 - 写Api文档，提前定义好要写哪些功能需求
 - 如图所示：
 
-![image-20260406200737880](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406200739077.png)
+![image-20260406200737880](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406200739077.png)
 
 
 
@@ -534,7 +534,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 项目结构规划：
 
-![image-20260406201020629](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201021679.png)
+![image-20260406201020629](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201021679.png)
 
 
 
@@ -573,13 +573,13 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
    如图所示：
 
-![image-20260406201122853](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201124167.png)
+![image-20260406201122853](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201124167.png)
 
 
 
 1. application.yml中配置mysql相关信息
 
-![image-20260406201133872](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201135638.png)
+![image-20260406201133872](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201135638.png)
 
 
 通用Mapper专用代码生成器生成的Model会在原有基础上增加@Table,@Id,@Column等注解，方便自动回数据库字段进行映射。运行MBG有多种方法，这里只是介绍两种比较常见的方法。并且有关的内容会针对这样的运行方式进行配置；
@@ -590,25 +590,25 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 6.  使用Plugin的方式去运行：
     1. 将如图代码引入pom.xml中的对应位置：
-        ![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201223730.webp)
+        ![在这里插入图片描述](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201223730.webp)
     
        > maven-compiler-plgin在SpringBoot中提供了，我们可以不用加
     
     2. 在 **resources/generator**目录下创建generatorConfig.xml文件，如图所示：
-        ![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201236812.webp)
+        ![在这里插入图片描述](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201236812.webp)
 
     3. 可以去百度这个文件下的内容，将对应的占位符信息填充即可 
 
-       ![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201247692.webp)
+       ![在这里插入图片描述](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201247692.webp)
 
     4. 如果有外部的config.properties引用，我们需要单独创建一个，将里面引入的比如username,password等信息在config.properties中补充，如图所示：
-        ![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201256559.webp)
+        ![在这里插入图片描述](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201256559.webp)
     
     5. 补充完，并且在generatorConifg.xml中配置好了所有的内容后，点击右侧Maven的插件: mybaits-generator 选择generate即可生成代码，如图所示：
-        ![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201304684.webp)
+        ![在这里插入图片描述](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201304684.webp)
     
     6. 它能生成model，也能生成通用maper的代码，如图所示：
-        ![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201312355.webp) ![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201317661.webp)
+        ![在这里插入图片描述](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201312355.webp) ![在这里插入图片描述](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201317661.webp)
 
 ### 3.13 整合[Lombok](https://zhida.zhihu.com/search?content_id=190167073&content_type=Article&match_order=1&q=Lombok&zhida_source=entity)简化代码编写
 
@@ -632,7 +632,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 使用@Getter,@Setter,@ToString,@EqualsAndHashCode可以自动生成getter，setter，tostring等方法，如图所示：
 
-![image-20260406201416633](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201417807.png)
+![image-20260406201416633](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201417807.png)
 
 
 
@@ -657,7 +657,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 当我们引入mapper的时候，会暴露这样的警告：
 
-![image-20260406201429625](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201430643.png)
+![image-20260406201429625](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201430643.png)
 
 
 可以看到 `userMapper` 下有一个红色警告。虽然代码本身没有问题，能正常运行，但有个警告总归有点恶心。本文分析原因，并列出解决该警告的集中方案；
@@ -671,7 +671,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 - 解决方案：
   - 方法一：为@Autowired注解设置required= false，允许null值就不会有警告了。如图所示：
 
-![image-20260406201445034](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201445993.png)
+![image-20260406201445034](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201445993.png)
 
 
 
@@ -699,7 +699,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
   - 如图所示：
 
-![image-20260406201535057](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201536386.png)
+![image-20260406201535057](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201536386.png)
 
 
 
@@ -729,19 +729,19 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 快速构建分布式系统的工具集（主要功能如图所示：）
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201611536.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201611536.jpg)
 
 
 
 - 部分子项目如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201616624.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201616624.jpg)
 
 
 
 - 常用子项目如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201620827.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201620827.jpg)
 
 
 
@@ -756,13 +756,13 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - SpringCloud Alibaba的功能描述：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201625754.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201625754.jpg)
 
 
 
 - 我们整理后如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201631090.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201631090.jpg)
 
 
 
@@ -772,25 +772,25 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 我们平时的版本是语义化的版本控制，在version中的版本号描述了此版本的大致情况，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201637419.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201637419.jpg)
 
 
 
 - SpringCloud很多项目是以字母排序命名的，因为它容易与它的一些子依赖的版本号起歧义，所以干脆不用数字了。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201641594.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201641594.jpg)
 
 
 
 - 版本释义：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201645752.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201645752.jpg)
 
 
 
 - 版本兼容性：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201701725.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201701725.jpg)
 
 
 
@@ -798,7 +798,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201704912.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201704912.jpg)
 
 
 
@@ -818,7 +818,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
   - 整合SpringCloud
     - 引入依赖,如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201714104.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201714104.jpg)
 
 
 
@@ -827,13 +827,13 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 - 整合SpringCloudAlibaba
   - 如果使用的是Greenwich版本，则使用如图依赖：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201718379.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201718379.jpg)
 
 
 
 - 如果使用的是Finchley版本，则使用如图依赖：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201722201.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201722201.jpg)
 
 
 
@@ -841,7 +841,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 第一种方式整合cloud以及Alibaba如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201724955.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201724955.jpg)
 
 
 
@@ -869,13 +869,13 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 - 官方文档：http://nacos.io/zh-cn/docs/what-is-nacos.html
 - 微服务全景架构图:
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201937992.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201937992.jpg)
 
 
 
 - 引入Nacos后的架构演进图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406201941171.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406201941171.jpg)
 
 
 
@@ -947,19 +947,19 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 - 内容中心引入参照 **章节5.5**，其他服务也如此，服务名称相应变化一下；
 - 注册成功如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202131696.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202131696.jpg)
 
 
 
 > 使用DiscoverClient的相关Api可以在代码中获取Nacos提供的微服务的一些信息，调用方法如图：
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202143060.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202143060.png)
 
 ### 5.7 Nacos服务发现的领域模型
 
 - 如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202147973.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202147973.jpg)
 
 
 
@@ -976,13 +976,13 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 - 指定方法，代码如图：
   - 首先在Nacos中配置NameSpace:
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202154267.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202154267.jpg)
 
 
 
 - 然后在代码中添加字段：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202157653.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202157653.jpg)
 
 
 
@@ -1012,7 +1012,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202210465.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202210465.jpg)
 
 
 
@@ -1033,7 +1033,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 1. 如上图中可以在Nacos Server中进行 集群、服务、实例各级别的元数据控制
 2. 在application.yml中进行配置，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202217297.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202217297.jpg)
 
 
 
@@ -1045,13 +1045,13 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 服务器端负载均衡：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202226431.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202226431.jpg)
 
 
 
 - 客户端负载均衡：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202230253.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202230253.jpg)
 
 
 
@@ -1059,7 +1059,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 手写负载均衡器部分代码如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202233907.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202233907.jpg)
 
 
 手写负载均衡器主要原理就是获取到此服务的所有url，然后以轮询、随机等方式进行调用指定的url
@@ -1088,13 +1088,13 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
   
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202239977.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202239977.jpg)
 
 
 
 - 使用RestTemplate：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202304606.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202304606.jpg)
 
 
 
@@ -1106,7 +1106,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - Ribbon的组成如图，若不合适自己的，可以进行重写
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202308385.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202308385.jpg)
 
 
 
@@ -1114,7 +1114,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 负载均衡规则如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202317403.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202317403.jpg)
 
 
 
@@ -1133,7 +1133,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
   - 如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202339816.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202339816.jpg)
 
 
 
@@ -1152,7 +1152,7 @@ properties中的值若为 `*` ,在yml中则需要改为 "`*`" yml>yaml>propertie
 
 - 如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202427907.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202427907.jpg)
 
 
 
@@ -1162,7 +1162,7 @@ Ribbon的启动类不能被启动类扫描到，不然容易发生父子上下�
 
 - 官方描述如图，父子上下文重叠会变成全局共享，所有服务都是这个配置；
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202437403.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202437403.jpg)
 
 
 
@@ -1180,7 +1180,7 @@ Ribbon的启动类不能被启动类扫描到，不然容易发生父子上下�
 
 - 如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202520762.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202520762.jpg)
 
 
 
@@ -1188,7 +1188,7 @@ Ribbon的启动类不能被启动类扫描到，不然容易发生父子上下�
 
 - 对比如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202526371.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202526371.jpg)
 
 
 
@@ -1204,7 +1204,7 @@ Ribbon的启动类不能被启动类扫描到，不然容易发生父子上下�
 - 让父子上下文重叠（强烈不建议使用，因为可能会导致项目无法启动，同时也不是科学的解决方案）
 - 在我们定义的XXXRibbonConfiguration中，把configuration改为defaultConfiguration即可，代码如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202532324.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202532324.jpg)
 
 
 
@@ -1213,19 +1213,19 @@ Ribbon的启动类不能被启动类扫描到，不然容易发生父子上下�
 - 如图的每一项都支持，方式就是定义一个Bean,去返回它的实现类。如果配置实现类，则给指定的key值，value值为实现类的全路径地址；
 - 配置规则如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202536046.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202536046.jpg)
 
 
 
 - 代码配置如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202540192.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202540192.jpg)
 
 
 
 - 配置属性方式如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202544015.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202544015.jpg)
 
 
 
@@ -1253,25 +1253,25 @@ Ribbon的启动类不能被启动类扫描到，不然容易发生父子上下�
 - 操作如图：
   - 定义一个类去继承另外一个类 `AbstractLoadBalancerRule`并实现方法，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202733011.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202733011.jpg)
 
 
 
 - 补全代码：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202736712.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202736712.jpg)
 
 
 
 - 定义Bean替换默认的：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202740631.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202740631.jpg)
 
 
 
 - 在Nacos中编辑权重：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202743775.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202743775.jpg)
 
 
 
@@ -1281,7 +1281,7 @@ Ribbon的启动类不能被启动类扫描到，不然容易发生父子上下�
 
 - 服务发现的领域模型：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202747884.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202747884.jpg)
 
 
 
@@ -1297,7 +1297,7 @@ Ribbon的启动类不能被启动类扫描到，不然容易发生父子上下�
 - NameSpace是命名空间。处于不同命名空间的服务，它们之间是隔离的，通过这个特点，我们可以多个环境同时注册Nacos，通过处于不同的命名空间，去区分dev/test/prod等不同环境
 - 代码如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202758394.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202758394.jpg)
 
 
 
@@ -1349,7 +1349,7 @@ Ribbon的启动类不能被启动类扫描到，不然容易发生父子上下�
 
 - 组成如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202947897.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202947897.jpg)
 
 
 使用RequestInterceptor可以进行拦截，我们可以加上通用逻辑，比如为每个Feign的方法在调用的时候，都加上Header，Header里可以统一带上AuthToken
@@ -1358,16 +1358,16 @@ Ribbon的启动类不能被启动类扫描到，不然容易发生父子上下�
 
 - Feign的日志级别：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202953034.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202953034.jpg)
 
 
 Feign的日志级别与通用的日志级别不同，它自己定义了四种日志级别
 
 - 用Java代码配置如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202956359.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202956359.jpg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406202959822.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406202959822.jpg)
 
 
 
@@ -1392,7 +1392,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 1. 让父子上下文重叠（不建议，这是以不正规的方式实现的）
 2. 唯一正确的途径： 在启动类中的 `@EnableFeignClients(defaultConfiguration=xxx.class)`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203031091.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203031091.jpg)
 
 
 
@@ -1400,7 +1400,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 在resource/application.yml中进行设置
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203042138.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203042138.jpg)
 
 
 
@@ -1408,13 +1408,13 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 代码方式，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203048040.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203048040.jpg)
 
 
 
 - 属性方式，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203051888.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203051888.jpg)
 
 
 
@@ -1429,13 +1429,13 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 对比图如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203059355.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203059355.jpg)
 
 
 
 - Feign代码方式 Vs 属性方式：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203102071.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203102071.jpg)
 
 
 
@@ -1491,7 +1491,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
    调用时可以使用类似如图代码：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203212980.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203212980.jpg)
 
 
 
@@ -1502,13 +1502,13 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 - 脱离Ribbon使用就是不直接指定服务名去调用，而是直接填入url地址：
 - 代码如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203217629.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203217629.jpg)
 
 
 
 - Feign支持占位符，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203222202.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203222202.jpg)
 
 
 
@@ -1518,7 +1518,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 对比如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203228487.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203228487.jpg)
 
 
 
@@ -1584,7 +1584,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 2. 在application.yml中增加配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203423294.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203423294.jpg)
 
 
 
@@ -1608,7 +1608,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 2. 设置限流
 3. 仓壁模式：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203438394.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203438394.jpg)
 
 
 比如这个船，里面每个船舱都是独立的，当一个船舱进水了，也不会导致所有的船舱进水，从而使船沉没。每个Controller作为一个“船舱”
@@ -1617,7 +1617,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
    1. 参考我们日常中的电闸，当用电量超过阀值时，就会跳闸；
    2. 短路器的三态转换：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203442492.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203442492.jpg)
 
 
 
@@ -1656,13 +1656,13 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 3. application.yml 加入配置，暴露端点：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203518577.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203518577.jpg)
 
 
 
 1. 访问 localhost:服务端口号/actuator/sentinel，出现如下图所示画面，即为配置完成：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203521999.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203521999.jpg)
 
 
 
@@ -1677,19 +1677,19 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 1. 下载
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203527975.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203527975.jpg)
 
 
 
 1. 传入服务器，运行以下命令启动：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203531792.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203531792.jpg)
 
 
 
 1. 访问web页面：ip/8080/#/login   输入账号密码均为： sentinel
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203536930.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203536930.jpg)
 
 
 
@@ -1711,7 +1711,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 ### 8.5 流控规则
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203616351.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203616351.jpg)
 
 
 
@@ -1719,13 +1719,13 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 - 流控模式有三种，分别是直接、关联和链路。直接就是最常见的一种模式，限流达到了，直接对这个接口生效。而流控效果就是生效的三种形式；快速失败也是最常用的一种，就是当达到阀值后，这个直接接口直接返回失败。而流控模式-关联 表示，当访问填入入口资源的路径的单机阀值触发了，此接口就会触发所选择的流控效果；而链路就表示只对此入口过来的数据对此接口触发限流规则；Warm up是热等待，它会在指定的时间后完成触发效果；排队等待是不返回失败，而是进行排队，一个处理完了，再去处理另外一个。
 - Warm Up
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203621909.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203621909.jpg)
 
 
 
 - 它可以让流量缓慢增加。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203624754.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203624754.jpg)
 
 
 
@@ -1733,7 +1733,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 排队等待：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203629206.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203629206.jpg)
 
 
 
@@ -1742,25 +1742,25 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 - RT降级规则图示：
   - 图一：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203633411.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203633411.jpg)
 
 
 
 - 图二：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203638051.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203638051.jpg)
 
 > RT 默认最大4900ms,通过 -Dcsp.sentinel.statistic.max.rt=xxx 修改
 
 - 降级-异常比例：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203642088.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203642088.jpg)
 
 
 
 - 降级-异常数：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203653793.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203653793.jpg)
 
 
 注意点: 时间窗口 < 60秒可能会出问题 比如我们设置时间窗口为10秒，当触发降级内如果异常数依然触发降级，那么可能会再次降级
@@ -1772,7 +1772,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 官方解释：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203702676.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203702676.jpg)
 
 
 
@@ -1785,13 +1785,13 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 1. 定义接口：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203708332.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203708332.jpg)
 
 
 
 1. 配置热点规则
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203711668.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203711668.jpg)
 
 
 
@@ -1811,19 +1811,19 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203720374.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203720374.jpg)
 
 
 
 - 系统-Load：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203723883.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203723883.jpg)
 
 
 
 - 系统-RT、线程数、入口QPS：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203727165.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203727165.jpg)
 
 
 
@@ -1841,7 +1841,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203732355.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203732355.jpg)
 
 
 
@@ -1856,7 +1856,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 1. 控制台是如何获取到微服务的监控信息的？
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203737457.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203737457.jpg)
 
 
 
@@ -1870,7 +1870,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 相关源码：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203927205.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203927205.jpg)
 
 
 
@@ -1878,13 +1878,13 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203930651.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203930651.jpg)
 
 
 
 - 操作： 启动Sentinel jar的时候，传入参数即可，如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203933506.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203933506.jpg)
 
 
 
@@ -1892,30 +1892,30 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203936563.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203936563.jpg)
 
 
 这样就会统计这个流控，同时如果超过限流阀值，就会执行catch内的代码；
 
 - 监控其他异常情况：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203940097.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203940097.jpg)
 
 
 
 - 来源：
   - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203944400.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203944400.jpg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203947508.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203947508.jpg)
 
 
 结尾需要关闭流
 
 - 针对此来源的服务可以进行单独限流规则：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203950474.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203950474.jpg)
 
 
 
@@ -1936,7 +1936,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 - 使用此注解可以完成 **8.13** 的功能，手记地址： [手记地址](https://link.zhihu.com/?target=https%3A//link.juejin.cn/%3Ftarget%3Dhttps%3A%2F%2Fwww.imooc.com%2Farticle%2F289384)
 - 代码图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406203958118.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406203958118.jpg)
 
 
 这里面的block可以处理限流或者降级。处理降级可以单独使用fallback关键字，然后也类似于block一样写一个方法即可；升级到sentinel 1.6 可以处理Throwable
@@ -1952,7 +1952,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 - 只需要使用@SentinelRestTemplate注解即可
   - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204002112.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204002112.jpg)
 
 
 开关在 application.yml中进行配置
@@ -1963,7 +1963,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 1. 为RestTemplate加上注解：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204020354.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204020354.jpg)
 
 
 
@@ -1977,19 +1977,19 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 1. 添加配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204025114.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204025114.jpg)
 
 
 
 1. 在Feign中指向一个类：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204028827.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204028827.jpg)
 
 
 
 1. 补全这个类：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204032213.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204032213.jpg)
 
 
 
@@ -1999,13 +1999,13 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 1. 定义类：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204035826.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204035826.jpg)
 
 
 
 1. Feign去引用这个FallbackFactory:
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204039579.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204039579.jpg)
 
 
 
@@ -2020,7 +2020,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204043477.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204043477.jpg)
 
 
 
@@ -2032,7 +2032,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 拉模式优缺点：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204053102.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204053102.jpg)
 
 
 
@@ -2044,7 +2044,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204058250.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204058250.jpg)
 
 
 
@@ -2061,19 +2061,19 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 1. 继承接口：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204123817.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204123817.jpg)
 
 
 
 1. 编写代码：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204127939.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204127939.jpg)
 
 
 
 1. 返回结果
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210439971.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210439971.jpg)
 
 
 
@@ -2083,13 +2083,13 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 区分来源：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204130587.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204130587.jpg)
 
 
 
 - 将指定来源配置规则：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204133854.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204133854.jpg)
 
 
 
@@ -2097,13 +2097,13 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 使用如下图代码，可以让所有相同资源名称的路径使用相同的限流规则：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204137397.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204137397.jpg)
 
 
 
 - 配置资源如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204140750.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204140750.jpg)
 
 
 
@@ -2111,7 +2111,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 总结来说：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204145832.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204145832.jpg)
 
 
 
@@ -2171,11 +2171,11 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - 术语/概念：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204217007.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204217007.jpg)
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204221124.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204221124.jpg)
 
 
 
@@ -2189,26 +2189,26 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 1. 引入依赖：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204229915.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204229915.jpg)
 
 
 
 1. 写注解： 无注解
 2. 写配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204233403.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204233403.jpg)
 
 
 
 1. 引入RocketTemplate:
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204235860.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204235860.jpg)
 
 
 
 1. 发送消息：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204238780.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204238780.jpg)
 
 
 
@@ -2301,7 +2301,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 - 存在的问题：
   - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204426876.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204426876.jpg)
 
 
 
@@ -2311,7 +2311,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 - RocketMQ实现事务的流程：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204431544.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204431544.jpg)
 
 
 简单来说RocketMQ实现分布式事务的原理是： 执行到应该发送消息的时候，它并未发送，而是处于“准备发送”阶段，当所有的代码都已执行完毕且无异常时，则进行完全发送，此刻消息消费者才能监听到消息；
@@ -2340,7 +2340,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
 1. 到数据库中新增一张表，用来记录 RocketMQ的事务日志：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204437450.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204437450.jpg)
 
 
 
@@ -2427,7 +2427,7 @@ Feign的日志级别与通用的日志级别不同，它自己定义了四种日
 
    // auditByInDB具体方法内容如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204727231.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204727231.jpg)
 
 
 
@@ -2521,7 +2521,7 @@ public class AddBonusTransactionListener implements RocketMQLocalTransactionList
 - 是一个用于构建消息驱动的微服务的框架
 - 架构：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204844063.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204844063.jpg)
 
 
 
@@ -2547,7 +2547,7 @@ public class AddBonusTransactionListener implements RocketMQLocalTransactionList
 
 - 编程模型图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204851181.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204851181.jpg)
 
 
 
@@ -2572,7 +2572,7 @@ public class AddBonusTransactionListener implements RocketMQLocalTransactionList
 
 - 添加@ **EnableBing(Source.class)** 注解，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406204912526.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406204912526.jpg)
 
 
 
@@ -2615,13 +2615,13 @@ public class AddBonusTransactionListener implements RocketMQLocalTransactionList
 
 - 在控制台中我们可以查看此组下是否有已发送过的消息：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205020355.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205020355.jpg)
 
 
 
 - 如果控制台在一直打印日志的话，我们可以降低日志级别：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205024332.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205024332.jpg)
 
 
 
@@ -2646,7 +2646,7 @@ public class AddBonusTransactionListener implements RocketMQLocalTransactionList
 
 2. 添加注解（在启动类上添加注解）：@EnableBinding(Sink.class)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205049095.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205049095.jpg)
 
 
 
@@ -2704,19 +2704,19 @@ public class AddBonusTransactionListener implements RocketMQLocalTransactionList
 
 - 启动类上，@EnableBinding注解上引入 MySource.class，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205227424.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205227424.jpg)
 
 
 
 - 加配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205231400.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205231400.jpg)
 
 
 
 - 定义接口，发送消息：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205235699.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205235699.jpg)
 
 
 
@@ -2726,25 +2726,25 @@ public class AddBonusTransactionListener implements RocketMQLocalTransactionList
 
 1. 创建方法：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205241130.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205241130.jpg)
 
 
 
 1. 启动类中引入：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205244339.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205244339.jpg)
 
 
 
 1. 配置类修改：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205247856.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205247856.jpg)
 
 
 
 1. 使用自定义接口：消息消费监听，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205251506.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205251506.jpg)
 
 
 
@@ -2775,19 +2775,19 @@ public class AddBonusTransactionListener implements RocketMQLocalTransactionList
 
 1. 发送者从rocketRestTemplate改为source:
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205305686.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205305686.jpg)
 
 
 
 1. 在配置文件中定义组合事务：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205309077.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205309077.jpg)
 
 
 
 1. 消息的监听定义组名称时，一定要与配置文件中的保持一致，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205312899.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205312899.jpg)
 
 
 
@@ -2825,25 +2825,25 @@ public class AddBonusTransactionListener implements RocketMQLocalTransactionList
 
 1. 父工程依赖：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205328188.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205328188.jpg)
 
 
 
 1. 定义SpringCloud版本、gateway依赖：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205332114.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205332114.jpg)
 
 
 
 1. SpringCloudAlibaba等引入：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205336124.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205336124.jpg)
 
 
 
 1. 加入Nacos、Actuator依赖：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205339558.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205339558.jpg)
 
 
 
@@ -2853,13 +2853,13 @@ public class AddBonusTransactionListener implements RocketMQLocalTransactionList
 
 1. 配置端口及nacos、gateway配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205343428.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205343428.jpg)
 
 
 
 1. 配置Actuator相关配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205346536.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205346536.jpg)
 
 
 
@@ -2882,7 +2882,7 @@ gateway是基于Netty，所以启动速度非常快。从上面就已经可以�
 - Filter（过滤器）： 修改请求以及响应
 - 路由配置示例：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205355872.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205355872.jpg)
 
 
 
@@ -2892,13 +2892,13 @@ gateway是基于Netty，所以启动速度非常快。从上面就已经可以�
 
 - 架构图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205403356.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205403356.jpg)
 
 
 
 - 源码：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205406681.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205406681.jpg)
 
 
 
@@ -2906,7 +2906,7 @@ gateway是基于Netty，所以启动速度非常快。从上面就已经可以�
 
 - 工厂图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205411314.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205411314.jpg)
 
 
 
@@ -2947,13 +2947,13 @@ gateway是基于Netty，所以启动速度非常快。从上面就已经可以�
 - 自定义过滤器工厂- 方式1：
   - 继承和参考示例：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205423036.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205423036.jpg)
 
 
 
 - 配置形式：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205430148.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205430148.jpg)
 
 
 
@@ -2961,13 +2961,13 @@ gateway是基于Netty，所以启动速度非常快。从上面就已经可以�
 
 - 自定义过滤器工厂-方式2：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205434899.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205434899.jpg)
 
 
 
 - 自定义过滤器工厂-核心API
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205438228.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205438228.jpg)
 
 
 这些过滤器工厂的核心Api比较简单，从名称就可以看出其含义；
@@ -2976,18 +2976,18 @@ gateway是基于Netty，所以启动速度非常快。从上面就已经可以�
 
 1. 创建一个类： PreLogGatewayFilterFactory:
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205442088.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205442088.jpg)
 
 
 最后在过滤器工厂上面加上 @Component 注解
 
 1. 在配置中新增内容，并修改工厂类，打印配置中新增的数据：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205446517.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205446517.jpg)
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205450305.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205450305.jpg)
 
 
 配置文件中，传入了ab两个配置值，在我们工厂类中可以通过config.getName,config.getValue获取到；当有请求访问经过此过滤器工厂时，日志就会打印出来了；
@@ -3021,14 +3021,14 @@ sentinel要在1.6 版本以后才支持gateway
 2. 过滤器工厂的Order按配置顺序从1开始递增
 3. 如果配置了默认过滤器，则线执行相同Order的默认过滤器
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205503355.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205503355.jpg)
 
 
 相同顺序的，以default-filter中的优先
 
 1. 如需自行控制Order,可返回OrderedGatewayFilter
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205508904.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205508904.jpg)
 
 
 
@@ -3036,7 +3036,7 @@ sentinel要在1.6 版本以后才支持gateway
 
 - 源码：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205514271.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205514271.jpg)
 
 
 
@@ -3065,7 +3065,7 @@ sentinel要在1.6 版本以后才支持gateway
 - 有状态：
   - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205530226.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205530226.jpg)
 
 
 
@@ -3077,7 +3077,7 @@ sentinel要在1.6 版本以后才支持gateway
 - 无状态：
   - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205534537.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205534537.jpg)
 
 
 
@@ -3102,13 +3102,13 @@ sentinel要在1.6 版本以后才支持gateway
 
 - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205542014.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205542014.jpg)
 
 
 
 - 它能够与老架构项目相兼容。就是老项目可能没有Token，但是可以从Session中获取信息。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205544780.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205544780.jpg)
 
 
 
@@ -3118,7 +3118,7 @@ sentinel要在1.6 版本以后才支持gateway
 
 - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205547935.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205547935.jpg)
 
 
 
@@ -3128,7 +3128,7 @@ sentinel要在1.6 版本以后才支持gateway
 
 - 图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205554775.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205554775.jpg)
 
 
 
@@ -3138,7 +3138,7 @@ sentinel要在1.6 版本以后才支持gateway
 
 - 对比图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205559808.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205559808.jpg)
 
 
 
@@ -3146,13 +3146,13 @@ sentinel要在1.6 版本以后才支持gateway
 
 - 模型如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205606343.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205606343.jpg)
 
 
 
 - RBAC：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205609710.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205609710.jpg)
 
 
 
@@ -3161,13 +3161,13 @@ sentinel要在1.6 版本以后才支持gateway
 - JWT全称Json web token,是一个开放标准（RFC 7519），用来在各方之间安全地传输信息。JWT可被验证和信任，因为它是数字签名的。
 - JWT组成图示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205614788.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205614788.jpg)
 
 
 
 - 公式：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205617885.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205617885.jpg)
 
 
 
@@ -3177,7 +3177,7 @@ sentinel要在1.6 版本以后才支持gateway
 
 - 实现登录状态检查的方式：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205623430.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205623430.jpg)
 
 
 
@@ -3186,21 +3186,21 @@ sentinel要在1.6 版本以后才支持gateway
 - 手动实现切面：
   - 定义注解：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205628850.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205628850.jpg)
 
 
 
 - 定义切面：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205633863.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205633863.jpg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205640392.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205640392.jpg)
 
 
 
 - 定义异常捕获类：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205643792.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205643792.jpg)
 
 
 
@@ -3210,25 +3210,25 @@ sentinel要在1.6 版本以后才支持gateway
 
 - Controller层可以接收Token：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205649311.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205649311.jpg)
 
 
 
 - Feign中可以携带Token：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205654454.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205654454.jpg)
 
 
 
 - 上面的这种方式携带Token，需要每个都进行配置，比较麻烦。当我们Feign调用的接口比较多的时候，我们可以使用拦截器统一携带Token：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205657836.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205657836.jpg)
 
 
 
 - 使用全局配置的时候，需要在配置中添加如图配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205701668.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205701668.jpg)
 
 
 
@@ -3237,20 +3237,20 @@ sentinel要在1.6 版本以后才支持gateway
 - 两种方式,分别是`exchange()`和`ClientHttpRequestInterceptor`
 - exchange()代码示例：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205707571.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205707571.jpg)
 
 
 
 - 使用RestTemplate拦截器示例：
   - 拦截器配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205710803.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205710803.jpg)
 
 
 
 - RestTemplate配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205714617.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205714617.jpg)
 
 
 
@@ -3262,7 +3262,7 @@ sentinel要在1.6 版本以后才支持gateway
 
 11.15 本章总结
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205717713.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205717713.jpg)
 
 
 
@@ -3273,7 +3273,7 @@ sentinel要在1.6 版本以后才支持gateway
 - 不同环境存在不同的配置
 - 配置属性要求动态刷新，不重启
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205730718.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205730718.jpg)
 
 
 使用Nacos就可以作为一个配置服务器，实现上面两个功能；
@@ -3293,28 +3293,28 @@ sentinel要在1.6 版本以后才支持gateway
 
 2. 写配置：- 配置内的内容与Nacos中的配置必须保持一致，一定要记住这张图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205750036.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205750036.jpg)
 
 
 
 1. 建立bootstrap.yml:
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205752808.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205752808.jpg)
 
 
 spirngconfig与Nacos的配置是分开来的。config的配置建议放在bootstrap.yml中，否则可能不生效，应用无法读取配置；
 
 1. 代码中写入配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205756933.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205756933.jpg)
 
 
 
 1. 在Nacos中建立配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205759025.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205759025.jpg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205804250.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205804250.jpg)
 
 
 配置好内容后点击发布即可。
@@ -3325,23 +3325,23 @@ spirngconfig与Nacos的配置是分开来的。config的配置建议放在bootst
 
 - 在需要属性动态刷新的类上写上注解 `@RefreshScope` ，即可动态刷新配置，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205807671.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205807671.jpg)
 
 
 
 - 当我们将itmuch改为[http://itmuch.com](https://link.zhihu.com/?target=http%3A//itmuch.com)，调用接口时，会自动刷新：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205814057.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205814057.jpg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210446366.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210446366.jpg)
 
 
 
 - 回滚：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205817363.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205817363.jpg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205820707.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205820707.jpg)
 
 
 
@@ -3350,50 +3350,50 @@ spirngconfig与Nacos的配置是分开来的。config的配置建议放在bootst
 - 配置共享：
 - shared-dataids:
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205826327.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205826327.jpg)
 
 
 
 - 方式2： ext-config：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205829361.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205829361.jpg)
 
 
 
 - 方式3： 自动的方式：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205832777.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205832777.jpg)
 
 
 这个自动方式就是里面的内容是所有环境的公共配置数据，profiles.active指向的环境可以放置其存在变化的配置；
 
 - 优先级：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205835734.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205835734.jpg)
 
 
 
 ### 12.5 引导上下文
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205841377.jpeg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205841377.jpeg)
 
 
 
 - 默认远程配置优先级更高，我们可以使用下方代码进行配置优先级：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205844581.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205844581.jpg)
 
 
 
 - 远程配置优先级必须要在Nacos下配置才生效，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205849021.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205849021.jpg)
 
 
 
 ### 12.6 数据持久化
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205909080.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205909080.jpg)
 
 
 
@@ -3431,7 +3431,7 @@ spirngconfig与Nacos的配置是分开来的。config的配置建议放在bootst
 - Sleuth术语？
   - Span(跨度)： Sleuth的基本工作单元，它用一个64位的id唯一标识。除ID外，span还包含其他数据，例如描述、时间戳事件、键值对的注解（标签）、span ID、span 父ID等
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205914921.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205914921.jpg)
 
 
 里面每一行数据，可以理解为一个span
@@ -3462,7 +3462,7 @@ spirngconfig与Nacos的配置是分开来的。config的配置建议放在bootst
 
 2. 修改日志级别（可打印更多的日志，可选项）
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406205944395.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406205944395.jpg)
 
 
 
@@ -3490,7 +3490,7 @@ spirngconfig与Nacos的配置是分开来的。config的配置建议放在bootst
 
 - 启动Zipkin，执行如图所示命令： `java -jar zipkin-server-2.12.9-exec.jar`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210428293.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210428293.jpg)
 
 
 
@@ -3517,7 +3517,7 @@ spirngconfig与Nacos的配置是分开来的。config的配置建议放在bootst
 
 1. 加配置：设置zipkin服务器地址以及抽样率，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210007775.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210007775.jpg)
 
 
 抽样率不是越高越好，也不是越低越好。抽样率高的话，分析的更加准确，但是它的性能消耗会更严重；
@@ -3536,7 +3536,7 @@ spirngconfig与Nacos的配置是分开来的。config的配置建议放在bootst
 
 - 以方案一的方式解决，需要将 `discoveryClientEnabled: false`，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210014335.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210014335.jpg)
 
 
 这里的小驼峰命名是因为有一个小bug，后面会修复就以 - 隔开
@@ -3558,22 +3558,22 @@ spirngconfig与Nacos的配置是分开来的。config的配置建议放在bootst
 - 下载ElasticSearch:( 建议使用5,6,7版本)
   - 点击地址进行下载：(官网地址)[[http://elastic.co/cn/downloads/past-releases#elasticsearch](https://link.zhihu.com/?target=http%3A//elastic.co/cn/downloads/past-releases%23elasticsearch)]
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210021857.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210021857.jpg)
 
 
 
 - 解压并进入目录：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210025297.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210025297.jpg)
 
 
 
 - 切换到bin目录，并执行： `./elasticsearch` 或后台执行 `./elasticsearch -d`
 - 查看Zipkin的环境变量，配置`STORAGE_TYPE`和`ES_HOSTS`,然后执行zipkin server服务：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210029457.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210029457.jpg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210036664.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210036664.jpg)
 
 
 
@@ -3583,27 +3583,27 @@ Zipkin其他环境变量：[github.com/openzipkin/…](https://link.zhihu.com/?t
 
 - 使用ElasticSearch的话，需要使用 `spark job`才能分析出依赖关系图，使用方式如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210039860.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210039860.jpg)
 
 
 它是zipkin的子项目，第一步下载，第二步启动
 
 - Zipkin Dependencies使用ElasticSearch的环境变量：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210046597.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210046597.jpg)
 
 
 
 - 启动Zipkin Dependencies:
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210101474.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210101474.jpg)
 
 
 
 - Zipkin Denpendencies其他的环境变量：([github.com/openzipkin/…](https://link.zhihu.com/?target=https%3A//link.juejin.cn/%3Ftarget%3Dhttps%3A%2F%2Fgithub.com%2Fopenzipkin%2Fzipkin-dependencies)%255Bhttps%3A%2F%2Fgithub.com%2Fopenzipkin%2Fzipkin-dependencies%255D "[https://github.com/openzipkin/zipkin-dependencies)%5Bhttps://github.com/openzipkin/zipkin-dependencies%5D"](https://link.zhihu.com/?target=https%3A//github.com/openzipkin/zipkin-dependencies)%5Bhttps%3A//github.com/openzipkin/zipkin-dependencies%5D%22))
 - Zipkin Dependencies指定分析日期：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210107153.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210107153.jpg)
 
 
 可以编写脚本每日执行；
@@ -3621,9 +3621,9 @@ Zipkin其他环境变量：[github.com/openzipkin/…](https://link.zhihu.com/?t
 
 - 使用Statistic插件：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210126526.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210126526.jpg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210129552.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210129552.jpg)
 
 
 建议服务上线，注释率要求达到35%
@@ -3639,7 +3639,7 @@ Zipkin其他环境变量：[github.com/openzipkin/…](https://link.zhihu.com/?t
 - [下载](https://link.zhihu.com/?target=https%3A//link.juejin.cn/%3Ftarget%3Dhttps%3A%2F%2Fwww.sonarqube.org%2Fdownloads%2F)：jdk8只支持6.x~7.8.x 的版本
 - 安装：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210136499.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210136499.jpg)
 
 
 
@@ -3657,13 +3657,13 @@ Zipkin其他环境变量：[github.com/openzipkin/…](https://link.zhihu.com/?t
 
 - 根据手记我们与项目融合，建议使用Token，命令行的方式去融合。融合后我们可以很方便的看到程序有多少个bug，哪里的代码不够优雅等信息：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210150794.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210150794.jpg)
 
 
 
 - 它还有很多插件，比如汉化插件、其他监控插件等：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210155298.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210155298.jpg)
 
 
 
@@ -3690,13 +3690,13 @@ Zipkin其他环境变量：[github.com/openzipkin/…](https://link.zhihu.com/?t
   - 加依赖：
     - 整合版本，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210206088.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210206088.jpg)
 
 
 
 - 加入SpringBootAdmin以及Nacos，将Admin注册到Nacos上，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210210176.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210210176.jpg)
 
 
 
@@ -3705,7 +3705,7 @@ Zipkin其他环境变量：[github.com/openzipkin/…](https://link.zhihu.com/?t
 - 写注解：
   - 在启动类上添加 `@EnableAdminServer` 注解，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210213264.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210213264.jpg)
 
 
 
@@ -3714,7 +3714,7 @@ Zipkin其他环境变量：[github.com/openzipkin/…](https://link.zhihu.com/?t
 - 加配置：
   - 在application.yml中进行配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210216330.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210216330.jpg)
 
 
 
@@ -3737,7 +3737,7 @@ Zipkin其他环境变量：[github.com/openzipkin/…](https://link.zhihu.com/?t
 
   - 加配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210219772.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210219772.jpg)
 
 
 
@@ -3750,15 +3750,15 @@ Zipkin其他环境变量：[github.com/openzipkin/…](https://link.zhihu.com/?t
 - 自带工具打开方式：
   - jconsole: 在IDEA或者CMD中输入 jconsole,如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210238271.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210238271.jpg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210241004.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210241004.jpg)
 
 
 
 - jvisualvm: 与jconsole类似，输入`jvisualvm` 即可，如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210244425.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210244425.jpg)
 
 
 jvisualvm与jconsole类似，但是它的功能更强大一点，但是它们都是客户端形式，希望能出一款强大的web浏览形式的监控工具；
@@ -3769,33 +3769,33 @@ jvisualvm与jconsole类似，但是它的功能更强大一点，但是它们都
 
 1. 第一步，启动参数中设置打印GC详情日志：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210249540.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210249540.jpg)
 
 
 
 1. 第二步,选择项目，右击选择`Synchronize 'xxxx'`,生成出gc.log,如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210253036.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210253036.jpg)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210256817.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210256817.jpg)
 
 
 
 1. 找到输出的日志文件，右键后选择 `Reveal in Finder`，将文件导出：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210301959.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210301959.jpg)
 
 
 
 1. 将生成的文件在`gceasy.io`中，点击选择文件打开，然后会生成统计图表
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210305767.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210305767.jpg)
 
 
 
 1. 生成统计图表如图：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210310802.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210310802.jpg)
 
 
 
@@ -3803,7 +3803,7 @@ jvisualvm与jconsole类似，但是它的功能更强大一点，但是它们都
 
 [Spring Cloud Alibaba从入门到精通，史上最全面的讲解（下篇） - 掘金](https://link.zhihu.com/?target=https%3A//juejin.cn/post/6949351223191404558)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210316085.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210316085.jpg)
 
 
 
@@ -3811,7 +3811,7 @@ jvisualvm与jconsole类似，但是它的功能更强大一点，但是它们都
 
 - ELK架构如图所示：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210322711.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210322711.jpg)
 
 
 
@@ -3845,7 +3845,7 @@ jvisualvm与jconsole类似，但是它的功能更强大一点，但是它们都
 - [使用SpringCloud Wii完美整合Github地址](https://link.zhihu.com/?target=https%3A//link.juejin.cn/%3Ftarget%3Dhttps%3Awww.github.com%2Feacdy%2Fspring--cloud-wii%2Ftree%2F0.9.0)
 - 部分配置如图所示，参照上方的教程配置即可
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406210351551.jpg)
+![img](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构整合/20260406210351551.jpg)
 
 
 

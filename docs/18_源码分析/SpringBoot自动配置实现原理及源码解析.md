@@ -31,11 +31,11 @@ eg:
 ## 自动配置基本流程
 
 
-![image-20230527104745586](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527104746.png)
+![image-20230527104745586](https://janycode.github.io/img/posts/SpringBoot自动配置实现原理及源码解析/20230527104746.png)
 
 加载示意图，关键的是SpringFactoryLoader类： 
 
-![20201101195330642](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527104833.png)
+![20201101195330642](https://janycode.github.io/img/posts/SpringBoot自动配置实现原理及源码解析/20230527104833.png)
 
 ## 源码解析
 
@@ -329,5 +329,5 @@ com.autoconfig.ExampleAutoConfiguration2,\
 3. 通过反射来实例化对应标有@Configuration注解的JavaConfig形式的IoC容器配置类，然后统一汇总到IoC容器中
 
 
-![image-20230527105305269](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527105306.png)
+![image-20230527105305269](https://janycode.github.io/img/posts/SpringBoot自动配置实现原理及源码解析/20230527105306.png)
 

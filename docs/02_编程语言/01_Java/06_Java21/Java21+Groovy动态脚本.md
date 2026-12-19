@@ -2,7 +2,7 @@
 order: 1
 title: Java21+Groovy动态脚本
 date: 2026-04-07 22:54:54
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260328142921455.png
+index_img: https://janycode.github.io/img/posts/Java21-Groovy动态脚本/20260328142921455.png
 tags:
 - Java21
 - Groovy
@@ -12,7 +12,7 @@ categories:
 - 06_Java21
 ---
 
-![java21](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260328142921455.png)
+![java21](https://janycode.github.io/img/posts/Java21-Groovy动态脚本/20260328142921455.png)
 
 参考资料：
 

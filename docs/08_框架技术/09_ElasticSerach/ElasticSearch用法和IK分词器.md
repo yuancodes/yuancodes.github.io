@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20200723190721900](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723190723.png)
+![image-20200723190721900](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20200723190723.png)
 
 官方网站：https://www.elastic.co/cn/elasticsearch/
 
@@ -40,9 +40,9 @@ ElasticSearch 和 Solr的取舍：
 2. Solr在搜索静态数据时性能更高,ES在更新索引时依然可以维持稳定的搜索性能
 
 3. ES ，Solr搜索指数对比
-    ![image-20210213100910539](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213101806.png)
-    ![image-20210213100943338](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213100944.png)
-    ![image-20210213100953411](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213100954.png)
+    ![image-20210213100910539](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213101806.png)
+    ![image-20210213100943338](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213100944.png)
+    ![image-20210213100953411](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213100954.png)
 
 ## ES提供的能力
 
@@ -60,7 +60,7 @@ ElasticSearch 和 Solr的取舍：
 
 2. 日志分析: 常用组合ELK,既 ES + Logstash (最新用Beats) + Kibana
     监控、统计、日志类时间序的数据存储和分析、可视化，ELK可以完美支持
-    ![image-20210213101010195](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213101011.png)
+    ![image-20210213101010195](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213101011.png)
 
 3. 作为NoSQL Json数据库
     作为NoSQL数据库,ES比Mogo读写性能更强大,可以支持PB级数据.
@@ -74,7 +74,7 @@ ElasticSearch 和 Solr的取舍：
 
 ## ES架构
 
-![image-20210213101101370](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213101102.png)
+![image-20210213101101370](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213101102.png)
 
 
 
@@ -197,7 +197,7 @@ Kibana是为ES提供的可视化界面，在上面我们可以进行DSL的调试
 
 elasticsearch-head 是ES一个比较古老的管理服务，虽然界面比较丑，但是功能基本可以满足日常监控和管理使用
 
-![image-20210213101329028](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213101330.png)
+![image-20210213101329028](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213101330.png)
 
 ## 第一个HelloWorld(v6.8)
 
@@ -219,7 +219,7 @@ elasticsearch-head 是ES一个比较古老的管理服务，虽然界面比较�
 
 打开Kibana,进入这个页面
 
-![image-20210213101833843](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213101834.png)
+![image-20210213101833843](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213101834.png)
 
 
 
@@ -314,7 +314,7 @@ POST music/musicType/_delete_by_query
 DELETE music
 ```
 
-![image-20210213102023898](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213102025.png)
+![image-20210213102023898](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213102025.png)
 
 
 
@@ -458,7 +458,7 @@ GET _analyze
 
 由于内容的特性，我们不希望将关联度不大的结果展示给用户，所以设置了最新匹配度来进行限定
 
-![image-20210213101433720](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213101434.png)
+![image-20210213101433720](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213101434.png)
 
 ## ES的Java客户端选择
 
@@ -537,7 +537,7 @@ High Level REST Client 从6.0.0开始加入，目的是以java面向对象的方
 
 部署架构图
 
-![image-20210213101505689](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213101506.png)
+![image-20210213101505689](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213101506.png)
 ***\*集群(cluster):\****由一个或多个节点组成, 并通过集群名称与其他集群进行区分
 
 ***\*节点(node):\****单个ElasticSearch实例. 通常一个节点运行在一个隔离的容器或虚拟机中
@@ -795,4 +795,4 @@ ES的评分规则因为比较复杂这里也没有做过多介绍
 
 ## ES学习路线
 
-![ES学习路线](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210213101756.png)
+![ES学习路线](https://janycode.github.io/img/posts/ElasticSearch用法和IK分词器/20210213101756.png)

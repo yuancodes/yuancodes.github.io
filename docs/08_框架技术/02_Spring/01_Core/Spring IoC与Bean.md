@@ -14,7 +14,7 @@ categories:
 
 
 
-![LOGO](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200617144911.png)
+![LOGO](https://janycode.github.io/img/posts/Spring-IoC与Bean/20200617144911.png)
 
 
 
@@ -114,7 +114,7 @@ Spring 定义了几种 bean 的作用域：
 
 Spring 只管理单例模式 Bean 的完整生命周期，对于 prototype 的 bean ，Spring 在创建好交给使用者之后则不会再管理后续的生命周期。
 
-![1545011848523-Bean生命周期](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200621002527.png)
+![1545011848523-Bean生命周期](https://janycode.github.io/img/posts/Spring-IoC与Bean/20200621002527.png)
 
 BeanFactory 负责 bean 创建的最初四步，然后移交给 ApplicationContext 做后续创建过程
 

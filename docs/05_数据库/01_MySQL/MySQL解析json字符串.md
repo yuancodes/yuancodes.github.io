@@ -10,7 +10,7 @@ categories:
 - 01_MySQL
 ---
 
-![image-20200812132737977](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200812132738.png)
+![image-20200812132737977](https://janycode.github.io/img/posts/MySQL解析json字符串/20200812132738.png)
 
 参考资料: [https://dev.mysql.com/doc/refman/8.0/en/json.html](https://dev.mysql.com/doc/refman/8.0/en/json.html)
 

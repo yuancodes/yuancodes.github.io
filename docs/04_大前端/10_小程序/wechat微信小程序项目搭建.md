@@ -10,7 +10,7 @@ categories:
 - 10_小程序
 ---
 
-![image-20260201221415938](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260202194534866.png)
+![image-20260201221415938](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260202194534866.png)
 
 参考：
 
@@ -92,7 +92,7 @@ App({
   },
 ```
 
-![image-20260203140942878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203140944330.png)
+![image-20260203140942878](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260203140944330.png)
 
 ## 2. restful 接口
 
@@ -164,7 +164,7 @@ Page({
 })
 ```
 
-![image-20260203140154875](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203140156721.png)
+![image-20260203140154875](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260203140156721.png)
 
 ## 4. 首页
 
@@ -287,7 +287,7 @@ Page({
 </swiper>
 ```
 
-![image-20260203155947367](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203155949074.png)
+![image-20260203155947367](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260203155949074.png)
 
 ### 列表+懒加载
 
@@ -445,7 +445,7 @@ pages/home/home.xx
 </mp-sticky>
 ```
 
-![image-20260203183639345](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203183640461.png)
+![image-20260203183639345](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260203183640461.png)
 
 
 
@@ -528,7 +528,7 @@ Page({
 
 设置后，后面就只编译这一页，对开发进行时相当友好。
 
-![image-20260203190316584](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203190318000.png)
+![image-20260203190316584](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260203190318000.png)
 
 ### 轮播+全屏预览
 
@@ -605,7 +605,7 @@ Page({
 })
 ```
 
-![image-20260203191854728](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203191855913.png)
+![image-20260203191854728](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260203191855913.png)
 
 
 
@@ -813,7 +813,7 @@ Page({
 })
 ```
 
-![image-20260203215101434](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203215102602.png)
+![image-20260203215101434](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260203215102602.png)
 
 ### 评价
 
@@ -821,7 +821,7 @@ Page({
 
 代码同上。
 
-![image-20260203215134133](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203215135283.png)
+![image-20260203215134133](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260203215135283.png)
 
 
 
@@ -917,7 +917,7 @@ Page({
 })
 ```
 
-![image-20260203215357206](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203215358825.png)
+![image-20260203215357206](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260203215358825.png)
 
 ### 搜索列表 和 排序
 
@@ -1040,7 +1040,7 @@ Page({
 })
 ```
 
-![image-20260203215428852](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260203215430318.png)
+![image-20260203215428852](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260203215430318.png)
 
 
 
@@ -1169,7 +1169,7 @@ Page({
 })
 ```
 
-![image-20260204111209612](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204111211238.png)
+![image-20260204111209612](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260204111211238.png)
 
 
 
@@ -1344,9 +1344,9 @@ Page({
 })
 ```
 
-![image-20260204123656943](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204123658188.png)
+![image-20260204123656943](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260204123658188.png)
 
-![image-20260204123719260](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204123720874.png)
+![image-20260204123719260](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260204123720874.png)
 
 #### authTool.js
 
@@ -1668,7 +1668,7 @@ module.exports = {
 }
 ```
 
-![image-20260204170108366](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204170110395.png)
+![image-20260204170108366](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260204170110395.png)
 
 
 
@@ -1785,7 +1785,7 @@ Page({
 })
 ```
 
-![image-20260204173729986](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204173731302.png)
+![image-20260204173729986](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260204173731302.png)
 
 
 
@@ -1793,7 +1793,7 @@ Page({
 
 ### 微信支付账户介绍
 
-![image-20260204173814836](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204173816213.png)
+![image-20260204173814836](https://janycode.github.io/img/posts/wechat微信小程序项目搭建/20260204173816213.png)
 
 **微信账号**：二维码收款
 

@@ -22,7 +22,7 @@ easyexcel官网：[https://easyexcel.opensource.alibaba.com/](https://easyexcel.
 
 EasyExcel是阿里巴巴开源的一个excel处理框架，**以使用简单、节省内存著称**。EasyExcel能大大减少占用内存的主要原因是在解析Excel时没有将文件数据一次性全部加载到内存中，而是从磁盘上一行行读取数据，逐个解析。
 
-![image-20230227162848588](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227162849.png)
+![image-20230227162848588](https://janycode.github.io/img/posts/高性能Excel工具/20230227162849.png)
 
 **其他的Excel处理工具：**
 
@@ -165,7 +165,7 @@ public class ExcelWriteTest {
 
 结果展示：
 
-![image-20230227162339968](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227162340.png)
+![image-20230227162339968](https://janycode.github.io/img/posts/高性能Excel工具/20230227162340.png)
 
 ### **读取数据**
 

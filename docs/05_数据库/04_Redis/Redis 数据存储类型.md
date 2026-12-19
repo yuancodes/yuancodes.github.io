@@ -10,7 +10,7 @@ categories:
 - 04_Redis
 ---
 
-![image-20200815230439632](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815230440.png)
+![image-20200815230439632](https://janycode.github.io/img/posts/Redis-数据存储类型/20200815230440.png)
 
 官网教程：https://www.redis.net.cn/tutorial/3505.html
 
@@ -28,7 +28,7 @@ Redis 常用 5 种存储数据的结构：
 * `Set`：一个 key 对应一个集合
 * `ZSet`：一个 key 对应一个有序的集合
 
-![image-20200806130735111](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200806130736.png)
+![image-20200806130735111](https://janycode.github.io/img/posts/Redis-数据存储类型/20200806130736.png)
 
 另外 3 种数据结构
 

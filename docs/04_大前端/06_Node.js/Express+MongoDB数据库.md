@@ -13,7 +13,7 @@ categories:
 - 06_Node.js
 ---
 
-![image-20260113102144733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113102145988.png)
+![image-20260113102144733](https://janycode.github.io/img/posts/Express-MongoDB数据库/20260113102145988.png)
 
 参考：
 
@@ -110,11 +110,11 @@ mongo
 
 ## 4. MongoDB 命令行操作
 
-![image-20260116165606353](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116165607675.png)
+![image-20260116165606353](https://janycode.github.io/img/posts/Express-MongoDB数据库/20260116165607675.png)
 
-![image-20260116165821799](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116165823043.png)
+![image-20260116165821799](https://janycode.github.io/img/posts/Express-MongoDB数据库/20260116165823043.png)
 
-![image-20260116170031541](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116170032931.png)
+![image-20260116170031541](https://janycode.github.io/img/posts/Express-MongoDB数据库/20260116170032931.png)
 
 注意事项：
 
@@ -158,11 +158,11 @@ WriteResult({ "nRemoved" : 2 })
 
 ### find() 查询
 
-![image-20260116171537305](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116171538514.png)
+![image-20260116171537305](https://janycode.github.io/img/posts/Express-MongoDB数据库/20260116171538514.png)
 
-![image-20260116171553533](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116171554658.png)
+![image-20260116171553533](https://janycode.github.io/img/posts/Express-MongoDB数据库/20260116171554658.png)
 
-![image-20260116172818165](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116172820291.png)
+![image-20260116172818165](https://janycode.github.io/img/posts/Express-MongoDB数据库/20260116172820291.png)
 
 ```powershell
 > db.users.find()  #查询 users 表所有数据
@@ -180,7 +180,7 @@ WriteResult({ "nRemoved" : 2 })
 
 * Datagrip 版本兼容验证，使用 mongodb 5.0.x 或 3.6.x 对应驱动版本 `1.18`：
 
-![image-20260116174818988](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116174827020.png)
+![image-20260116174818988](https://janycode.github.io/img/posts/Express-MongoDB数据库/20260116174827020.png)
 
 
 
@@ -621,7 +621,7 @@ router.get('/user', async (req, res) => {...})
 * **views/**  V层，负责展示页面
 * **model/**  M层，负责处理数据（增删改查）
 
-![image-20260116202853799](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116202855158.png)
+![image-20260116202853799](https://janycode.github.io/img/posts/Express-MongoDB数据库/20260116202855158.png)
 
 
 

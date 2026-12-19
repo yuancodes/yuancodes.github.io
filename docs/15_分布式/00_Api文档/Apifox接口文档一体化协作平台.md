@@ -24,7 +24,7 @@ Apifox 官方帮助文档：[Apifox 快速入门 | Apifox 帮助文档](https://
 
 ● 推荐官网首页直接下载客户端版（**免费**）使用即可。
 
-![image-20241107143647612](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107143648.png)
+![image-20241107143647612](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107143648.png)
 
 
 
@@ -48,41 +48,41 @@ Apifox 官方帮助文档：[Apifox 快速入门 | Apifox 帮助文档](https://
 
 #### @Api - 接口类
 
-![image-20241107143958043](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107143959.png)
+![image-20241107143958043](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107143959.png)
 
 #### @ApiOperation - 接口方法
 
-![image-20241107144039747](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144040.png)
+![image-20241107144039747](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144040.png)
 
 #### @ApiParam - 方法参数
 
-![image-20241107144052019](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144052.png)
+![image-20241107144052019](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144052.png)
 
 #### @ApiModel - 实体参数
 
-![image-20241107144105073](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144105.png)
+![image-20241107144105073](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144105.png)
 
 #### @ApiModelProperty - 实体参数字段
 
-![image-20241107144121120](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144122.png)
+![image-20241107144121120](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144122.png)
 
 ### 2.2 Controller 返回值统一
 
 #### 返回List
 
-![image-20241107144140135](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144141.png)
+![image-20241107144140135](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144141.png)
 
 #### 返回分页
 
-![image-20241107144153530](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144154.png)
+![image-20241107144153530](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144154.png)
 
 #### 返回对象
 
-![image-20241107144211360](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144212.png)
+![image-20241107144211360](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144212.png)
 
 #### 返回其他类型
 
-![image-20241107144228313](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144229.png)
+![image-20241107144228313](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144229.png)
 
 
 
@@ -90,47 +90,47 @@ Apifox 官方帮助文档：[Apifox 快速入门 | Apifox 帮助文档](https://
 
 ### 3.1 新建团队
 
-![image-20241107144242789](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144243.png)
+![image-20241107144242789](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144243.png)
 
 ### 3.2 新建项目
 
 团队下新建项目。
 
-![image-20241107144300752](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144301.png)
+![image-20241107144300752](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144301.png)
 
 ### 3.3 导入数据
 
-![image-20241107144316137](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144316.png)
+![image-20241107144316137](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144316.png)
 
-![image-20241107144332764](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144333.png)
+![image-20241107144332764](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144333.png)
 
-![image-20241107144349298](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144350.png)
+![image-20241107144349298](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144350.png)
 
-![image-20241107144404345](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144405.png)
+![image-20241107144404345](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144405.png)
 
 ### 3.4 效果使用
 
 #### 入参显示
 
-![image-20241107144419528](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144420.png)
+![image-20241107144419528](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144420.png)
 
 #### 出参显示
 
-![image-20241107144432293](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144433.png)
+![image-20241107144432293](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144433.png)
 
 #### 自测调用
 
-![image-20241107144527151](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144528.png)
+![image-20241107144527151](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144528.png)
 
 # 四、协作流程
 
 ### 4.1 分享接口文档
 
-![image-20241107144542766](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144544.png)
+![image-20241107144542766](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144544.png)
 
 ### 4.2 查看接口文档
 
-![image-20241107144606820](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241107144607.png)
+![image-20241107144606820](https://janycode.github.io/img/posts/Apifox接口文档一体化协作平台/20241107144607.png)
 
 示例链接：
 

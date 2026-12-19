@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20220615205429850](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220615205431.png)
+![image-20220615205429850](https://janycode.github.io/img/posts/使Redis序列化中文不会乱码配置类/20220615205431.png)
 
 解决 Redis 中序列化中文出现乱码的问题：
 

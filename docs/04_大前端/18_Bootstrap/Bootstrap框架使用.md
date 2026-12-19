@@ -26,7 +26,7 @@ Bootstrap 是最受欢迎的 HTML、CSS 和 JS 框架，用于开发响应式布
 
 2. 创建 bootstrap 目录，拷贝 `css/` `fonts/` `js/` 三个目录：
 
-  ![Bootstrap 环境配置](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144750.png)
+  ![Bootstrap 环境配置](https://janycode.github.io/img/posts/Bootstrap框架使用/20230316144750.png)
 3. 导入 jQuery 库：bootstrap/js/**jquery-3.5.1.min.js**
 
 4. 将资源导入到页面：

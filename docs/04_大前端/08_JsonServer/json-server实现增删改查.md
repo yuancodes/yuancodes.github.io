@@ -42,11 +42,11 @@ categories:
 > Set-ExecutionPolicy RemoteSigned   //修改执行策略
 > ```
 >
-> ![image-20251212112108851](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212112110.png)
+> ![image-20251212112108851](https://janycode.github.io/img/posts/json-server实现增删改查/20251212112110.png)
 >
 > 再次验证（已OK）：
 >
-> ![image-20251212112215485](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212112216.png)
+> ![image-20251212112215485](https://janycode.github.io/img/posts/json-server实现增删改查/20251212112216.png)
 
 3. 创建 json 数据——db.json
 
@@ -54,15 +54,15 @@ categories:
 
 4. 此时文件夹下多出一个db.json文件
 
-![image-20260129234229131](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129234231339.png)
+![image-20260129234229131](https://janycode.github.io/img/posts/json-server实现增删改查/20260129234231339.png)
 
 访问 http://localhost:3000/
 
-![image-20260129234353576](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129234354956.png)
+![image-20260129234353576](https://janycode.github.io/img/posts/json-server实现增删改查/20260129234354956.png)
 
 > 分别点击/posts /comments /profile /db链接，我们可以看到访问不同地址时不同的json数据。其中 /db返回的是整个json文件的数据。
 
-![image-20260129234421005](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129234422349.png)
+![image-20260129234421005](https://janycode.github.io/img/posts/json-server实现增删改查/20260129234422349.png)
 
 ## 指定端口号
 
@@ -244,7 +244,7 @@ json-server --watch db.json --port 3004
 
 根据 `id` 获取 users 数据：`http://localhost:3004/users/1`
 
-![image-20260129234532731](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129234534061.png)
+![image-20260129234532731](https://janycode.github.io/img/posts/json-server实现增删改查/20260129234534061.png)
 
 上面的请求写法还可以通过get请求的query参数通过？方式来写：
 
@@ -273,7 +273,7 @@ http://localhost:3004/fruits?name=橘子&price=3.88
  http://localhost:3004/person?name.firstname=liao
 ```
 
-![image-20260129234631414](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129234632758.png)
+![image-20260129234631414](https://janycode.github.io/img/posts/json-server实现增删改查/20260129234632758.png)
 
 #### 分页
 
@@ -362,7 +362,7 @@ http://localhost:3004/fruits?q=瓜
 
 当然你也可以使用 api 调试工具来测试接口，这里我使用 apifox：
 
-![image-20260129234819898](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129234821606.png)
+![image-20260129234819898](https://janycode.github.io/img/posts/json-server实现增删改查/20260129234821606.png)
 
 ### delete 删除数据
 
@@ -412,7 +412,7 @@ const reviseUser = async () => {
 
 但是使用put修改后会有一个问题，只会保留提交的字段，没有提交的字段在json中将会被删除，如下图，我们更改了id为4的用户，只提交了name和age，原来的json文件中，phone字段被删除了：
 
-![image-20260129234900971](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129234902477.png)
+![image-20260129234900971](https://janycode.github.io/img/posts/json-server实现增删改查/20260129234902477.png)
 
 这时候我们就要用到 patch 请求了：
 

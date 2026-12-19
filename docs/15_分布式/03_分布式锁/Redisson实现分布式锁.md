@@ -12,7 +12,7 @@ categories:
 - 03_分布式锁
 ---
 
-![image-20220207094644153](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207094645.png)
+![image-20220207094644153](https://janycode.github.io/img/posts/Redisson实现分布式锁/20220207094645.png)
 
 # 关键词
 
@@ -125,7 +125,7 @@ public String discount() throws IOException{
 
 # 二、Redisson分布式锁的实现原理
 
-![image-20230527102033727](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527102034.png)
+![image-20230527102033727](https://janycode.github.io/img/posts/Redisson实现分布式锁/20230527102034.png)
 
 ## 2.1 加锁机制
 
@@ -272,7 +272,7 @@ public String discount() throws IOException{
 
 **防止库存超卖**
 
-![image-20230527102400784](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527102401.png)
+![image-20230527102400784](https://janycode.github.io/img/posts/Redisson实现分布式锁/20230527102401.png)
 
 > 订单1下单前会先查看库存，库存为10，所以下单5本可以成功；
 >
@@ -282,7 +282,7 @@ public String discount() throws IOException{
 >
 > 可以采用分布式锁解决这个问题。
 
-![image-20230527102427471](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527102428.png)
+![image-20230527102427471](https://janycode.github.io/img/posts/Redisson实现分布式锁/20230527102428.png)
 
 订单1和订单2都从Redis中获得分布式锁(setnx)，谁能获得锁谁进行下单操作，这样就把订单系统下单的顺序串行化了，就不会出现超卖的情况了。伪码如下：
 

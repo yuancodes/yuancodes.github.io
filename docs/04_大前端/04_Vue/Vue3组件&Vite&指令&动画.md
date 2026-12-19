@@ -10,7 +10,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/Vue3组件-Vite-指令-动画/20200723170735.png)
 
 参考资料：
 
@@ -37,7 +37,7 @@ categories:
 
 组件允许我们将 UI 划分为独立的、可重用的部分，并且可以对每个部分进行单独的思考。在实际应用中，组件常 常被组织成层层嵌套的树状结构：  
 
-![image-20260101113621312](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260101113622993.png)
+![image-20260101113621312](https://janycode.github.io/img/posts/Vue3组件-Vite-指令-动画/20260101113622993.png)
 
 ```vue
 app.component("tabbar”,{
@@ -497,7 +497,7 @@ methods:{
 
 `非响应式`: 子孙组件可以inject注入到值，但无法去修改。
 
-![image-20260101181746830](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260101181748316.png)
+![image-20260101181746830](https://janycode.github.io/img/posts/Vue3组件-Vite-指令-动画/20260101181748316.png)
 
 ```js
 //app.vue - 非响应式(即：子孙组件可以inject注入到值，但无法去修改)
@@ -692,7 +692,7 @@ const AsyncComp = defineAsyncComponent({
 
 `<slot>`元素是一个插槽出口(slot outlet),标示了父元素提供的插槽内容(slot content)将在哪 里被渲染。
 
-![image-20260102100656501](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260102100658118.png)
+![image-20260102100656501](https://janycode.github.io/img/posts/Vue3组件-Vite-指令-动画/20260102100658118.png)
 
 > 注意：
 >
@@ -745,7 +745,7 @@ const AsyncComp = defineAsyncComponent({
 
 在某些场景下插槽的内容可能想要`同时使用父组件域内和子组件域内的数据`。要做到这一点，我们需要一种方法来让子组件在渲染时将一部分数据提供给插槽。
 
-![image-20260102102538290](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260102102539649.png)
+![image-20260102102538290](https://janycode.github.io/img/posts/Vue3组件-Vite-指令-动画/20260102102539649.png)
 
 ```vue
 <Nowplaying v-slot="myprops">
@@ -805,7 +805,7 @@ const AsyncComp = defineAsyncComponent({
 8.  `unmounted()` 在一个组件实例被卸载之后调用。
     - 场景：*解绑事件如窗口大小变动监听window.onresize=null*
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251219180625.png)
+![img](https://janycode.github.io/img/posts/Vue3组件-Vite-指令-动画/20251219180625.png)
 
 #### vue2 & vue3 生命周期对比
 
@@ -1212,7 +1212,7 @@ Vue 提供了两个内置组件，可以帮助你制作基于状态变化的过�
 
 ### 3.1 过渡效果
 
-![image-20260102125712394](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260102125714328.png)
+![image-20260102125712394](https://janycode.github.io/img/posts/Vue3组件-Vite-指令-动画/20260102125714328.png)
 
 1. `v-enter-from`：进入动画的起始状态。在元素插入之前添加，在元素插入完成后的下一帧移除。
 2. `v-enter-active`：进入动画的生效状态。应用于整个进入动画阶段。在元素被插入之前添加，在过渡或动画完成之后移除。这个 class 可以被用来定义进入动画的持续时间、延迟与速度曲线类型。

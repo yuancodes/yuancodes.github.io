@@ -12,7 +12,7 @@ categories:
 
 
 
-![image-20200821163242071](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200821163243.png)
+![image-20200821163242071](https://janycode.github.io/img/posts/SpringMVC-Swagger2/20200821163243.png)
 
 
 

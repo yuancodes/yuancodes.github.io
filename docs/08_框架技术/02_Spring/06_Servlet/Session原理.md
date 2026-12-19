@@ -17,7 +17,7 @@ categories:
 服务器状态管理技术，将状态信息保存在服务器端。
 是sun公司定义的一个接口。
 ### 1.2 Session 工作原理
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142643.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Session原理/20230316142643.png)
 执行流程：
 
 1. 第一次请求，请求头中没有jsessionid的cookie，当访问到对应的servlet资源时，执行到getSession()会创建HttpSession对象；进而响应时就将session的id作为cookie的value，响应到浏览器 Set-cookie:jsessionid=xxxx;
@@ -57,6 +57,6 @@ Session生命周期结束时机：
 * session销毁：主动调用 session.invalidate() 方法后，立即将session对象销毁，再次访问时会创建新的session。
 
 ### 1.6 HTTP请求中 4 大共享数据方式对比
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142650.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Session原理/20230316142650.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142656.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Session原理/20230316142656.png)

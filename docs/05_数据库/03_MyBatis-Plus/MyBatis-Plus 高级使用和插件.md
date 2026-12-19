@@ -190,10 +190,10 @@ public class SampleTest {
 准备工作完成，数据库情况如下：
 
 项目目录如下：
-![项目目录](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622866444961.png)
+![项目目录](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622866444961.png)
 
 运行测试类：
-![运行测试类](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622866485023.png)
+![运行测试类](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622866485023.png)
 
 可以看到，针对单表的基本CRUD操作，只需要创建好实体类，并创建一个继承自BaseMapper的接口即可，可谓非常简洁。并且，我们注意到，User类中的managerId，createTime属性，自动和数据库表中的manager_id，create_time对应了起来，这是因为mp自动做了数据库下划线命名，到Java类的驼峰命名之间的转化。
 
@@ -287,7 +287,7 @@ public void test3() {
 }
 ```
 
-![输出结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622866839332.png)
+![输出结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622866839332.png)
 
 **`selectObjs`**
 只会返回第一个字段（第一列）的值，其他字段会被舍弃
@@ -320,7 +320,7 @@ public void test3() {
 	System.out.println(count);  
 }
 ```
-![运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622867112486.png)
+![运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622867112486.png)
 
 #### 2.3 Service CRUD接口
 另外一套CRUD是Service层的，只需要编写一个接口，继承IService，并创建一个接口实现类，即可食用。（这个接口提供的CRUD方法，和Mapper接口提供的功能大同小异，比较明显的区别在于IService支持了更多的批量化操作，如saveBatch，saveOrUpdateBatch等方法。
@@ -382,7 +382,7 @@ public class ServiceTest {
 ```
 
 4. 结果
-![运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622867334709.png)
+![运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622867334709.png)
 
 另，IService也支持链式调用，代码写起来非常简洁，查询示例如下
 
@@ -408,7 +408,7 @@ public void testChain() {
 		.update();  
 }
 ```
-![运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622867461985.png)
+![运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622867461985.png)
 
 删除示例如下
 
@@ -420,11 +420,11 @@ public void testChain() {
 		.remove();  
 }
 ```
-![运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622867508983.png)
+![运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622867508983.png)
 
 #### 2.4 条件构造器
 mp让我觉得极其方便的一点在于其提供了强大的条件构造器Wrapper，可以非常方便的构造WHERE条件。条件构造器主要涉及到3个类，AbstractWrapper。QueryWrapper，UpdateWrapper，它们的类关系如下
-![MyBatisPlus条件构造器](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622867547121.png)
+![MyBatisPlus条件构造器](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622867547121.png)
 
 在AbstractWrapper中提供了非常多的方法用于构建WHERE条件，而QueryWrapper针对SELECT语句，提供了select()方法，可自定义需要查询的列，而UpdateWrapper针对UPDATE语句，提供了set()方法，用于构造set语句。条件构造器也支持lambda表达式，写起来非常舒爽。
 
@@ -585,7 +585,7 @@ public class User {
 ```
 
 从下图得到的结果来看，对于实体对象中的name字段，采用了like进行拼接
-![MyBatisPlus运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622867814936.png)
+![MyBatisPlus运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622867814936.png)
 
 @TableField中配置的condition属性实则是一个字符串，SqlCondition类中预定义了一些字符串以供选择
 
@@ -638,7 +638,7 @@ public class User {
 ```
 
 从下图得到的结果，可以看出，name属性是用like拼接的，而age属性是用>拼接的
-![MyBatisPlus运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622867906805.png)
+![MyBatisPlus运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622867906805.png)
 
 **`allEq方法`**
 allEq方法传入一个map，用来做等值匹配
@@ -655,7 +655,7 @@ allEq方法传入一个map，用来做等值匹配
   users.forEach(System.out::println);  
  }
 ```
-![MyBatisPlus运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622867973755.png)
+![MyBatisPlus运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622867973755.png)
 
 当allEq方法传入的Map中有value为null的元素时，默认会设置为is null
 
@@ -687,7 +687,7 @@ allEq方法传入一个map，用来做等值匹配
  }
 ```
 
-![MyBatisPlus运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622868023263.png)
+![MyBatisPlus运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622868023263.png)
 
 若想要在执行allEq时，过滤掉Map中的某些元素，可以调用allEq的重载方法allEq(BiPredicate<R, V> filter, Map<R, V> params)
 
@@ -704,7 +704,7 @@ allEq方法传入一个map，用来做等值匹配
  }
 ```
 
-![MyBatisPlus运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622868069081.png)
+![MyBatisPlus运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622868069081.png)
 
 **`lambda条件构造器`**
 lambda条件构造器，支持lambda表达式，可以不必像普通条件构造器一样，以字符串形式指定列名，它可以直接以实体类的方法引用来指定列。示例如下
@@ -755,7 +755,7 @@ public class UpdateTest {
 	}  
 }
 ```
-![MyBatisPlus运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622868174310.png)
+![MyBatisPlus运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622868174310.png)
 
 * `update(T entity, Wrapper<T> wrapper)`
 根据实体entity和条件构造器wrapper进行更新，示例如下
@@ -806,9 +806,9 @@ public class User {
 ```
 
 执行结果
-![MyBatisPlus运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622868266311.png)
+![MyBatisPlus运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622868266311.png)
 
-![MyBatisPlus运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622868299720.png)
+![MyBatisPlus运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622868299720.png)
 
 再额外演示一下，链式lambda条件构造器的使用
 
@@ -822,7 +822,7 @@ public class User {
     .update();  
  }
 ```
-![MyBatisPlus运行结果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622868330364.png)
+![MyBatisPlus运行结果](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622868330364.png)
 
 反思：由于BaseMapper提供的2个更新方法都是传入一个实体对象去执行更新，这在需要更新的列比较多时还好，若想要更新的只有那么一列，或者两列，则创建一个实体对象就显得有点麻烦。针对这种情况，UpdateWrapper提供有set方法，可以手动拼接SQL中的SET语句，此时可以不必传入实体对象，示例如下
 
@@ -835,7 +835,7 @@ public class User {
  }
 ```
 
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622868369942.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622868369942.png)
 
 #### 2.6 删除操作
 BaseMapper一共提供了如下几个用于删除的方法
@@ -925,7 +925,7 @@ mybatis-plus:
 ```
 
 结果
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622868560070.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622868560070.png)
 
 **`mybatis-plus`**
 也可以使用mp提供的Wrapper条件构造器，来自定义SQL
@@ -1026,7 +1026,7 @@ public void testPage() {
 
 3. 结果
 
-  ![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622868681682.png)
+  ![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622868681682.png)
 
 4. 其他
 
@@ -1064,7 +1064,7 @@ public void testPage2() {
 
 3. 结果
 
-  ![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622868738685.png)
+  ![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622868738685.png)
 
 #### 2.9 AR模式
 ActiveRecord模式，通过操作实体对象，直接操作数据库表。与ORM有点类似。
@@ -1114,7 +1114,7 @@ public void insertAr() {
 ```
 
 3. 结果
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/2021651622869348414.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/2021651622869348414.png)
 
 其他示例
 
@@ -1215,7 +1215,7 @@ public class User extends Model<User> {
    }
 ```
 结果:
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623576208219.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623576208219.png)
 可以看到，代码中没有设置主键ID，发出的SQL语句中也没有设置主键ID，并且插入结束后，主键ID会被写回到实体对象。
 
 * NONE
@@ -1292,7 +1292,7 @@ public void test3() {
 }
 ```
 可以看到拼接出来的SQL，在表名前面添加了前缀。
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623576537617.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623576537617.png)
 
 
 #### 2.12 代码生成器
@@ -1354,7 +1354,7 @@ public class GeneratorTest {
 ```
 
 运行后，可以看到生成了如下图所示的全套代码:
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623576814410.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623576814410.png)
 
 ### 3. 高级功能
 高级功能的演示需要用到一张新的表user2
@@ -1459,7 +1459,7 @@ public class LogicDeleteTest {
 ```
 结果：
 
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623577042021.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623577042021.png)
 
 可以看到，发出的SQL不再是DELETE，而是UPDATE
 
@@ -1472,7 +1472,7 @@ public void testSelect() {
 }
 ```
 
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623577192416.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623577192416.png)
 
 可以看到，发出的SQL语句，会自动在WHERE后面拼接逻辑未删除的条件。查询出来的结果中，没有了id为6的王软蛋。
 
@@ -1484,7 +1484,7 @@ private Integer deleted;
 ```
 
 可以看到下图的执行结果中，SELECT中已经不包含deleted这一列了
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623577310794.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623577310794.png)
 
 前面在application.yml中做的配置，是全局的。通常来说，对于多个表，我们也会统一逻辑删除字段的名称，统一逻辑已删除和未删除的值，所以全局配置即可。当然，若要对某些表进行单独配置，在实体类的对应字段上使用@TableLogic即可。
 
@@ -1590,7 +1590,7 @@ package com.example.mp.component;
   mapper.insert(user);  
 }
 ```
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623577624390.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623577624390.png)
 
 更新时的自动填充，测试如下
 
@@ -1605,7 +1605,7 @@ package com.example.mp.component;
 }
 ```
 
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623577658766.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623577658766.png)
 
 #### 3.3 乐观锁插件
 当出现并发操作时，需要确保各个用户对数据的操作不产生冲突，此时需要一种并发控制手段。悲观锁的方法是，在对数据库的一条记录进行修改时，先直接加锁（数据库的锁机制），锁定这条数据，然后再进行操作；而乐观锁，正如其名，它先假设不存在冲突情况，而在实际进行数据操作时，再检查是否冲突。乐观锁的一种通常实现是版本号，在MySQL中也有名为MVCC的基于版本号的并发事务控制。
@@ -1710,10 +1710,10 @@ package com.example.mp.config;
 ```
 
 执行之前先看一下数据库的情况
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623580795282.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623580795282.png)
 
 根据下图执行结果，可以看到SQL语句中添加了version相关的操作
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623580855426.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623580855426.png)
 
 当UPDATE返回了1，表示影响行数为1，则更新成功。反之，由于WHERE后面的version与数据库中的不一致，匹配不到任何记录，则影响行数为0，表示更新失败。更新成功后，新的version会被封装回实体对象中。
 
@@ -1741,7 +1741,7 @@ package com.example.mp.config;
   mapper.update(user, wrapper);  
  }
 ```
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623581119520.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623581119520.png)
 可以看到在第二次复用wrapper时，拼接出的SQL中，后面WHERE语句中出现了2次version，是有问题的。
 
 #### 3.4 性能分析插件
@@ -1805,7 +1805,7 @@ executionThreshold=10
 ```
 
 随便运行一个测试用例，可以看到该SQL的执行时长被记录了下来
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623581982285.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623581982285.png)
 
 #### 3.5 多租户SQL解析器
 多租户的概念：多个用户共用一套系统，但他们的数据有需要相对的独立，保持一定的隔离性。
@@ -1895,7 +1895,7 @@ public class MybatisPlusConfig {
 当数据量特别大的时候，我们通常会采用分库分表。这时，可能就会有多张表，其表结构相同，但表名不同。例如order_1，order_2，order_3，查询时，我们可能需要动态设置要查的表名。mp提供了动态表名SQL解析器，食用示例如下
 
 先在mysql中拷贝一下user2表
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623582138715.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623582138715.png)
 
 配置动态表名拦截器
 
@@ -1940,7 +1940,7 @@ public void testDynamicTable() {
 	user2Mapper.selectList(null);  
 }
 ```
-![enter description here](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20216131623582283246.png)
+![enter description here](https://janycode.github.io/img/posts/MyBatis-Plus-高级使用和插件/20216131623582283246.png)
 
 ### 4. 总结
 * 条件构造器AbstractWrapper中提供了多个方法用于构造SQL语句中的WHERE条件，而其子类QueryWrapper额外提供了select方法，可以只选取特定的列，子类UpdateWrapper额外提供了set方法，用于设置SQL中的SET语句。除了普通的Wrapper，还有基于lambda表达式的Wrapper，如LambdaQueryWrapper，LambdaUpdateWrapper，它们在构造WHERE条件时，直接以方法引用来指定WHERE条件中的列，比普通Wrapper通过字符串来指定要更加优雅。另，还有链式Wrapper，如LambdaQueryChainWrapper，它封装了BaseMapper，可以更方便地获取结果。

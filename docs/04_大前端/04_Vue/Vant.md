@@ -11,7 +11,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/Vant/20200723170735.png)
 
 
 
@@ -145,7 +145,7 @@ export default {
 
 效果：
 
-![image-20251226112537788](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226112539161.png)
+![image-20251226112537788](https://janycode.github.io/img/posts/Vant/20251226112539161.png)
 
 
 
@@ -231,7 +231,7 @@ import 'vant/lib/index.css'
 
 效果：
 
-![localhost_5173_cinemas(iPhone SE)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260106180719047.png)
+![localhost_5173_cinemas(iPhone SE)](https://janycode.github.io/img/posts/Vant/20260106180719047.png)
 
 city.vue
 

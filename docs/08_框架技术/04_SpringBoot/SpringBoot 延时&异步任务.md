@@ -11,7 +11,7 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-延时-异步任务/20200708160946.png)
 
 ### 1. 延时任务
 
@@ -37,7 +37,7 @@ public class ScheduledExecutorTest {
 }
 ```
 
-![image-20220320111732475](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220320111733.png)
+![image-20220320111732475](https://janycode.github.io/img/posts/SpringBoot-延时-异步任务/20220320111733.png)
 
 ```java
 public ScheduledFuture<?> schedule(

@@ -26,7 +26,7 @@ public interface Lock {}
 * boolean trylock() // 尝试获取锁（成功true，失败false，不阻塞）
 * void unlock() // 释放锁 
 
-![image-20230605211740164](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230605211741.png)
+![image-20230605211740164](https://janycode.github.io/img/posts/ReentrantLock/20230605211741.png)
 
 
 
@@ -460,7 +460,7 @@ class MyService {
 }
 ```
 
-![image-20230316140006365](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140007.png)
+![image-20230316140006365](https://janycode.github.io/img/posts/ReentrantLock/20230316140007.png)
 
 ##### 补充：Condition 类和 Object 类锁方法区别
 
@@ -484,4 +484,4 @@ class MyService {
 
 
 
-![image-20230605211836926](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230605211837.png)
+![image-20230605211836926](https://janycode.github.io/img/posts/ReentrantLock/20230605211837.png)

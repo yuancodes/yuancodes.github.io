@@ -16,7 +16,7 @@ Demo 演示地址：http://janycode.github.io/random/index.html
 
 
 
-![image-20200604120359746](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200604120359746.png)
+![image-20200604120359746](https://janycode.github.io/img/posts/JS-随机点餐or抽奖/image-20200604120359746.png)
 
 ```html
 <!DOCTYPE html>

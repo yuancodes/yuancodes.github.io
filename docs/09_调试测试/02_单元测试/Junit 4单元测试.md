@@ -10,7 +10,7 @@ categories:
 - 02_单元测试
 ---
 
-![image-20220226112657540](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220226112658.png)
+![image-20220226112657540](https://janycode.github.io/img/posts/Junit-4单元测试/20220226112658.png)
 
 参考资料(官网): https://junit.org/junit4/
 

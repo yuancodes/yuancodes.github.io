@@ -14,7 +14,7 @@ categories:
 
 ### 42. Lambda 优先于匿名类
 
-![image-20210217174100481](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210217174101.png)
+![image-20210217174100481](https://janycode.github.io/img/posts/Lambda和Stream-42-48/20210217174101.png)
 
 尽可能不要序列化一个 Lambda或匿名类实例。
 
@@ -30,11 +30,11 @@ Java提供了生成比 Lambda 更简介函数对象的方法：方法引用。
 
 eg:
 
-![image-20210217174341544](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210217174343.png)
+![image-20210217174341544](https://janycode.github.io/img/posts/Lambda和Stream-42-48/20210217174343.png)
 
 只要方法引用更加简介、更加清晰，就使用方法引用；反之则使用 Lambda。
 
-![image-20210217174419147](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210217174420.png)
+![image-20210217174419147](https://janycode.github.io/img/posts/Lambda和Stream-42-48/20210217174420.png)
 
 
 
@@ -44,7 +44,7 @@ eg:
 
 6 个基础的函数接口：
 
-![image-20210217174913284](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210217174914.png)
+![image-20210217174913284](https://janycode.github.io/img/posts/Lambda和Stream-42-48/20210217174914.png)
 
 
 
@@ -72,7 +72,7 @@ eg:
 
 .parallel()
 
-![image-20210217175808226](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210217175810.png)
+![image-20210217175808226](https://janycode.github.io/img/posts/Lambda和Stream-42-48/20210217175810.png)
 
 尽量不要并行 Stream，除非有足够的理由相信它能保证计算的正确性，并且能加快程序的运行速度。
 

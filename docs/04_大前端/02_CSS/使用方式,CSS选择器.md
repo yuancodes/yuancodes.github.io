@@ -47,7 +47,7 @@ categories:
 
 ### 2. CSS 选择器
 #### 2.1 标签选择器
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141738.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/使用方式-CSS选择器/20230316141738.png)
 ```html
 <!DOCTYPE html>
 <html>
@@ -66,7 +66,7 @@ categories:
 </html>
 ```
 #### 2.2 id选择器
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141744.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/使用方式-CSS选择器/20230316141744.png)
 ```html
 <!DOCTYPE html>
 <html>
@@ -90,7 +90,7 @@ categories:
 </html>
 ```
 #### 2.3 class选择器
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141750.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/使用方式-CSS选择器/20230316141750.png)
 ```html
 <!DOCTYPE html>
 <html>
@@ -115,7 +115,7 @@ categories:
 </html>
 ```
 #### 2.4 属性选择器
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141759.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/使用方式-CSS选择器/20230316141759.png)
 ```html
 <!DOCTYPE html>
 <html>
@@ -140,9 +140,9 @@ categories:
 	</body>
 </html>
 ```
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141806.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/使用方式-CSS选择器/20230316141806.png)
 #### 2.5 层级选择器（子代、后代、相邻兄弟、通用兄弟）
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141813.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/使用方式-CSS选择器/20230316141813.png)
 ```html
 <!DOCTYPE html>
 <html>
@@ -180,10 +180,10 @@ categories:
     </body>
 </html>
 ```
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141819.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/使用方式-CSS选择器/20230316141819.png)
 
 #### 2.6 分组选择器
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141825.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/使用方式-CSS选择器/20230316141825.png)
 ```html
 <!DOCTYPE html>
 <html>
@@ -204,4 +204,4 @@ categories:
 	</body>
 </html>
 ```
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141832.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/使用方式-CSS选择器/20230316141832.png)

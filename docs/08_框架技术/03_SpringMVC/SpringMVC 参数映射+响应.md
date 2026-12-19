@@ -15,7 +15,7 @@ categories:
 
 
 
-![image-20200620175456961](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200620175458.png)
+![image-20200620175456961](https://janycode.github.io/img/posts/SpringMVC-参数映射-响应/20200620175458.png)
 
 参考资料：https://spring-mvc.linesh.tw/
 
@@ -27,9 +27,9 @@ categories:
 >
 > POST 请求参数 在 请求消息体中，eg：Form Data 或 Request payload
 >
-> ![image-20200813004720089](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200813004721.png)
+> ![image-20200813004720089](https://janycode.github.io/img/posts/SpringMVC-参数映射-响应/20200813004721.png)
 >
-> ![image-20200813004504301](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200813004506.png)
+> ![image-20200813004504301](https://janycode.github.io/img/posts/SpringMVC-参数映射-响应/20200813004506.png)
 
 #### 1.1 @RequestMapping
 * **`@RequestMapping`** 注解

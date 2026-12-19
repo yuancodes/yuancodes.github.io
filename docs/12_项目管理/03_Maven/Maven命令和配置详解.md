@@ -11,7 +11,7 @@ categories:
 
 
 
-![maven](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/maven.jpg)
+![maven](https://janycode.github.io/img/posts/Maven命令和配置详解/maven.jpg)
 
 
 
@@ -423,13 +423,13 @@ POM( Project Object Model，项目对象模型 ) 是 Maven 工程的基本工作
 
 依赖管理:
 
-![image-20230505135118703](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230505135119.png)
+![image-20230505135118703](https://janycode.github.io/img/posts/Maven命令和配置详解/20230505135119.png)
 
 A 依赖B，B依赖C，A相当于也依赖到了C。
 
 举个栗子:
 
-![image-20230505135024303](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230505135025.png)
+![image-20230505135024303](https://janycode.github.io/img/posts/Maven命令和配置详解/20230505135025.png)
 
 Spring boot的包依赖。
 
@@ -437,7 +437,7 @@ Spring boot的包依赖。
 
 ##### 构建生命周期
 
-![image-20230505135043146](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230505135044.png)
+![image-20230505135043146](https://janycode.github.io/img/posts/Maven命令和配置详解/20230505135044.png)
 
 
 
@@ -457,7 +457,7 @@ Spring boot的包依赖。
 
 现在来实践一个项目，现在一般稍大一点的项目，都是采用多模块管理，如果引入了领域概念，一般分层还有领域层，那这样一个项目应该怎么设置maven 包结构呢。例如:
 
-![image-20230505135211495](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230505135212.png)
+![image-20230505135211495](https://janycode.github.io/img/posts/Maven命令和配置详解/20230505135212.png)
 
 首先会在父项目中定义这些这个项目包含的模块
 
@@ -508,7 +508,7 @@ Spring boot的包依赖。
 
 另外大家注意到 `spring-boot-dependencies` 这个包 type 使用的是pom，也就是不真实需要引入 `spring-boot-dependencies`，这个包里面包含的jar 基本涵盖了Spring 全家桶，已经Spring 和其他匹配的第三方中间件，pom的意思是只需要maven 包版本信息，这样有什么好处，比如引入一个第三方包，担心用的版本和Spring 的版本不兼容，不用担心，Spring早就替你想好了，当你引入 spring-boot-dependencies ，他里面基本涵盖了市面上常用的组件，相对于的版本也都给你定义好了。
 
-![image-20230505135339737](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230505135340.png)
+![image-20230505135339737](https://janycode.github.io/img/posts/Maven命令和配置详解/20230505135340.png)
 
 另外一个属性是scope，也很重要。看下scope 的可选值:
 

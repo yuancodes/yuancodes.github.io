@@ -20,7 +20,7 @@ categories:
 浏览器一般只允许存放`300`个Cookie，每个站点最多存放`20`个Cookie，每个大小限制为`4kb`。
 
 ### 1.2 Cookie 工作原理
-![Cookie工作原理](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142547.png)
+![Cookie工作原理](https://janycode.github.io/img/posts/Cookie原理/20230316142547.png)
 执行流程：
 1. 浏览器向服务器发送请求，服务器需要创建cookie，服务器会通过响应携带cookie，在产生响应时会产生Set-Cookie响应头，从而将cookie信息传递给了浏览器；
 2. 当浏览器再次向服务器发送请求时，会产生cookie请求头，将之前服务器的cookie信息再次发送给了服务器，然后服务器根据cookie信息跟踪客户端状态。

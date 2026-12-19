@@ -11,7 +11,7 @@ categories:
 
 
 
-![maven](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/maven.jpg)
+![maven](https://janycode.github.io/img/posts/Maven私服Nexus/maven.jpg)
 
 参考资料：
 
@@ -34,7 +34,7 @@ categories:
 
 |                            无私服                            |                            有私服                            |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
-| ![私服1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/maven指令3.jpg) | ![私服2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/私服2.png) |
+| ![私服1](https://janycode.github.io/img/posts/Maven私服Nexus/maven指令3.jpg) | ![私服2](https://janycode.github.io/img/posts/Maven私服Nexus/私服2.png) |
 
 可以使用专门的 Maven 仓库管理软件来搭建私服，比如：Apache Archiva，Artifactory，Sonatype Nexus。如测试使用 Sonatype Nexus 安装配置私服仓库。
 
@@ -54,7 +54,7 @@ categories:
 
 |                        nexus安装目录                         |
 | :----------------------------------------------------------: |
-| ![私服3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/私服3.jpg) |
+| ![私服3](https://janycode.github.io/img/posts/Maven私服Nexus/私服3.jpg) |
 
 ### 1.4 启动【☆】
 
@@ -65,7 +65,7 @@ categories:
 - `nexus start`    启动服务
 - nexus stop    停止服务
 
-![image-20200611114202879](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200611114202879.png)
+![image-20200611114202879](https://janycode.github.io/img/posts/Maven私服Nexus/image-20200611114202879.png)
 
 > 注意：
 >
@@ -83,7 +83,7 @@ categories:
 
 |             登录 Nexus 才可以使用 Nexus 管理功能             |
 | :----------------------------------------------------------: |
-|![私服_list](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/私服_login.jpg) ![私服_login](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/私服_login2.jpg)  |
+|![私服_list](https://janycode.github.io/img/posts/Maven私服Nexus/私服_login.jpg) ![私服_login](https://janycode.github.io/img/posts/Maven私服Nexus/私服_login2.jpg)  |
 
 ### 1.6 仓库列表【☆】
 
@@ -101,7 +101,7 @@ categories:
 
 |                           仓库列表                           |
 | :----------------------------------------------------------: |
-|![私服_login2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/私服_list.jpg)  |
+|![私服_login2](https://janycode.github.io/img/posts/Maven私服Nexus/私服_list.jpg)  |
 
 
 
@@ -115,15 +115,15 @@ categories:
 
 |              仓库组 注意：proxy的仓库排序在最后              |
 | :----------------------------------------------------------: |
-| ![私服_deploy2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/私服_deploy2.jpg) |
+| ![私服_deploy2](https://janycode.github.io/img/posts/Maven私服Nexus/私服_deploy2.jpg) |
 
 | 设置 中央仓库 从远程地址下载，如 aliyun 中央仓库<br />地址：http://maven.aliyun.com/nexus/content/groups/public |
 | :----------------------------------------------------------: |
-| ![image-20200611113345254](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200611113345254.png) |
+| ![image-20200611113345254](https://janycode.github.io/img/posts/Maven私服Nexus/image-20200611113345254.png) |
 
 | Nexus 私服本地存储物理存储位置 |
 | :----------------------------------------------------------: |
-| ![2020-6-11-Nexus私服仓库本地物理路径](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/2020-6-11-Nexus私服仓库本地物理路径.png) |
+| ![2020-6-11-Nexus私服仓库本地物理路径](https://janycode.github.io/img/posts/Maven私服Nexus/2020-6-11-Nexus私服仓库本地物理路径.png) |
 
 
 
@@ -184,7 +184,7 @@ categories:
 >
 > http://localhost:8081/nexus/content/groups/public/
 
-![image-20200611133435674](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200611133435674.png)
+![image-20200611133435674](https://janycode.github.io/img/posts/Maven私服Nexus/image-20200611133435674.png)
 
 
 

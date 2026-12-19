@@ -10,7 +10,7 @@ categories:
 
 
 
-![image-20200814133640125](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200814133641.png)
+![image-20200814133640125](https://janycode.github.io/img/posts/Spring-Cloud中文文档/20200814133641.png)
 
 
 

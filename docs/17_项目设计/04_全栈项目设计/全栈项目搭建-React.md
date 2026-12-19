@@ -32,7 +32,7 @@ categories:
 >
 > 一页效果：
 >
-> ![image-20260201183028400](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260201183032066.png)
+> ![image-20260201183028400](https://janycode.github.io/img/posts/全栈项目搭建-React/20260201183032066.png)
 
 
 ## 项目搭建
@@ -46,7 +46,7 @@ categories:
 5. 配置[反向代理](https://github.com/janycode/react-news-manage-system-demo/commit/a2814c876c38d2289c6f421565ebb3f6f8a2af0d)，安装 `http-proxy-middleware`，然后在 src 下创建 [setupProxy.js](https://github.com/janycode/react-news-manage-system-demo/commit/a2814c876c38d2289c6f421565ebb3f6f8a2af0d#diff-cefe8c57f73f1f3dedcc5c99e7b12f0d69e11f1a102150a924581b57881dabcc)，拷贝配置并修改
 6. 安装 `axios` 验证 反向代理，如使用猫眼电影的接口验证
 7. 提前画路由架构图，路径对应组件，下载 `react-router-dom@6` 根据情况选择 v5还是v6 版本，推荐 v6 更易配置，[配置路由、创建空组件](https://github.com/janycode/react-news-manage-system-demo/commit/c59e803921c76cdda19ae8e12636ed1ff6c8fef0)
-   ![路由架构图](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129185242768.png)
+   ![路由架构图](https://janycode.github.io/img/posts/全栈项目搭建-React/20260129185242768.png)
 8. [搭建具体的路由](https://github.com/janycode/react-news-manage-system-demo/commit/6b23b1681f3583d33363ec78f7047d10fd37495b)
 9. 引入 `antd` 针对PC端的框架，v5+版本已经不需要引入样式文件了
 10. 配置 `Layout` 组件，规划[首页结构](https://github.com/janycode/react-news-manage-system-demo/commit/ca34eced44f11418c1b3af2d73f46167437836d1)根据需求使用 Layout，包含自定义的 SideMenu、TopHeader、Content中的路由切换等
@@ -63,7 +63,7 @@ categories:
     - 侧边栏[高亮处理、默认和点击展开处理](https://github.com/janycode/react-news-manage-system-demo/commit/6f58682d85a84e3315da63269cc1e9a7089d76e2)、重定向到首页时首页高亮处理
 
 14. 权限控制的数据流程图
-    ![权限控制的数据流程图](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260129185156792.png)
+    ![权限控制的数据流程图](https://janycode.github.io/img/posts/全栈项目搭建-React/20260129185156792.png)
 
 
 
@@ -124,11 +124,11 @@ categories:
 
 二维数组结构：
 
-![image-20260201201153222](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260201201154617.png)
+![image-20260201201153222](https://janycode.github.io/img/posts/全栈项目搭建-React/20260201201154617.png)
 
 展开第一个元素：
 
-![image-20260201201213734](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260201201214936.png)
+![image-20260201201213734](https://janycode.github.io/img/posts/全栈项目搭建-React/20260201201214936.png)
 
 
 

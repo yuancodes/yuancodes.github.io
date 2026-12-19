@@ -32,7 +32,7 @@ Caffeine是基于Java 1.8的高性能本地缓存库，由Guava改进而来，�
 
 因此，一种更好的理解方式是：Cache是一种带有存储和移除策略的Map。
 
-![image-20260221192706414](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260221192707878.png)
+![image-20260221192706414](https://janycode.github.io/img/posts/Spring-Cache整合本地缓存Caffeine实战/20260221192707878.png)
 
 ## 二、Caffeine基础
 

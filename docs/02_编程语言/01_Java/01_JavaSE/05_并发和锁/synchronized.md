@@ -165,5 +165,5 @@ class Account {
 
 
 
-![image-20230605211836926](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230605211837.png)
+![image-20230605211836926](https://janycode.github.io/img/posts/synchronized/20230605211837.png)
 

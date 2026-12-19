@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20241114155630664](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241114155631.png)
+![image-20241114155630664](https://janycode.github.io/img/posts/Hutool工具-下/20241114155631.png)
 
 
 
@@ -3646,7 +3646,7 @@ QrCodeUtil.generate("https://hutool.cn/", 300, 300, FileUtil.file("d:/qrcode.jpg
 
 效果qrcode.jpg：
 
-![image-20241115092452143](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241115092453.png)
+![image-20241115092452143](https://janycode.github.io/img/posts/Hutool工具-下/20241115092453.png)
 
 ### [自定义参数（since 4.1.2）](https://www.hutool.cn/docs/#/extra/二维码工具-QrCodeUtil?id=自定义参数（since-412）)
 
@@ -3669,7 +3669,7 @@ QrCodeUtil.generate("http://hutool.cn/", config, FileUtil.file("e:/qrcode.jpg"))
 
 效果qrcode.jpg:
 
-![image-20241115092506700](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241115092507.png)
+![image-20241115092506700](https://janycode.github.io/img/posts/Hutool工具-下/20241115092507.png)
 
 1. 附带logo小图标
 
@@ -3683,7 +3683,7 @@ QrCodeUtil.generate(//
 
 效果如图：
 
-![image-20241115092529343](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241115092530.png)
+![image-20241115092529343](https://janycode.github.io/img/posts/Hutool工具-下/20241115092530.png)
 
 1. 调整纠错级别
 
@@ -3698,7 +3698,7 @@ QrCodeUtil.generate("https://hutool.cn/", config, FileUtil.file("e:/qrcodeCustom
 
 效果如图：
 
-![image-20241115092613655](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241115092614.png)
+![image-20241115092613655](https://janycode.github.io/img/posts/Hutool工具-下/20241115092614.png)
 
 ### [识别二维码](https://www.hutool.cn/docs/#/extra/二维码工具-QrCodeUtil?id=识别二维码)
 

@@ -13,7 +13,7 @@ categories:
 
 
 
-![image-20220212163939405](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220212163940.png)
+![image-20220212163939405](https://janycode.github.io/img/posts/VSCode好用指南/20220212163940.png)
 
 参考资料(官网)：https://code.visualstudio.com/
 
@@ -25,7 +25,7 @@ categories:
 
 ## VSCode界面
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251207223406.jpg)
+![img](https://janycode.github.io/img/posts/VSCode好用指南/20251207223406.jpg)
 
 ### 文件树
 
@@ -44,7 +44,7 @@ ctrl + shift + P 输入 *settings.json* 打开 *Open User Settgins*，添加如�
 
 效果
 
-![image-20260111094012466](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260111094014106.png)
+![image-20260111094012466](https://janycode.github.io/img/posts/VSCode好用指南/20260111094014106.png)
 
 
 
@@ -180,7 +180,7 @@ PS：如果插件安装无法联网，把windows文件管理器下 `%USERPROFILE
 
 ### 1. 弱网
 
-![image-20251209180818814](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209180819.png)
+![image-20251209180818814](https://janycode.github.io/img/posts/VSCode好用指南/20251209180819.png)
 
 
 
@@ -190,7 +190,7 @@ FeHelper: https://chrome.zzzmh.cn/info/pkgccpejnmalmdinmhkkfafefagiiiad
 
 可以插件内部添加很多使用的小组件进来。
 
-![image-20251210193830106](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210193831.png)
+![image-20251210193830106](https://janycode.github.io/img/posts/VSCode好用指南/20251210193831.png)
 
 
 
@@ -204,7 +204,7 @@ FeHelper: https://chrome.zzzmh.cn/info/pkgccpejnmalmdinmhkkfafefagiiiad
 - 选择“**端口**”，点击“**下一步**”，选择“**TCP**”，在“**特定本地端口**”中输入“**8080**”，然后点击“下一步”。
 - 勾选“**允许连接**”，填写**名称和描述**，最后点击“**完成**”以保存设置。
 
-![image-20251223103132106](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251223103133.png)
+![image-20251223103132106](https://janycode.github.io/img/posts/VSCode好用指南/20251223103133.png)
 
 
 
@@ -254,8 +254,8 @@ module.exports = {
 
 * Windows/Linux快捷键
 
-![image-20251207212734054](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251207212735.png)
+![image-20251207212734054](https://janycode.github.io/img/posts/VSCode好用指南/20251207212735.png)
 
 * MAC快捷键
 
-![image-20251207212704144](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251207212712.png)
+![image-20251207212704144](https://janycode.github.io/img/posts/VSCode好用指南/20251207212712.png)

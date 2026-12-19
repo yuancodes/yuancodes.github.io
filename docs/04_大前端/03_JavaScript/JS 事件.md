@@ -11,7 +11,7 @@ categories:
 - 03_JavaScript
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/JS-事件/20251128131801.png)
 
 
 
@@ -391,11 +391,11 @@ btn.addEventListener("click", handler)
 * `pageX` 和 `pageY` 距离页面文档流左上角的坐标值
 * `offsetX` 和 `offsetY` 距离【触发元素】的左上角的坐标值 (冒泡现象：点击到大盒子上的小盒子则相对于小盒子，此时小盒子是触发元素)
 
-![image-20251210121103488](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210121111.png)
+![image-20251210121103488](https://janycode.github.io/img/posts/JS-事件/20251210121111.png)
 
-![image-20251210121133152](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210121134.png)
+![image-20251210121133152](https://janycode.github.io/img/posts/JS-事件/20251210121134.png)
 
-![image-20251210121408559](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210121409.png)
+![image-20251210121408559](https://janycode.github.io/img/posts/JS-事件/20251210121409.png)
 
 示例：
 
@@ -506,7 +506,7 @@ btn.addEventListener("click", handler)
 
 效果：
 
-![chrome-capture-2025-12-10](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210122931.gif)
+![chrome-capture-2025-12-10](https://janycode.github.io/img/posts/JS-事件/20251210122931.gif)
 
 
 
@@ -573,7 +573,7 @@ btn.addEventListener("click", handler)
 
 效果：
 
-![chrome-capture-2025-12-10 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210125233.gif)
+![chrome-capture-2025-12-10 (1)](https://janycode.github.io/img/posts/JS-事件/20251210125233.gif)
 
 ## 5.DOM事件流
 
@@ -585,9 +585,9 @@ btn.addEventListener("click", handler)
 
 * 点击inner盒子的时候触发自己的事件，同理center > outer > body > html > document > window都触发对应的点击事件（`跟子元素的定位位置是否在视觉上覆盖到父元素上没有关系`）
 
-![image-20251210125321210](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210125322.png)
+![image-20251210125321210](https://janycode.github.io/img/posts/JS-事件/20251210125322.png)
 
-![image-20251210160748658](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210160749.png)
+![image-20251210160748658](https://janycode.github.io/img/posts/JS-事件/20251210160749.png)
 
 标准的DOM事件流传播的三个阶段：
 
@@ -764,7 +764,7 @@ btn.addEventListener("click", handler)
 
 效果（button是li的子元素，button上的删除节点操作会传播到li上，li的跳转也会执行。因此需要阻止事件传播。删除是删除、li元素点击也能正常跳转）：
 
-![chrome-capture-2025-12-10 (2)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210155500.gif)
+![chrome-capture-2025-12-10 (2)](https://janycode.github.io/img/posts/JS-事件/20251210155500.gif)
 
 ### 5.3 阻止默认行为
 
@@ -861,7 +861,7 @@ btn.addEventListener("click", handler)
 
 效果：
 
-![chrome-capture-2025-12-10 (3)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251210162256.gif)
+![chrome-capture-2025-12-10 (3)](https://janycode.github.io/img/posts/JS-事件/20251210162256.gif)
 
 
 

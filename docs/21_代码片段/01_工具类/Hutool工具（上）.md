@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20241114155630664](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241114155631.png)
+![image-20241114155630664](https://janycode.github.io/img/posts/Hutool工具-上/20241114155631.png)
 
 
 

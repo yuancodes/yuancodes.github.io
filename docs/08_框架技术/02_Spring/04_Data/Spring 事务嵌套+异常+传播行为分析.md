@@ -11,7 +11,7 @@ categories:
 - 04_Data
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20200708160946.png)
 
 
 
@@ -32,7 +32,7 @@ public class C{
 >
 > 事务的 ACID 特性中的 C，Consistency 一致性，事务内有操作失败时则数据将全部回滚到修改前的状态。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210122234844.png)
+![img](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210122234844.png)
 
 
 
@@ -56,7 +56,7 @@ public class C{
 >
 > spring aop 动态代理机制给当前类 C 生成代理类 PolicyC，然后 A 调用 B 还是在 C 类中调用(而不是代理类 PolicyC)，代理类 PolicyC 中的 B 方法并没有被调用到。
 
-![image-20210122235728136](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123001601.png)
+![image-20210122235728136](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123001601.png)
 
 > 解决方案：
 >
@@ -114,7 +114,7 @@ public class C{
 >
 > 因此，本场景下会让 spring aop 无法正常捕捉到运行时的事务中的异常，从而事务失效。
 
-![image-20210123001556309](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123001557.png)
+![image-20210123001556309](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123001557.png)
 
 > 解决方案：
 >
@@ -168,7 +168,7 @@ public class C{
 
 七大事务传播行为：
 
-![image-20210123152507103](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123152510.png)
+![image-20210123152507103](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123152510.png)
 
 事务传播行为用法：
 
@@ -199,14 +199,14 @@ public class C{
 
 无事务运行，保留出错前的数据，不涉及回滚。
 
-![image-20210123155641606](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123155642.png)
+![image-20210123155641606](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123155642.png)
 
 #### 5.1 REQUIRED 示例解析
 
 没有事务则创建一个事务执行(默认的事务传播行为)。
 @Transactional 等价于 @Transactional(propagation = Propagation.REQUIRED)
 
-![image-20210123160359814](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123160400.png)
+![image-20210123160359814](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123160400.png)
 
 
 
@@ -214,11 +214,11 @@ public class C{
 
 场景①：新起的事务抛出异常会不会让外围事务回滚？会！
 
-![image-20210123162327528](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123162328.png)
+![image-20210123162327528](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123162328.png)
 
 场景②：外围事务失败会不会导致新起的事务中已提交的数据进行回滚？会！
 
-![image-20210123163647037](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123163648.png)
+![image-20210123163647037](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123163648.png)
 
 
 
@@ -226,11 +226,11 @@ public class C{
 
 场景①：调用者不存在事务，则不会回滚。
 
-![image-20210123165656469](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123165658.png)
+![image-20210123165656469](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123165658.png)
 
 场景②：调用者存在事务，则会回滚。
 
-![image-20210123170731266](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123170732.png)
+![image-20210123170731266](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123170732.png)
 
 
 
@@ -238,9 +238,9 @@ public class C{
 
 当前不支持事务。比如 ServiceA.methodA 的事务级别是 PROPAGATION_REQUIRED ，而 ServiceB.methodB 的事务级别是 PROPAGATION_NOT_SUPPORTED ，那么当执行到 ServiceB.methodB 时，ServiceA.methodA 的事务挂起，而他以非事务的状态运行完，再继续 ServiceA.methodA 的事务。
 
-![image-20210123174901885](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123174903.png)
+![image-20210123174901885](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123174903.png)
 
-![image-20210123175353583](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123175354.png)
+![image-20210123175353583](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123175354.png)
 
 `如果是同一个类内，该事务级别不会生效。`
 
@@ -250,9 +250,9 @@ public class C{
 
 必须在事务中运行，否则就会抛出异常。
 
-![image-20210123180146349](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123180147.png)
+![image-20210123180146349](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123180147.png)
 
-![image-20210123180507280](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123180508.png)
+![image-20210123180507280](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123180508.png)
 
 
 
@@ -260,9 +260,9 @@ public class C{
 
 不能在事务中使用，否则抛出异常。`而且在非事务中使用时，一旦出现异常也不会进行回滚。`
 
-![image-20210123180725848](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123180727.png)
+![image-20210123180725848](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123180727.png)
 
-![image-20210123180910853](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123180912.png)
+![image-20210123180910853](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123180912.png)
 
 
 
@@ -270,4 +270,4 @@ public class C{
 
 嵌套事务，外围如果没有事务则自己另起一个事务，可`独立与外围事务进行自身事务的单独提交或者回滚`。
 
-![image-20210123181818192](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210123181819.png)
+![image-20210123181818192](https://janycode.github.io/img/posts/Spring-事务嵌套-异常-传播行为分析/20210123181819.png)

@@ -26,7 +26,7 @@ JSON字符串在线格式化工具：[JSON在线格式化](https://c.runoob.com/
 
 ### 2. JSON 在 Java 中的转换
 
-![image-20200622194955596](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200622194957.png)
+![image-20200622194955596](https://janycode.github.io/img/posts/JS-Java-JSON解析转换/20200622194957.png)
 
 #### 2.1 FastJSON 使用
 依赖 jar 包：

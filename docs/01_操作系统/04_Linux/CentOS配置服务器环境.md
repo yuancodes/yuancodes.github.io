@@ -357,8 +357,8 @@ Running transaction
 
 打开 tomcat(8080)、mysql(3306)、redis(6379) 等端口，针对本实例打开：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200706192018.png)
+![img](https://janycode.github.io/img/posts/CentOS配置服务器环境/20200706192018.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200706192029.png)
+![img](https://janycode.github.io/img/posts/CentOS配置服务器环境/20200706192029.png)
 
-![image-20200706192325233](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200706192326.png)
+![image-20200706192325233](https://janycode.github.io/img/posts/CentOS配置服务器环境/20200706192326.png)

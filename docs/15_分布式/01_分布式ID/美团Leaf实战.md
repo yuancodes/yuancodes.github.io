@@ -19,7 +19,7 @@ categories:
 
 Leaf-segment号段模式是对直接用数据库自增ID充当分布式ID的一种优化，减少对数据库的频率操作。相当于从数据库批量的获取自增ID，每次从数据库取出一个号段范围，例如 (1,1000] 代表1000个ID，业务服务将号段在本地生成1~1000的自增ID并加载到内存。 大致流程如下： 
 
-![image-20230530203851502](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530203852.png)
+![image-20230530203851502](https://janycode.github.io/img/posts/美团Leaf实战/20230530203852.png)
 
 号段耗尽之后再去数据库获取新的号段，可以大大的减轻数据库的压力。对max_id字段做一次update操作，update max_id= max_id + step，update成功则说明新号段获取成功，新的号段范围是(max_id ,max_id +step]。 
 
@@ -60,7 +60,7 @@ insert into leaf_alloc(biz_tag, max_id, step, description) values('leaf-segment-
 
 导入之后的项目如下： 
 
-![image-20230530210758022](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530210759.png)
+![image-20230530210758022](https://janycode.github.io/img/posts/美团Leaf实战/20230530210759.png)
 
 在leaf-server项目下修改配置(leaf.properties)如下：
 
@@ -79,13 +79,13 @@ leaf.snowflake.enable=false
 - mysql-connector：8.0.13
 
 
-![image-20230530210811387](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530210812.png)
+![image-20230530210811387](https://janycode.github.io/img/posts/美团Leaf实战/20230530210812.png)
 
 启动项目leaf-server 访问地址：http://127.0.0.1:8080/api/segment/get/leaf-segment-test
 
 注意：leaf-segment-test是我们的key，这个key来自于哪儿呢，来自于刚刚我们insert的biz_tag 
 
-![image-20230530204136702](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530204137.png)
+![image-20230530204136702](https://janycode.github.io/img/posts/美团Leaf实战/20230530204137.png)
 
 #### 1.3 Leaf-segment双buffer模式
 
@@ -93,27 +93,27 @@ leaf的号段模式在更新号段时是无阻塞的，当号段耗尽时再去D
 
 所以Leaf在当前号段消费到**某个点**时，就异步的把下一个号段加载到内存中。而不需要等到号段用尽的时候才去更新号段。这样做很大程度上的降低了系统的风险。 好，眼见为实，我们看看 这个点到底什么时候会发生，由于我们初始化的时候把maxx_id和step设置的太大，我们修改一下，step=10，max_id=1，如下所示：
 
- ![image-20230530204208066](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530204209.png)
+ ![image-20230530204208066](https://janycode.github.io/img/posts/美团Leaf实战/20230530204209.png)
 
 我们去访问地址：http://127.0.0.1:8080/api/segment/get/leaf-segment-test 
 
-![image-20230530204226650](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530204227.png)
+![image-20230530204226650](https://janycode.github.io/img/posts/美团Leaf实战/20230530204227.png)
 
 
-![image-20230530204241314](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530204242.png)
+![image-20230530204241314](https://janycode.github.io/img/posts/美团Leaf实战/20230530204242.png)
 
 我们可以看到我们id生成到2的时候，max_id就变成了11，我们再继续获取id
 
-![image-20230530204606424](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530204607.png)
+![image-20230530204606424](https://janycode.github.io/img/posts/美团Leaf实战/20230530204607.png)
 
 
-![image-20230530204621562](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530204622.png)
+![image-20230530204621562](https://janycode.github.io/img/posts/美团Leaf实战/20230530204622.png)
 
 我们获取到3的时候，max_id就已经变成了21 这是怎么一回事呢？
 
  Leaf-segment采用双buffer的方式，它的服务内部有两个号段缓存区segment。 当前号段已消耗10%时，还没能拿到下一个号段，则会另启一个更新线程去更新下一个号段。 简而言之就是Leaf保证了总是会多缓存两个号段，即便哪一时刻数据库挂了，也会保证发号服务可以正常工作一段时间。 
 
-![image-20230530204743455](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530204744.png)
+![image-20230530204743455](https://janycode.github.io/img/posts/美团Leaf实战/20230530204744.png)
 
 那我们在平时开发时去怎么设置步长呢？
 
@@ -125,7 +125,7 @@ leaf的号段模式在更新号段时是无阻塞的，当号段耗尽时再去D
 
 可以看到： 
 
-![image-20230530204819481](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530204820.png)
+![image-20230530204819481](https://janycode.github.io/img/posts/美团Leaf实战/20230530204820.png)
 
 #### 1.5 优缺点
 
@@ -165,7 +165,7 @@ leaf.snowflake.port=2181
 
 可以看到： 
 
-![image-20230530210707373](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530210708.png)
+![image-20230530210707373](https://janycode.github.io/img/posts/美团Leaf实战/20230530210708.png)
 
 #### 2.2 优缺点
 

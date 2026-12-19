@@ -11,7 +11,7 @@ categories:
 - 06_分布式消息队列
 ---
 
-![image-20220225231712788](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225231718.png)
+![image-20220225231712788](https://janycode.github.io/img/posts/RocketMQ原理及安装/20220225231718.png)
 
 
 
@@ -39,7 +39,7 @@ RocketMQ 缺点：
 
 ### 2、各消息队列性能对比
 
-![image-20260406193247230](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406193248440.png)
+![image-20260406193247230](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406193248440.png)
 
 ## 二、RocketMQ基本概念了解
 
@@ -143,7 +143,7 @@ Apache RocketMQ 是一款典型的分布式架构下的中间件产品，使用�
 
 ### 1、Apache RocketMQ领域模型
 
-![image-20260406193626302](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406193627604.png)
+![image-20260406193626302](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406193627604.png)
 
 如上图（官方图）所示，Apache RocketMQ 中消息的生命周期主要分为消息生产、消息存储、消息消费这三部分。
 
@@ -155,13 +155,13 @@ Apache RocketMQ 是一款典型的分布式架构下的中间件产品，使用�
 
 #### 一种是同步的RPC远程调用
 
-![image-20260406193641874](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406193644984.png)
+![image-20260406193641874](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406193644984.png)
 
 同步RPC调用模型下，不同系统之间直接进行调用通信，每个请求直接从调用方发送到被调用方，然后要求被调用方立即返回响应结果给调用方，以确定本次调用结果是否成功。 注意 此处的同步并不代表RPC的编程接口方式，RPC也可以有异步非阻塞调用的编程方式，但本质上仍然是需要在指定时间内得到目标端的直接响应。
 
 #### 一种是基于中间件代理的异步通信方式
 
-![image-20260406193705002](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406193706110.png)
+![image-20260406193705002](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406193706110.png)
 
 
 异步消息通信模式下，各子系统之间无需强耦合直接连接，调用方只需要将请求转化成异步事件（消息）发送给中间代理，发送成功即可认为该异步链路调用完成，剩下的工作中间代理会负责将事件可靠通知到下游的调用系统，确保任务执行完成。该中间代理一般就是消息中间件。
@@ -180,7 +180,7 @@ Apache RocketMQ 是一款典型的分布式架构下的中间件产品，使用�
 
 #### 点对点模型
 
-![image-20260406193722423](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406193724250.png)
+![image-20260406193722423](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406193724250.png)
 
 点对点模型也叫队列模型，具有如下特点：
 
@@ -189,7 +189,7 @@ Apache RocketMQ 是一款典型的分布式架构下的中间件产品，使用�
 
 #### 发布订阅模型
 
-![image-20260406193822809](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406193824222.png)
+![image-20260406193822809](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406193824222.png)
 
 发布订阅模型具有如下特点：
 
@@ -202,7 +202,7 @@ Apache RocketMQ 是一款典型的分布式架构下的中间件产品，使用�
 
 ## 四、RocketMQ简要工作流程
 
-![image-20260406193918312](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406193920153.png)
+![image-20260406193918312](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406193920153.png)
 
 **NameServer**： NameServer 是专为 RocketMQ 设计的轻量级名称服务，具有简单、可集群 横吐扩展、无状态，节点之间互不通信等特点。
 
@@ -225,32 +225,32 @@ https://www.apache.org/dyn/closer.cgi?path=rocketmq/5.0.0/rocketmq-all-5.0.0-bin
 
 我们选择5.0解压缩版本
 
-![image-20260406194019022](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194020325.png)
+![image-20260406194019022](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194020325.png)
 
 放到自己的工作目录解压：
 
-![image-20260406194033549](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194034567.png)
+![image-20260406194033549](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194034567.png)
 
 ### 2、配置环境变量修改堆内存
 
 配置环境变量
 
-![image-20260406194048090](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194049270.png)
+![image-20260406194048090](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194049270.png)
 
 
 修改堆内存大小（这个可以根据机器适当调整，也可不做调整）
 
 进去到bin目录，修改 `runserver.cmd` 和 `runbroker.cmd` 的启动脚本
 
-![image-20260406194117365](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194118582.png)
+![image-20260406194117365](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194118582.png)
 
-![image-20260406194135334](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194136329.png)
+![image-20260406194135334](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194136329.png)
 
 ### 3、启动NameServer
 
 在bin目录下进入cmd模式，执行 `start mqnamesrv.cmd`
 
-![image-20260406194156284](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194157479.png)
+![image-20260406194156284](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194157479.png)
 
 我们可以看到启动之后报了一个错，找不到或无法加载主类
 
@@ -258,14 +258,14 @@ https://www.apache.org/dyn/closer.cgi?path=rocketmq/5.0.0/rocketmq-all-5.0.0-bin
 
 编辑runbroker.cmd 为 `%CLASSPATH%` 增加 双引号
 
-![image-20260406194225124](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194226220.png)
+![image-20260406194225124](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194226220.png)
 
 
 大家需要注意一点，rocketmq的安装路径一定不要有空格，否则还会提示找不到主类（我上面的截图中因为有空格，所以又失败了，大家也检查下自己的安装路径）
 
 再次启动：
 
-![image-20260406194249700](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194250756.png)
+![image-20260406194249700](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194250756.png)
 
 这次成功了
 
@@ -281,7 +281,7 @@ mqbroker.cmd -n localhost:9876 autoCreateTopicEnable=true
 
 看到如下提示标识启动成功：
 
-![image-20260406194329772](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194331047.png)
+![image-20260406194329772](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194331047.png)
 
 ## 六、安装rocketmq-console管理的UI工具
 
@@ -289,9 +289,9 @@ rocketmq-console下载地址：https://github.com/apache/rocketmq-externals
 
 修改application.properties配置文件：
 
-![image-20260406194351982](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194352962.png)
+![image-20260406194351982](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194352962.png)
 
-![image-20260406194409165](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194410330.png)
+![image-20260406194409165](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194410330.png)
 
 启动项目：
 
@@ -303,7 +303,7 @@ mvn clean package -Dmaven.test.skip=true
 
 看到目录下生成了target文件夹表示打包成功
 
-![image-20260406194436407](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194437547.png)
+![image-20260406194436407](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194437547.png)
 
 
 进到target目录，执行启动命令
@@ -312,12 +312,12 @@ mvn clean package -Dmaven.test.skip=true
 java -jar rocketmq-console-ng-1.0.0.jar
 ```
 
-![image-20260406194515956](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194517092.png)
+![image-20260406194515956](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194517092.png)
 
 
 浏览器访问 http://localhost:8080/#/
 
-![image-20260406194536195](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194537360.png)
+![image-20260406194536195](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194537360.png)
 
 ## 七、演示
 
@@ -325,9 +325,9 @@ java -jar rocketmq-console-ng-1.0.0.jar
 
 如果没有主题先新增主题，点击发送消息
 
-![image-20260406194606701](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194607744.png)
+![image-20260406194606701](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194607744.png)
 
-![image-20260406194629675](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194630778.png)
+![image-20260406194629675](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194630778.png)
 
 ### 2、消费者接收消息
 
@@ -340,9 +340,9 @@ tools.cmd org.apache.rocketmq.example.quickstart.Consumer
 
 可以看到我们上面发送的消息
 
-![image-20260406194701565](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194703395.png)
+![image-20260406194701565](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194703395.png)
 
 
 管理端查看消息：
 
-![image-20260406194715320](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406194718102.png)
+![image-20260406194715320](https://janycode.github.io/img/posts/RocketMQ原理及安装/20260406194718102.png)

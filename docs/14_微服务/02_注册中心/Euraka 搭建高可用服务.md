@@ -38,39 +38,39 @@ Spring Cloud Eureka 介绍和部署：<http://www.heartthinkdo.com/?p=1933>
 #### 2.1 工程初始化配置
 
 在Idea中创建工程：File -> New ->Project
-![在Idea中创建工程](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436437.png "70065f42404b1fd59cda630283a4fc98.png")
+![在Idea中创建工程](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436437.png "70065f42404b1fd59cda630283a4fc98.png")
 
 点击 Empty Project -> Next
-![Next](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436354.png "957de0ed0a212b6acf59d260de00d692.png")
+![Next](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436354.png "957de0ed0a212b6acf59d260de00d692.png")
 
 项目命名 -> 项目位置
-![项目位置](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436355.png "df1e2716baa9d28a458af0b73f858e18.png")
+![项目位置](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436355.png "df1e2716baa9d28a458af0b73f858e18.png")
 
 选择模组 modules ->next
-![选择模组](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436356.png "1c2b7f00ddbea7a8e096005e33573efc.png")
+![选择模组](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436356.png "1c2b7f00ddbea7a8e096005e33573efc.png")
 
 进入新的窗口后，开始配置Maven，打开设置 setting
-![配置Maven](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436357.png "69ea2490b6c4351776df858361be61b2.png")
-![设置 setting](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436358.png "9d11ce75461559dc4d0186390c386e74.png")
+![配置Maven](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436357.png "69ea2490b6c4351776df858361be61b2.png")
+![设置 setting](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436358.png "9d11ce75461559dc4d0186390c386e74.png")
 
 因为我之前做过配置，因此只需要改变框1的路径，如第一次配置需要自己找到你maven放置的位置，以及settings.xml，repository的位置，实在不会的百度 maven集成idea
-![maven集成idea](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436238.png "cf6bd61c897dd2c9edd3c801997cc248.png")
+![maven集成idea](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436238.png "cf6bd61c897dd2c9edd3c801997cc248.png")
 
 3个框选择完毕后点击 ok接下来新建module
-![新建module](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436441.png "57ba6d9161917a62d8d10fda5512c135.png")
+![新建module](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436441.png "57ba6d9161917a62d8d10fda5512c135.png")
 
 这里可能会出现加载不出archetype list的问题
-![加载不出archetype list](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436400.png "cca58d3b30f97c75acef98bdefd38d79.png")
+![加载不出archetype list](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436400.png "cca58d3b30f97c75acef98bdefd38d79.png")
 
 用了网上的所有解决办法花了3个小时解决都没用，重启之后竟然可以了····你敢信？？？？？小时候网吧网管的至理名言都忘了！！重启一下嘛！！出来之后 选择quickstart ->下一步
-![quickstart](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436539.png "d64da9cd823860e7b323b6a198403127.png")
+![quickstart](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436539.png "d64da9cd823860e7b323b6a198403127.png")
 
 名字自己想 想好后，复制一下你想好的 ArtifactId点击Next，groupId为组织名 也是自己想一个，一般为公司网址反写。
-![填写三点坐标](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436292.png "80ba94c6761b181dd6ac0b8ad855fceb.png")
+![填写三点坐标](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436292.png "80ba94c6761b181dd6ac0b8ad855fceb.png")
 
 粘贴后下一步
-![下一步](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436401.png "cdf9dcb96b3b4f1d02ecf6fbde888eb4.png")
-![配置pom](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436403.png "70ff06130835919bef03ee7b4d331c6a.png")
+![下一步](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436401.png "cdf9dcb96b3b4f1d02ecf6fbde888eb4.png")
+![配置pom](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436403.png "70ff06130835919bef03ee7b4d331c6a.png")
 
 提供注册服务的服务器pom.xml配置如下：
 
@@ -115,27 +115,27 @@ Spring Cloud Eureka 介绍和部署：<http://www.heartthinkdo.com/?p=1933>
 ```
 
 点击Import Changes
-![Import Changes](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436330.png "fb897e20e2ebfa345894b85516efcde0.png")
+![Import Changes](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436330.png "fb897e20e2ebfa345894b85516efcde0.png")
 
 等待右下角加载springcloud的依赖
-![加载springcloud的依赖](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436332.png "a5ccf13afe2c16e94229e6a0d3bec7dc.png")
+![加载springcloud的依赖](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436332.png "a5ccf13afe2c16e94229e6a0d3bec7dc.png")
 
 #### 2.2 Springboot搭建及服务配置
 
 创建resources文件夹
-![创建resources](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436404.png "f96ef8ff3c1ddc40fb9fc7ae55e3eeec.png")
+![创建resources](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436404.png "f96ef8ff3c1ddc40fb9fc7ae55e3eeec.png")
 
 并设置作为资源根目录，之后文件变成这样
-![设置作为资源根目录](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436333.png "6d4e249f7e1ba3678c6c439c3fb2fd39.png")
+![设置作为资源根目录](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436333.png "6d4e249f7e1ba3678c6c439c3fb2fd39.png")
 
 之后文件夹变成有黄色的横杠
-![Resources Root](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436758.png "25b30fcfad79a9595451b38e6d7c0baf.png")
+![Resources Root](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436758.png "25b30fcfad79a9595451b38e6d7c0baf.png")
 
 在resources下新建文件，文件名为application.yml （对是yml 不是xml ，博主第一次学习时，还以为是其他博主打错了，踩了一个小坑）
-![新建application.yml](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436425.png "8815d84a17fb6da1b25077e3f8abb91e.png")
+![新建application.yml](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436425.png "8815d84a17fb6da1b25077e3f8abb91e.png")
 
 配置yml，注意：如果只配置前两行端口号信息会报错
-![配置yml](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436334.png "7767eb3b848a9e8b13a37f9fe94ad4ef.png")
+![配置yml](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436334.png "7767eb3b848a9e8b13a37f9fe94ad4ef.png")
 
 ``` yml
 server:
@@ -157,11 +157,11 @@ spring:
 ```
 
 知识补充：
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436439.png "fd638f55a47407eef0fd5d6078b8b86b.png")
+![](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436439.png "fd638f55a47407eef0fd5d6078b8b86b.png")
 
 开发springboot的入口类 
 EurekaServerApplication.java
-![EurekaServerApplication.java](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436601.png "09f97c2ad7a1ea0ebc436f095b508cb7.png")
+![EurekaServerApplication.java](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436601.png "09f97c2ad7a1ea0ebc436f095b508cb7.png")
 
 ``` java
 import org.springframework.boot.SpringApplication;
@@ -178,31 +178,31 @@ public class EurekaServerApplication {
 ```
 
 右键运行当前类：
-![运行](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436765.png "25fc7e9145c79fc1141c6e31dde10d43.png")
+![运行](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436765.png "25fc7e9145c79fc1141c6e31dde10d43.png")
 
 运行成功console画面
-![console](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436733.png "2a2217842692714c37f6073d429bc977.png")
+![console](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436733.png "2a2217842692714c37f6073d429bc977.png")
 
 尝试进入eureka管理界面 端口号为 yml里配置的（端口号自己设置 需要大于公用和保留的端口号）1024~65535一般我喜欢设置为 8700到8800之间如下管理界面已经可以登录了。
-![登录](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436766.png "956c92446da2bfbb3546296b9f571d31.png")
+![登录](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436766.png "956c92446da2bfbb3546296b9f571d31.png")
 
 #### 2.3 客户端client
 
 提供真正服务的角色的配置， 它提供服务 在 服务注册方server （注册中心）进行注册同样新建module，选择quickstart点击下一步
-![quickstart点击下一步](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436806.png "9c807fd636f406e0156aae72c2138165.png")
+![quickstart点击下一步](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436806.png "9c807fd636f406e0156aae72c2138165.png")
 
-两个位置 置空![置空](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436734.png "a74a063ba5756a92fa28807c02c726f1.png")
+两个位置 置空![置空](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436734.png "a74a063ba5756a92fa28807c02c726f1.png")
 
-取名 下一步![下一步](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436736.png "1e1a9efa59b0c4ddf399003251483102.png")
+取名 下一步![下一步](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436736.png "1e1a9efa59b0c4ddf399003251483102.png")
 
 注意这里要在根目录springcloud 下创建模组，content root 会默认在之前的模组之下创建模组 这样创建模组会出现问题并报错
-![报错](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436600.png "8b54e6692087ff634564a7c6815f1926.png")
+![报错](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436600.png "8b54e6692087ff634564a7c6815f1926.png")
 
 推荐这种配置方法 在content root下springcloud后改名字 如下图配置点下一步，红框处一般默认为上一个模组的文件目录名，需要改为你的模组名
-![模组](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436737.png "891f59ea7b65aaae50e259b468cb89e8.png")
+![模组](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436737.png "891f59ea7b65aaae50e259b468cb89e8.png")
 
 成功后为并列状态，如不为并列或报错请重新配置
-![并列](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436752.png "6e95b195834b85b6ac94280a29bcd09f.png")
+![并列](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436752.png "6e95b195834b85b6ac94280a29bcd09f.png")
 
 配置servicesupport的pom，与server的pom配置相同，只需要把第一个pom的1的方框处server改为client和第一个微服务同理 我们需要配置入口类 pom.xml application.yml，因为是服务提供者，这里还需编写服务类controller 
 application.yml
@@ -226,7 +226,7 @@ spring:
 ```
 
 pom.xml:
-![pom.xml](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436900.png "af3cf3f2911f483e0d5cc0f863b2ac2c.png")
+![pom.xml](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436900.png "af3cf3f2911f483e0d5cc0f863b2ac2c.png")
 
 编写所提供的 服务controller：
 
@@ -262,14 +262,14 @@ public class EurekaServiceApplication {
 ```
 
 右键入口类名点击 run（当然开启此服务时需要先开启server服务 就是我们第一个编写的微服务）
-![run](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436836.png "3c62a45db6d752152f1be32feee521a7.png")
+![run](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436836.png "3c62a45db6d752152f1be32feee521a7.png")
 
 此时再进入服务注册的页面 <http://localhost:8700/>可以看见服务提供者已被注册进 服务注册者
-![服务注册](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436757.png "459ec9c2d17f3bd71a155b7c429855de.png")
+![服务注册](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436757.png "459ec9c2d17f3bd71a155b7c429855de.png")
 
 在直接访问一下服务提供者的 网络位置http://localhost:8701/Hello/World?s=小沛
 我们已经看见 可以访问了，证明此微服务可用。
-![服务可用](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436692.png "5a27787cd736ac9c7c10293a5cab5fee.png")
+![服务可用](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436692.png "5a27787cd736ac9c7c10293a5cab5fee.png")
 
 但是我们一般不直接调用所需的微服务，而是经过提供注册服务的服务器server，获取所需的服务提供者列表（为一个列表，此列表包含了能提供相应服务的服务器），他们也许是个集群，因此server会返回一个 ip+端口号的表，服务消费者通过相应算法访问这表上的不同服务器，这些服务器提供的是相同的服务，这种在服务消费者一方挑选服务器为自己服务的方式是一种客户端的负载均衡。目前博主所知的有 轮询和随机两种方式 访问这些服务器，轮询就是循环的意思，假如有3台服务器，访问方式就是1,2,3,1,2,3,1,2,3····，随机就是随机，回想一下random方法，一种无规律的方式。
 
@@ -332,7 +332,7 @@ public class EurekaConsumerApplication {
     }
 }
 ```
-![springboot](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436735.png "eae1a5b7b5c44026821bf6a0af87e04b.png")
+![springboot](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436735.png "eae1a5b7b5c44026821bf6a0af87e04b.png")
 
 如上图：我们需要一个controller类来编写ribbon的代码。
 
@@ -392,79 +392,79 @@ public class Beans {
 
 开始测试：
 1.运行server的启动类：
-![运行server](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436754.png "c8e38ea04dd54d6baf90ecfae227cb84.png")
+![运行server](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436754.png "c8e38ea04dd54d6baf90ecfae227cb84.png")
 
 2.运行servicesupport的启动类：
-![运行servicesupport](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436755.png "08f56f94f8598bb3e539ee63e06efb2b.png")
+![运行servicesupport](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436755.png "08f56f94f8598bb3e539ee63e06efb2b.png")
 
 3.运行serviceconsume的启动类：
-![运行serviceconsume](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436756.png "44f76c58578a3a97d45ab435f0c19721.png")
+![运行serviceconsume](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436756.png "44f76c58578a3a97d45ab435f0c19721.png")
 
 浏览器访问：
-![浏览器访问](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436759.png "ed0cef1fc2e4688f768f74d0740725c0.png")
+![浏览器访问](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436759.png "ed0cef1fc2e4688f768f74d0740725c0.png")
 
 8072为服务消费方的端口访问方法解析：
 访问服务消费方@RequestMapping指定的路径及消费方的端口来访问消费方的controllercontroller根据服务名去server方获取获取服务列表，获取服务列表后根据随机的模式负载匀衡后去选择服务地址去访问servicesupport：如下图
-![访问servicesupport](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436944.png "4ef5d4f3acba1a72593948f0574ffb50.png")
+![访问servicesupport](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436944.png "4ef5d4f3acba1a72593948f0574ffb50.png")
 
 #### 2.5 Eureka server的高可用配置
 点击下图配置
-![配置1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436914.png "43e74164807ffe32f71c7e9ea67333d4.png")
-![配置2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436919.png "9f1e867503f14ac4e0f5a3ba6dd2f4bf.png")
+![配置1](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436914.png "43e74164807ffe32f71c7e9ea67333d4.png")
+![配置2](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436919.png "9f1e867503f14ac4e0f5a3ba6dd2f4bf.png")
 
 接下来配置三台01,02,03的虚拟机参数
 01:8699
-![8699](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436926.png "c786a5249b808099a94cc04fc6798e85.png")
+![8699](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436926.png "c786a5249b808099a94cc04fc6798e85.png")
 
 02:8698
-![8698](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436927.png "a3bdc4d45e8704e112a2bae22e4f1b5f.png")
+![8698](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436927.png "a3bdc4d45e8704e112a2bae22e4f1b5f.png")
 
 03:8697
-![8697](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436929.png "12c9d667579c0354660e6dbebdfac25f.png")
+![8697](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436929.png "12c9d667579c0354660e6dbebdfac25f.png")
 
 之后点ok保存，可看见多出三个启动项
-![三个启动项](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436930.png "dd20d7c6470febcd88c6ad47f5460d23.png")
+![三个启动项](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436930.png "dd20d7c6470febcd88c6ad47f5460d23.png")
 
 接下来分别改注册端口号，defaultZone分别启动三个启动项打开server的yml配置，删掉前两行端口号配置（图中有错，请把instance 和hostname那两行删掉）
-![改注册端口号](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436931.png "2db799758eeb1388d70576f46f6699d6.png")
+![改注册端口号](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436931.png "2db799758eeb1388d70576f46f6699d6.png")
 
 配置好yml后点击启动
-![点击启动](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436915.png "36dafcc79436813d64c706eaaeb62089.png")
+![点击启动](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436915.png "36dafcc79436813d64c706eaaeb62089.png")
 
 同理，我们再次改动端口号为8699和8697后，把启动项改为02，之后启动（图中有错，请把instance 和hostname那两行删掉）
-![启动项改为02](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436945.png "0f27aa5645dec2d3722f1d4f4da3823b.png")
+![启动项改为02](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436945.png "0f27aa5645dec2d3722f1d4f4da3823b.png")
 
 同理把yml端口改为8699 和 8698后，把启动项改为03，之后启动（图中有错，请把instance 和hostname那两行删掉）
-![启动项改为03](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436962.png "eb5ca0df4364ff673264d2231116b710.png")
+![启动项改为03](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436962.png "eb5ca0df4364ff673264d2231116b710.png")
 
 启动后分别访问三个01，02，03端口，已经可以看见可以访问了。
-![01](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436916.png "ae85c9ce5b0db36d33f91cf7eb3a82a2.png")
-![02](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436917.png "c855ebf34f3e5d94e7e373a8b5fdea05.png")
-![03](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436918.png "e8584708babfb9e8a302530b01461400.png")
+![01](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436916.png "ae85c9ce5b0db36d33f91cf7eb3a82a2.png")
+![02](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436917.png "c855ebf34f3e5d94e7e373a8b5fdea05.png")
+![03](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436918.png "e8584708babfb9e8a302530b01461400.png")
 
 打开服务提供方的yml配置如下，把端口号改为三个中其中的一个。
-![端口号改为三个中其中的一个](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436978.png "04ebff570837e1ed42c8b6c648de7a69.png")
+![端口号改为三个中其中的一个](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436978.png "04ebff570837e1ed42c8b6c648de7a69.png")
 
 启动服务提供方之后，再次访问三个01，02，03我们会发现重点：
 即使服务提供方只注册了一个端口号8699，但是另外两个端口号，也能感知到服务提供方8701的存在了。三个端口号刷新均可看到如下图：
-![三个端口号刷新](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436964.png "bed9825e8b182fbf1d6fa3dbebed8e7e.png")
+![三个端口号刷新](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436964.png "bed9825e8b182fbf1d6fa3dbebed8e7e.png")
 
 接下来像服务消费方中添加服务注册者的端口号，这样在server挂掉任何一个的时候，都能有其他的server也能获取服务列表
-![一个挂掉，其他server获取，高可用](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436928.png "151fa22c06cc25ce7abc2a8ae8d3b4ce.png")
+![一个挂掉，其他server获取，高可用](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436928.png "151fa22c06cc25ce7abc2a8ae8d3b4ce.png")
 
 访问以下服务消费方，发现可以通过消费方调用server服务列表并且访问service了
-![消费方调用server服务列表并且访问service了](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436965.png "1a3232156528da3aec77c4992db1d54a.png")
+![消费方调用server服务列表并且访问service了](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436965.png "1a3232156528da3aec77c4992db1d54a.png")
 
 我么随便关闭其中两个server的副本，重启serviceconsume，再进行访问。必须重启serviceconsume才能清空缓存，清掉consume里面有的服务列表。
-![必须重启serviceconsume才能清空缓存](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436963.png "a4d909d6685d88be7c8cc8b28b72b8e7.png")
+![必须重启serviceconsume才能清空缓存](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436963.png "a4d909d6685d88be7c8cc8b28b72b8e7.png")
 
 上图发现即使关闭两台server后依旧可以访问，如下图，依旧从server中获取了服务列表，从中也能看见之后不用再获取服务列表了。
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436976.png "c0db80ee5ca0e53d59703ea5f899e2eb.png")
+![](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436976.png "c0db80ee5ca0e53d59703ea5f899e2eb.png")
 
 但是当我们关掉所有server后。访问还是没问题，因为缓存了服务列表。
-![缓存了服务列表](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436977.png "016a0411ce254693aacb2dbdb407e5e8.png")
+![缓存了服务列表](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436977.png "016a0411ce254693aacb2dbdb407e5e8.png")
 
 但是让我们来重启一下serviceconsume，再访问就不行了。
-![重启一下serviceconsume，再访问就不行了](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616491436982.png "5f13dbdb115793a9475c4be4883d34d5.png")
+![重启一下serviceconsume，再访问就不行了](https://janycode.github.io/img/posts/Euraka-搭建高可用服务/20213231616491436982.png "5f13dbdb115793a9475c4be4883d34d5.png")
 
 综上我们就完成了springcloud中server的高可用配置。

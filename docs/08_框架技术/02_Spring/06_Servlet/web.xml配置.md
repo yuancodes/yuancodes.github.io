@@ -73,7 +73,7 @@ Servlet3.0 规范可通过 Annotation 来配置管理Web组件，极大简化了
 ### 2. 注解配置：@WebServlet
 @WebServlet 的属性列表：
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142429.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/web.xml配置/20230316142429.png)
 
 注解配置代码示例：
 ```java

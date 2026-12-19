@@ -32,19 +32,19 @@ categories:
 1. 配置IDEA连接数据库 DataBase：[配置方法说明](https://janycode.github.io/2016/05/18/00_%E5%85%88%E5%88%A9%E5%85%B6%E5%99%A8/01_Intellij%20IDEA/05-IDEA-sql%E8%87%AA%E5%8A%A8%E8%A1%A5%E5%85%A8/index.html)
 
 2. 右键数据库表名，生成三层架构：
-    ![image-20210101134511581](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210106225719.png)
+    ![image-20210101134511581](https://janycode.github.io/img/posts/IDEA-基于SpringBoot的高效开发方式/20210106225719.png)
 
-![image-20210101135003574](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210106225716.png)
+![image-20210101135003574](https://janycode.github.io/img/posts/IDEA-基于SpringBoot的高效开发方式/20210106225716.png)
 
 ### 2. 生成 SQL
 
 mybatisplus 通过方法名规则生成所需方法(不需要写mapper.xml中的sql)
 
-![image-20210106230247422](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210106230248.png)
+![image-20210106230247422](https://janycode.github.io/img/posts/IDEA-基于SpringBoot的高效开发方式/20210106230248.png)
 
 右键选择生成SQL：
 
-![image-20210106230331183](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210106230332.png)
+![image-20210106230331183](https://janycode.github.io/img/posts/IDEA-基于SpringBoot的高效开发方式/20210106230332.png)
 
 即可生成对应xml的SQL语句。
 
@@ -54,9 +54,9 @@ mybatisplus 通过方法名规则生成所需方法(不需要写mapper.xml中的
 
 扫描所有的接口路径，以及展示方法的返回 json 字符串。`Ctrl + Alt + \` 快速搜索接口名。
 
-![image-20210106230127887](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210106230129.png)
+![image-20210106230127887](https://janycode.github.io/img/posts/IDEA-基于SpringBoot的高效开发方式/20210106230129.png)
 
-![image-20210106230013715](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210106230014.png)
+![image-20210106230013715](https://janycode.github.io/img/posts/IDEA-基于SpringBoot的高效开发方式/20210106230014.png)
 
 ### 4. Dto用json快速生成
 
@@ -72,7 +72,7 @@ mybatisplus 通过方法名规则生成所需方法(不需要写mapper.xml中的
 }　
 ```
 
-![image-20210106231016480](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210106231017.png)
+![image-20210106231016480](https://janycode.github.io/img/posts/IDEA-基于SpringBoot的高效开发方式/20210106231017.png)
 
 
 
@@ -80,5 +80,5 @@ mybatisplus 通过方法名规则生成所需方法(不需要写mapper.xml中的
 
 如 监控并高亮启动日志中的 springboot 项目启动 和 nacos 注册成功：
 
-![70ea6f20173a9db6752fc5f09476dd4d](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260519221147410.png)
+![70ea6f20173a9db6752fc5f09476dd4d](https://janycode.github.io/img/posts/IDEA-基于SpringBoot的高效开发方式/20260519221147410.png)
 

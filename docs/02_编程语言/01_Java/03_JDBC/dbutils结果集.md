@@ -16,7 +16,7 @@ categories:
 >下载地址为：[https://mvnrepository.com/](https://mvnrepository.com/)
 
 ### 1. ResultSetHandler 接口
-![image-20230316141105303](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141106.png)
+![image-20230316141105303](https://janycode.github.io/img/posts/dbutils结果集/20230316141106.png)
 
 ResultSetHandler 接口的实现类：
 

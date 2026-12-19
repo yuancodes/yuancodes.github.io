@@ -13,7 +13,7 @@ categories:
 
 
 
-![LOGO](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200617144911.png)
+![LOGO](https://janycode.github.io/img/posts/Spring-注解配置-Bean/20200617144911.png)
 
 
 

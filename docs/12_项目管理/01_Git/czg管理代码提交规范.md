@@ -10,7 +10,7 @@ categories:
 - 01_Git
 ---
 
-![image-20200616223337238](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200616223339.png)
+![image-20200616223337238](https://janycode.github.io/img/posts/czg管理代码提交规范/20200616223339.png)
 
 参考资料：
 

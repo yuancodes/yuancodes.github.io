@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20200814133640125](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200814133641.png)
+![image-20200814133640125](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20200814133641.png)
 
 
 
@@ -119,7 +119,7 @@ Spring Cloud Alibaba 提供分布式应用开发的一站式解决方案。它�
 
 使用 Spring Cloud Alibaba，您只需要添加一些注解和少量配置，即可将 Spring Cloud 应用连接到阿里巴巴的分布式解决方案，并通过阿里巴巴中间件构建分布式应用系统。
 
-![image-20230527223624479](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527223625.png)
+![image-20230527223624479](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20230527223625.png)
 
 1. **流量控制和服务降级**：支持WebServlet、WebFlux、OpenFeign、RestTemplate、Dubbo接入限流降级功能。可以在运行时通过控制台实时修改限流和降流规则，还支持对限流和降流Metrics的监控。
 2. **服务注册和发现**：可以注册服务，客户端可以使用 Spring 管理的 bean，自动集成 Ribbon 发现实例。
@@ -306,7 +306,7 @@ Spring Cloud Alibaba 提供分布式应用开发的一站式解决方案。它�
 
 快速下载地址：https://sourceforge.net/mirror/nacos/activity/
 
-![image-20230527223904894](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527223905.png)
+![image-20230527223904894](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20230527223905.png)
 控制台网址 ：[http://ip:8848/nacos](https://link.juejin.cn?target=http%3A%2F%2Fip%3A8848%2Fnacos)   账号 ：nacos   密码：nacos
 
 ### 服务注册/服务发现 核心依赖：
@@ -329,7 +329,7 @@ Spring Cloud Alibaba 提供分布式应用开发的一站式解决方案。它�
 文档：[Sentinel: 分布式系统的流量防卫兵](https://github.com/alibaba/Sentinel/wiki/%E4%BB%8B%E7%BB%8D)
 
 Sentinel 的主要特性：
-![image-20230527224119992](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527224121.png)
+![image-20230527224119992](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20230527224121.png)
 
 Sentinel 分为两个部分:
 
@@ -402,7 +402,7 @@ Sentinel 社区官方网站：https://sentinelguard.io/
 
 除了流量控制以外，对调用链路中不稳定的资源进行熔断降级也是保障高可用的重要措施之一。一个服务常常会调用别的模块，可能是另外的一个远程服务、数据库，或者第三方 API 等。例如，支付的时候，可能需要远程调用银联提供的 API；查询某个商品的价格，可能需要进行数据库查询。然而，这个被依赖服务的稳定性是不能保证的。如果依赖的服务出现了不稳定的情况，请求的响应时间变长，那么调用服务的方法的响应时间也会变长，线程会产生堆积，最终可能耗尽业务自身的线程池，服务本身也变得不可用。
 
-![image-20230527225312263](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527225313.png)
+![image-20230527225312263](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20230527225313.png)
 
 #### 熔断策略
 
@@ -805,7 +805,7 @@ output().send(message);
 | **sync**                | **以同步方式发送消息**                 | **false**                                       |
 | **sendMessageTimeout**  | **发送消息超时的毫秒数**               | **3000**                                        |
 
-![image-20230527231125337](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527231126.png)
+![image-20230527231125337](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20230527231126.png)
 
 ## 2.7 Seata （分布式事务架构）
 
@@ -824,7 +824,7 @@ https://github.com/seata/seata
 
 **（不同服务自己的调度 产生的）**
 
-![image-20230527231307679](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527231308.png)
+![image-20230527231307679](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20230527231308.png)
 
 > **seata-server启动参数**
 
@@ -880,7 +880,7 @@ https://github.com/seata/seata
   - 提交异步化，非常快速地完成。
   - 回滚通过一阶段的回滚日志进行反向补偿。
 
-![image-20230527231404516](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527231405.png)
+![image-20230527231404516](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20230527231405.png)
 
 #### 02. TCC
 
@@ -891,7 +891,7 @@ https://github.com/seata/seata
 
 **整体机制:**
 
-![image-20230527231416486](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527231417.png)
+![image-20230527231416486](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20230527231417.png)
 
 根据两阶段行为模式的不同，我们将分支事务划分为 **Automatic (Branch) Transaction Mode** 和 **TCC (Branch) Transaction Mode**.
 
@@ -913,7 +913,7 @@ AT 模式（[参考链接 TBD](https://seata.io/zh-cn/docs/dev/mode/tcc-mode.htm
 
 **整体机制:**
 
-![image-20230527231609857](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527231611.png)
+![image-20230527231609857](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20230527231611.png)
 
 **适用场景：**
 
@@ -936,7 +936,7 @@ AT 模式（[参考链接 TBD](https://seata.io/zh-cn/docs/dev/mode/tcc-mode.htm
 
 在 Seata 定义的分布式事务框架内，利用事务资源（数据库、消息服务等）对 XA 协议的支持，以 XA 协议的机制来管理分支事务的一种 事务模式。
 
-![image-20230527231704875](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527231706.png)
+![image-20230527231704875](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba快速上手/20230527231706.png)
 
 ### 相关脚本说明：
 

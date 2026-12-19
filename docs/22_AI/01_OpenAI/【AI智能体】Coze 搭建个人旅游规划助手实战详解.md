@@ -2,7 +2,7 @@
 order: 11
 title: 【AI智能体】Coze 搭建个人旅游规划助手实战详解
 date: 2025-07-05 09:56:10
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250206172444.png
+index_img: https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250206172444.png
 tags:
   - 第三方
   - OpenAI
@@ -37,7 +37,7 @@ categories:
 
 > Coze 提供了一个可视化的画布，用户可以通过拖拽节点的形式快速搭建工作流，同时，支持画布实时调整工作流。在工作流画布中，你也可以清晰的看到数据的流转过程和任务的执行顺序。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164630.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164630.png)
 
 
 
@@ -67,7 +67,7 @@ Coze 工作流是字节跳动推出的 AI 开发平台 **Coze（扣子）** 中�
 
 Coze的工作流提供了丰富的节点类型可以满足实际应用中多样化、个性化的需求，比如常用的大模型节点、插件节点等，下面对常用的高频类型的节点做下简单的介绍。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164746.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164746.png)
 
 
 
@@ -77,7 +77,7 @@ Coze的工作流提供了丰富的节点类型可以满足实际应用中多样�
 
 > 用户输入“查询北京天气”，`BOT_USER_INPUT` 记录该语句，并可提取“北京”作为变量，从而传递给后续的其他节点使用。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164756.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164756.png)
 
 
 
@@ -85,7 +85,7 @@ Coze的工作流提供了丰富的节点类型可以满足实际应用中多样�
 
 调用大语言模型（如 GPT，豆包，deepseek等）进行文本生成、意图识别等任务，也是在实际配置流程节点中非常高频使用的一类节点。在添加节点的时候，排在第一个，足见其重要作用。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164759.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164759.png)
 
 #### 2.3.3 插件节点
 
@@ -139,11 +139,11 @@ Coze的工作流提供了丰富的节点类型可以满足实际应用中多样�
 我是一个旅游规划助手，您可以告诉我想要旅行的开始时间和结束时间，然后我会为你提供对应的天气查询，并为你提供每天的行程建议。
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164804.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164804.png)
 
 点击确认之后，创建成功来到下面的配置界面
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164809.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164809.png)
 
 
 
@@ -157,11 +157,11 @@ Coze的工作流提供了丰富的节点类型可以满足实际应用中多样�
 
 可以直接在当前的应用配置界面创建工作流，也可以在主页的资源，创建工作流，填写工作流名称和描述之后，点击确认完成创建。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164812.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164812.png)
 
 然后跳转到下面的工作流配置页面
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164815.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164815.png)
 
 
 
@@ -173,17 +173,17 @@ Coze的工作流提供了丰富的节点类型可以满足实际应用中多样�
 
 开始节点配置用户输入的参数，这里直接使用默认的input作为参数名即可
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164818.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164818.png)
 
 ##### 3.2.2.2 增加第一个大模型节点
 
 通过大模型节点，解析出开始节点中，从用户的输入参数中解析出开始时间、结束时间和城市信息
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164821.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164821.png)
 
 设置第一个大模型节点的输出参数，包括开始时间，结束时间，和城市
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164824.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164824.png)
 
 
 
@@ -194,13 +194,13 @@ Coze的工作流提供了丰富的节点类型可以满足实际应用中多样�
 - 输入参数来自上一个大模型节点的输出变量的city参数；
 - 系统提示词中设置一个参数，该参数为数组类型，用于在输出结果参数中进行赋值；
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164827.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164827.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164830.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164830.png)
 
 配置的是不是正确呢，可以点击右上角的小三角进行测试，如下在city中输入一个你喜欢的城市，比如我这里输入杭州，然后点击试运行，如果配置正确的话，在下面的输出中，可以看到输出了5个该城市的景点名称
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164841.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164841.png)
 
 ##### 3.2.2.4 增加第三个大模型节点
 
@@ -208,17 +208,17 @@ Coze的工作流提供了丰富的节点类型可以满足实际应用中多样�
 
 输入参数为上一个大模型的输出参数，即nameList ，循环的参数使用默认 item1
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164844.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164844.png)
 
 在系统提示词中，使用输入的参数name，然后让大模型输出这个景点的描述，游玩时长等，在输出结果中，设置5个参数，对应到上面的系统提示词中的几个关键信息，比如景点介绍，游玩时长等
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164929.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164929.png)
 
 接下来，像上一步那样如何验证大模型的配置是否符合要求呢，将上一个大模型的试运行结果粘贴到这里，如下，然后点击试运行，如果运行正常，可以看到在运行结果中循环输出了5个结果，分别对应了5个结果的信息。如下，随机点开一个查看，可以看到是预期的结果并设置到了相关的参数中了。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164933.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164933.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164936.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164936.png)
 
 
 
@@ -226,49 +226,49 @@ Coze的工作流提供了丰富的节点类型可以满足实际应用中多样�
 
 在上一步中谈到还需要输出景点相关的图片，所以还需要增加一个可以用于搜索图片的插件节点，如下，在上一个大模型节点后面增加一个图片插件节点
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164945.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164945.png)
 
 
 
 点击插件，搜索图片插件，选择一个比较热门的即可
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164948.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164948.png)
 
 添加进去之后，对当前的图片插件节点进行配置，核心要配置的参数包括批处理的输入参数，以及在输入参数中的入参变量，如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164952.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164952.png)
 
 配置完成后，点击测试运行该节点，将上面的参数输入进去
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164955.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164955.png)
 
 点击运行，检查效果，运行成功后，针对每个景点，在返回结果中，给出了图片的链接
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623164958.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623164958.png)
 
 比如第一个景点西湖，我们打开链接看一下
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165001.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165001.png)
 
 ##### 3.2.2.6 增加第四个大模型节点
 
 接下来再增加一个大模型节点，该节点用于整合前面的内容进行完整的输出，比如景点信息，各个景点对应的图片等，参考下面的参数输入输出配置
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165004.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165004.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165006.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165006.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165009.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165009.png)
 
 ##### 3.2.2.7 增加天气查询插件
 
 接下来再增加一个插件用于景点的天气查询，这里选择第一个墨迹天气插件
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165011.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165011.png)
 
 在配置的参数里面，核心要配置的参数包括城市，起始时间，这几个参数都可以从前面的大模型节点输出结果中获取到，如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165014.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165014.png)
 
 
 
@@ -276,7 +276,7 @@ Coze的工作流提供了丰富的节点类型可以满足实际应用中多样�
 
 该大模型节点的作用用于解析到前面的景点，然后结合上一个天气插件的输出信息进行汇总
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165018.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165018.png)
 
 然后在当前的大模型节点配置系统提示词，参考下面的配置内容：
 
@@ -293,33 +293,33 @@ xxx年xx月xx日，天气xx
 xxx年xx月xx日，天气xx
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165022.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165022.png)
 
 ##### 3.2.2.9 增加2个消息节点
 
 增加第一个消息输出节点，如下，当用户输入问题之后，为了提升用户的体验，避免后续的过程执行时间过长让用户一直处于等待状态，通常可以增加一个消息提示节点，让第第二个大模型解析到景点信息之后先提示出来，让用户先看到推荐的景点名称
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165025.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165025.png)
 
 再添加第二个消息输出节点，用于从第四个大模型的输出信息中得到推荐的景点信息，比如景点描述，所在区域等信息，其整体目的还是为了提升用户的使用体验
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165027.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165027.png)
 
 ##### 3.2.2.10 配置介绍节点
 
 结束节点的输出变量选择上一个大模型节点的输出参数即可
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165029.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165029.png)
 
 配置完成后，我们进行集成测试，点击流程图下面的试运行，输入一段描述：6月3号到7号，我想去武汉玩，点击试运行，经过短暂的执行后，可以看到成功的拿到返回的输出结果
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165032.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165032.png)
 
 ##### 3.2.2.11 发布工作流
 
 点击发布，发布成功后可以在列表上看到上面的这个工作流
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165035.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165035.png)
 
 
 
@@ -333,11 +333,11 @@ xxx年xx月xx日，天气xx
 
 在上述创建的应用中，将上一步创建的工作流引用进去，点击添加工作流
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165038.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165038.png)
 
 选择这个工作流进行引入
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165041.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165041.png)
 
 
 
@@ -345,33 +345,33 @@ xxx年xx月xx日，天气xx
 
 在工作流的右侧选择添加卡片，因为工作流的输出结果为了比较好的呈现输出的效果，这里选择使用卡片展示，所以需要增加一个卡片设置。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165044.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165044.png)
 
 选择输出1这个卡片
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165047.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165047.png)
 
 然后自定义一个卡片布局，在卡片布局中拖进去几个变量和图片进行占位
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165049.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165049.png)
 
 添加变量信息，用于卡片取值时使用
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165052.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165052.png)
 
 依次设置变量信息
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165054.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165054.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165057.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165057.png)
 
 全部配置完成之后，点击发布，跳转到下面的页面之后，选择我的卡片，然后将消息节点中的输出参数依次进行对应填充即可
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165059.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165059.png)
 
 点击确认，绑定成功后，就可以看到这个绑定的卡片了
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165102.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165102.png)
 
 
 
@@ -379,11 +379,11 @@ xxx年xx月xx日，天气xx
 
 卡片也绑定成功之后，接下来就可以对整个智能体应用进行完整的效果测试了，在右侧的输入对话框输入："6月3号到7号，我想去上海玩"，等待一会儿之后，可以看到智能体基本上按照预期要求输出了完整的旅游规划信息
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165105.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165105.png)
 
 同时，除了景点推荐，也会将具体的旅游规划信息进行输出，包括天气信息
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250623165108.png)
+![img](https://janycode.github.io/img/posts/AI智能体-Coze-搭建个人旅游规划助手实战详解/20250623165108.png)
 
 
 

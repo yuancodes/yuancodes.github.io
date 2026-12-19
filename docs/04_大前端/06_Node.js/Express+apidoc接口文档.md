@@ -13,7 +13,7 @@ categories:
 - 06_Node.js
 ---
 
-![image-20260113102144733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113102145988.png)
+![image-20260113102144733](https://janycode.github.io/img/posts/Express-apidoc接口文档/20260113102145988.png)
 
 参考：
 
@@ -64,7 +64,7 @@ apidoc 拥有以下特点：
 
 ### 使用
 
-![image-20260117162048829](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260117162050241.png)
+![image-20260117162048829](https://janycode.github.io/img/posts/Express-apidoc接口文档/20260117162050241.png)
 
 routes/users.js
 
@@ -154,7 +154,7 @@ npm run apidoc
 
 ### 效果
 
-![image-20260117165833641](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260117165834892.png)
+![image-20260117165833641](https://janycode.github.io/img/posts/Express-apidoc接口文档/20260117165834892.png)
 
 
 

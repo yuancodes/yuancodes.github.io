@@ -11,7 +11,7 @@ categories:
 
 
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130104712.png)
+![Image](https://janycode.github.io/img/posts/JVM内存管理/20220130104712.png)
 
 
 
@@ -74,9 +74,9 @@ categories:
 
 
 
-![image-20200809130923492](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200809130924.png)
+![image-20200809130923492](https://janycode.github.io/img/posts/JVM内存管理/20200809130924.png)
 
-![image-20200528144605930](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200528144605930.png)
+![image-20200528144605930](https://janycode.github.io/img/posts/JVM内存管理/image-20200528144605930.png)
 
 
 
@@ -257,4 +257,4 @@ Java 中的堆是 JVM 所管理的最大的一块内存空间，主要用于存�
 | -XX:+PrintGCDetails             | 打印 GC 信息                                                 |
 | -XX:+HeapDumpOnOutOfMemoryError | 让虚拟机在发生内存溢出时 Dump 出当前的内存堆转储快照，以便分析用 |
 
-![image-20200809132010798](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200809132012.png)
+![image-20200809132010798](https://janycode.github.io/img/posts/JVM内存管理/20200809132012.png)

@@ -2,7 +2,7 @@
 order: 5
 title: 一键发布java前后端项目脚本release.sh
 date: 2024-1-3 17:51:34
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241024151751.png
+index_img: https://janycode.github.io/img/posts/一键发布java前后端项目脚本release.sh/20241024151751.png
 tags:
 - shell
 - 语法
@@ -671,7 +671,7 @@ fi
 
 消息示例：
 
-![image-20240920145453828](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920145455.png)
+![image-20240920145453828](https://janycode.github.io/img/posts/一键发布java前后端项目脚本release.sh/20240920145455.png)
 
 
 # Jenkins

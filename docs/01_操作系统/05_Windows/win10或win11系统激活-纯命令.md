@@ -31,7 +31,7 @@ slmgr /ipk W269N-WFGWX-YVC9B-4J6C9-T83GX
 
 等待弹出提示窗口，点击“确定”。
 
-![image-20241108151301124](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241108151302.png)
+![image-20241108151301124](https://janycode.github.io/img/posts/win10或win11系统激活-纯命令/20241108151302.png)
 
 
 
@@ -45,7 +45,7 @@ slmgr /skms kms.loli.best
 
 再次等待弹出提示窗口，点击“确定”。
 
-![image-20241108151339877](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241108151340.png)
+![image-20241108151339877](https://janycode.github.io/img/posts/win10或win11系统激活-纯命令/20241108151340.png)
 
 
 
@@ -59,7 +59,7 @@ slmgr /ato
 
 等待弹出提示窗口，显示成功激活的提示即表示激活成功。
 
-![image-20241108151416821](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241108151417.png)
+![image-20241108151416821](https://janycode.github.io/img/posts/win10或win11系统激活-纯命令/20241108151417.png)
 
 
 
@@ -71,7 +71,7 @@ slmgr /ato
 2. 输入 `PowerShell`，在搜索结果中找到命令提示符。
 3. 右键点击命令提示符图标，选择`以管理员身份运行`。
 
-![image-20241108151524677](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241108151525.png)
+![image-20241108151524677](https://janycode.github.io/img/posts/win10或win11系统激活-纯命令/20241108151525.png)
 
 
 
@@ -95,7 +95,7 @@ irm massgrave.dev/get.ps1 | iex
 
 在命令提示符中输入相应的数字选项，并按回车键进行激活。
 
-![image-20241108151610155](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241108151611.png)
+![image-20241108151610155](https://janycode.github.io/img/posts/win10或win11系统激活-纯命令/20241108151611.png)
 
 
 

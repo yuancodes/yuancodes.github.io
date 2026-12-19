@@ -13,7 +13,7 @@ categories:
 - 08_反射机制
 ---
 
-![image-20210218161045094](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218161046.png)
+![image-20210218161045094](https://janycode.github.io/img/posts/注解定制Double精度位数/20210218161046.png)
 
 
 
@@ -63,5 +63,5 @@ public class DoubleSerialize extends JsonSerializer {
     private Double paperScoreTotal;
 ```
 
-![image-20220110215830845](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20220110215830845.png)
+![image-20220110215830845](https://janycode.github.io/img/posts/注解定制Double精度位数/image-20220110215830845.png)
 

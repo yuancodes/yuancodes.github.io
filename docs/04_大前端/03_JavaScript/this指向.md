@@ -9,7 +9,7 @@ categories:
 - 03_JavaScript
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/this指向/20251128131801.png)
 
 ## 1. this 指向
 

@@ -11,7 +11,7 @@ categories:
 - 04_分布式事务
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/阿里的Seata框架/20200708160946.png)
 
 参考资料：
 
@@ -99,7 +99,7 @@ BASE 理论本质上是对 CAP 理论的延伸，是对 CAP 中 AP 方案的一�
 
 继续以电商系统为例，在微服务体系架构下，我们的支付与订单都是作为单独的系统存在。订单的支付状态依赖支付系统的通知，假设一个场景：我们的支付系统收到来自第三方支付的通知，告知某个订单支付成功，接收通知接口需要同步调用订单服务变更订单状态接口，更新订单状态为成功。流程图如下，从图中可以看出有两次调用，第三方支付调用支付服务，以及支付服务调用订单服务，这两步调用都可能出现调用超时的情况，此处如果没有分布式事务的保证，就会出现用户订单实际支付情况与最终用户看到的订单支付情况不一致的情况。
 
-![image-20220207095620289](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207095621.png)
+![image-20220207095620289](https://janycode.github.io/img/posts/阿里的Seata框架/20220207095621.png)
 
 ### 3. 解决方案
 
@@ -107,11 +107,11 @@ BASE 理论本质上是对 CAP 理论的延伸，是对 CAP 中 AP 方案的一�
 
 两阶段提交，顾名思义就是要分两步提交。存在一个负责协调各个本地资源管理器的事务管理器，本地资源管理器一般是由数据库实现，事务管理器在第一阶段的时候询问各个资源管理器是否都就绪？如果收到每个资源的回复都是 yes，则在第二阶段提交事务，如果其中任意一个资源的回复是 no, 则回滚事务。
 
-![image-20220207095546690](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207095626.png)
+![image-20220207095546690](https://janycode.github.io/img/posts/阿里的Seata框架/20220207095626.png)
 
 
 
-![image-20220207095642114](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207095643.png)
+![image-20220207095642114](https://janycode.github.io/img/posts/阿里的Seata框架/20220207095643.png)
 
 大致的流程：
 
@@ -147,7 +147,7 @@ Cancel 阶段：取消执行，释放 Try 阶段预留的业务资源 Cancel 操
 #### 3.3 本地消息表
 
 本地消息表这个方案最初是 ebay 架构师 Dan Pritchett 在 2008 年发表给 ACM 的文章。该方案中会有消息生产者与消费者两个角色，假设系统 A 是消息生产者，系统 B 是消息消费者，其大致流程如下：
-![image-20220207095702740](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207095703.png)
+![image-20220207095702740](https://janycode.github.io/img/posts/阿里的Seata框架/20220207095703.png)
 
 1. 当系统 A 被其他系统调用发生数据库表更操作，首先会更新数据库的业务表，其次会往相同数据库的消息表中插入一条数据，两个操作发生在同一个事务中
 2. 系统 A 的脚本定期轮询本地消息往 mq 中写入一条消息，如果消息发送失败会进行重试
@@ -170,7 +170,7 @@ Cancel 阶段：取消执行，释放 Try 阶段预留的业务资源 Cancel 操
 #### 3.4 可靠消息最终一致性
 
 大致流程如下：
-![image-20220207095720941](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207095722.png)
+![image-20220207095720941](https://janycode.github.io/img/posts/阿里的Seata框架/20220207095722.png)
 
 1. A 系统先向 mq 发送一条 prepare 消息，如果 prepare 消息发送失败，则直接取消操作
 2. 如果消息发送成功，则执行本地事务
@@ -212,7 +212,7 @@ TCC 需要事务接口提供 try, confirm, cancel 三个接口，提高了编程
 跨行转账可通过该方案实现。
 用户 A 向用户 B 发起转账，首先系统会扣掉用户 A 账户中的金额，将该转账消息写入消息表中，如果事务执行失败则转账失败，如果转账成功，系统中会有定时轮询消息表，往 mq 中写入转账消息，失败重试。mq 消息会被实时消费并往用户 B 中账户增加转账金额，执行失败会不断重试。
 
-![image-20220207095738712](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207095739.png)
+![image-20220207095738712](https://janycode.github.io/img/posts/阿里的Seata框架/20220207095739.png)
 
 如小米海外商城用户订单数据状态变更，会将变更状态记录消息表中，脚本将订单状态消息写入 mq，最终消费 mq 给用户发送邮件、短信、push 等。
 
@@ -220,11 +220,11 @@ TCC 需要事务接口提供 try, confirm, cancel 三个接口，提高了编程
 
 最大努力通知最常见的场景就是支付回调，支付服务收到第三方服务支付成功通知后，先更新自己库中订单支付状态，然后同步通知订单服务支付成功。如果此次同步通知失败，会通过异步脚步不断重试地调用订单服务的接口。
 
-![image-20220207095754038](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207095755.png)
+![image-20220207095754038](https://janycode.github.io/img/posts/阿里的Seata框架/20220207095755.png)
 
 如小米海外商城目前除了支付回调外，最常用的场景是订单数据同步。例如系统 A、B 进行数据同步，当系统 A 发生订单数据变更，先将数据变更消息写入小米 notify 系统（作用等同 mq），然后 notify 系统异步处理该消息来调用系统 B 提供的接口并进行重试到最大次数。
 
-![image-20220207095812640](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207095813.png)
+![image-20220207095812640](https://janycode.github.io/img/posts/阿里的Seata框架/20220207095813.png)
 
 
 
@@ -242,15 +242,15 @@ Seata 是阿里开源的分布式事务框架，属于二阶段提交模式。
 
 首先我们回顾一下在单体应用中，例如一个业务调用了3个模块，他们都使用同一个数据源，是靠本地事务来保证事务一致性。
 
-![image-20220207100111609](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207100112.png)
+![image-20220207100111609](https://janycode.github.io/img/posts/阿里的Seata框架/20220207100112.png)
 
 但在微服务架构中，这3个模块会变为3个独立的微服务，各自有自己的数据源，调用逻辑就变为：
 
-![image-20220207100125308](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207100126.png)
+![image-20220207100125308](https://janycode.github.io/img/posts/阿里的Seata框架/20220207100126.png)
 
 **Seata 如何处理呢？**
 
-![image-20220207100138885](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207100139.png)
+![image-20220207100138885](https://janycode.github.io/img/posts/阿里的Seata框架/20220207100139.png)
 
 Business 是业务入口，在程序中会通过**注解**来说明他是一个**全局事务**，这时他的角色为 TM（事务管理者）。
 
@@ -258,7 +258,7 @@ Business 会请求 TC（事务协调器，一个独立运行的服务），说�
 
 Business 得到 XID 后，开始调用微服务，例如调用 Storage。
 
-![image-20220207100154734](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207100155.png)
+![image-20220207100154734](https://janycode.github.io/img/posts/阿里的Seata框架/20220207100155.png)
 
 （和上面的图一样，方便查看，防止滚到到这儿时已经看不到上面的图片了）
 
@@ -318,7 +318,7 @@ Seata 有一个重要的机制：**回滚日志**。
 
 再从宏观上梳理一下 Seata 的工作过程：
 
-![image-20220207100214036](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207100215.png)
+![image-20220207100214036](https://janycode.github.io/img/posts/阿里的Seata框架/20220207100215.png)
 
 - TM 请求 TC，开始一个新的全局事务，TC 会为这个全局事务生成一个 XID。
 - XID 通过微服务的调用链传递到其他微服务。
@@ -352,7 +352,7 @@ select id, name from product where name = 'TXC';
 
 得到前镜像：
 
-![image-20220207100235783](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207100236.png)
+![image-20220207100235783](https://janycode.github.io/img/posts/阿里的Seata框架/20220207100236.png)
 
 （3）执行业务 SQL
 
@@ -374,7 +374,7 @@ select id, name from product where id = 1;
 
 得到后镜像：
 
-![image-20220207100259206](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207100300.png)
+![image-20220207100259206](https://janycode.github.io/img/posts/阿里的Seata框架/20220207100300.png)
 
 （5）插入回滚日志
 

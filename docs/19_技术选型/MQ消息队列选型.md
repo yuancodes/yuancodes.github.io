@@ -14,7 +14,7 @@ categories:
 
 消息队列有 ActiveMQ、ZeroMQ、RabbitMQ、RocketMQ、Kafka，其中 ZeroMQ 太过轻量，主要用于学习，实际是不会应用到生产，所以主要对比 Kafka、RocketMQ、RabbitMQ、ActiveMQ 这四种 MQ。
 
-![image-20230527171951799](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527171952.png)
+![image-20230527171951799](https://janycode.github.io/img/posts/MQ消息队列选型/20230527171952.png)
 
 ### 消息队列选型
 
@@ -31,4 +31,4 @@ ActiveMQ 现在很少有人用，没怎么经过大规模吞吐量场景的考�
 
 ### 消息队列刷盘机制对比
 
-![image-20230607221726455](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230607221727.png)
+![image-20230607221726455](https://janycode.github.io/img/posts/MQ消息队列选型/20230607221727.png)

@@ -11,7 +11,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20200723170735.png)
 
 参考资料：
 
@@ -253,7 +253,7 @@ export default {
 
 #### 效果
 
-![chrome-capture-2025-12-25 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251225101428793.gif)
+![chrome-capture-2025-12-25 (1)](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251225101428793.gif)
 
 
 
@@ -435,7 +435,7 @@ ul {
 
 #### 效果
 
-![chrome-capture-2025-12-25](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251225101255805.gif)
+![chrome-capture-2025-12-25](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251225101255805.gif)
 
 
 
@@ -565,7 +565,7 @@ export default {
 
 #### 效果
 
-![chrome-capture-2025-12-25 (2)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251225103347626.gif)
+![chrome-capture-2025-12-25 (2)](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251225103347626.gif)
 
 
 
@@ -748,11 +748,11 @@ src/views/Films.vue - 粘性定位 `position: stycky; top: 0;`
 
 粘性定位（吸顶效果）：
 
-![image-20251225120243309](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251225120244780.png)
+![image-20251225120243309](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251225120244780.png)
 
 底部解决遮挡：
 
-![image-20251225114859570](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251225114900725.png)
+![image-20251225114859570](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251225114900725.png)
 
 
 
@@ -904,7 +904,7 @@ export default http
 
 #### 顶部效果
 
-![image-20251225131351929](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251225131353440.png)
+![image-20251225131351929](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251225131353440.png)
 
 
 
@@ -1097,7 +1097,7 @@ src/components/DetailSwiperItem.vue
 
 #### 轮播效果
 
-![chrome-capture-2025-12-25 (3)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251225165201436.gif)
+![chrome-capture-2025-12-25 (3)](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251225165201436.gif)
 
 #### 详情header-滚动显示吸顶
 
@@ -1203,7 +1203,7 @@ export default {
 
 效果：
 
-![chrome-capture-2025-12-25 (4)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251225172614096.gif)
+![chrome-capture-2025-12-25 (4)](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251225172614096.gif)
 
 
 
@@ -1328,7 +1328,7 @@ li {
 
 #### 效果
 
-![chrome-capture-2025-12-25 (5)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251225182745793.gif)
+![chrome-capture-2025-12-25 (5)](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251225182745793.gif)
 
 
 
@@ -1383,7 +1383,7 @@ export default {
 
 #### 效果
 
-![image-20251226114834181](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226114836052.png)
+![image-20251226114834181](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251226114836052.png)
 
 
 
@@ -1479,9 +1479,9 @@ export default {
 
 懒加载功能正常，达到最大total数量时，显示底线提示。
 
-![image-20251226123208911](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226123210323.png)
+![image-20251226123208911](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251226123210323.png)
 
-![image-20251226123034316](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226123035533.png)
+![image-20251226123034316](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251226123035533.png)
 
 
 
@@ -1548,7 +1548,7 @@ export default http
 
 #### 效果
 
-![chrome-capture-2025-12-26](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226130059626.gif)
+![chrome-capture-2025-12-26](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251226130059626.gif)
 
 
 
@@ -1642,7 +1642,7 @@ export default {
 
 #### 效果 - 样式和数据渲染
 
-![chrome-capture-2025-12-26 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226134900915.gif)
+![chrome-capture-2025-12-26 (1)](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251226134900915.gif)
 
 
 
@@ -1650,7 +1650,7 @@ export default {
 
 #### 基于vuex传值
 
-![image-20251226170914203](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226170915736.png)
+![image-20251226170914203](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251226170915736.png)
 
 src/store/index.js - vuex 状态管理器
 
@@ -1938,7 +1938,7 @@ export default {
 
 #### 效果 - 逻辑和数据交互(缓存效果)
 
-![chrome-capture-2025-12-26 (2)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226191913682.gif)
+![chrome-capture-2025-12-26 (2)](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251226191913682.gif)
 
 
 
@@ -2040,7 +2040,7 @@ li {
 
 #### 效果
 
-![chrome-capture-2025-12-29](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251229104801963.gif)
+![chrome-capture-2025-12-29](https://janycode.github.io/img/posts/vue2组件封装-rem公式/20251229104801963.gif)
 
 
 

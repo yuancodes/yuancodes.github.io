@@ -11,7 +11,7 @@ categories:
 - 07_分布式日志
 ---
 
-![image-20230527095118017](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527095119.png)
+![image-20230527095118017](https://janycode.github.io/img/posts/ELK日志分析系统搭建/20230527095119.png)
 
 > ELK是一套针对日志数据做解决方案的框架，分别代表了三款产品：
 >
@@ -23,7 +23,7 @@ categories:
 
 ELK 是三个开源框架的简写，分别是：Elasticsearch、Logstash、Kibana 。
 
-![image-20230527100158786](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527100200.png)
+![image-20230527100158786](https://janycode.github.io/img/posts/ELK日志分析系统搭建/20230527100200.png)
 
 # 二、安装部署 Elasticsearch
 
@@ -250,7 +250,7 @@ success
 
 访问地址：http://192.168.40.149:5601/
 
-![image-20230527100659744](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527100700.png)
+![image-20230527100659744](https://janycode.github.io/img/posts/ELK日志分析系统搭建/20230527100700.png)
 
 # 四、安装部署 Logstash
 
@@ -395,12 +395,12 @@ source "https://ruby.taobao.org"
 
 启动 Spring Boot 项目：
 
-![image-20230527101108051](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527101110.png)
+![image-20230527101108051](https://janycode.github.io/img/posts/ELK日志分析系统搭建/20230527101110.png)
 
 Kibana还需要配置日志读取的索引：
 
-![image-20230527101125044](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527101126.png)
+![image-20230527101125044](https://janycode.github.io/img/posts/ELK日志分析系统搭建/20230527101126.png)
 
 在Kinaba中查看结果：
 
-![image-20230527101149128](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527101150.png)
+![image-20230527101149128](https://janycode.github.io/img/posts/ELK日志分析系统搭建/20230527101150.png)

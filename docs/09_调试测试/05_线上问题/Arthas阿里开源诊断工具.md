@@ -10,7 +10,7 @@ categories:
 - 05_线上问题
 ---
 
-![image-20220220121832949](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220220121833.png)
+![image-20220220121832949](https://janycode.github.io/img/posts/Arthas阿里开源诊断工具/20220220121833.png)
 
 参考资料(官网): https://arthas.gitee.io/index.html
 
@@ -90,7 +90,7 @@ $ jps
 dashboard
 ```
 
-![image-20220220122032905](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220220122034.png)
+![image-20220220122032905](https://janycode.github.io/img/posts/Arthas阿里开源诊断工具/20220220122034.png)
 
 #### thread
 
@@ -163,7 +163,7 @@ trace -E com.xxx.service.impl.XxxImpl 方法名 -n 5  --skipJDKMethod false '1==
 
 [命令列表 — Arthas 3.5.5 文档 (gitee.io)](https://arthas.gitee.io/commands.html)
 
-![image-20220220122229951](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220220122231.png)
+![image-20220220122229951](https://janycode.github.io/img/posts/Arthas阿里开源诊断工具/20220220122231.png)
 
 
 
@@ -173,10 +173,10 @@ trace -E com.xxx.service.impl.XxxImpl 方法名 -n 5  --skipJDKMethod false '1==
 
 安装了“arthas idea”插件之后，在方法名上面单击右键，选择watch，就生成方法观测命令在粘贴板中：
 
-![image-20220220122306645](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220220122308.png)
+![image-20220220122306645](https://janycode.github.io/img/posts/Arthas阿里开源诊断工具/20220220122308.png)
 
 
 
 ### 5. 命令图示详解
 
-![Arthas命令图示详解](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230706161943.png)
+![Arthas命令图示详解](https://janycode.github.io/img/posts/Arthas阿里开源诊断工具/20230706161943.png)

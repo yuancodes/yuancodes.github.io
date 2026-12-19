@@ -122,7 +122,7 @@ SQL优化和移植性
 
 在学习 MyBatis 程序之前，需要了解一下 MyBatis 工作原理，以便于理解程序。MyBatis 的工作原理如下图
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316152943.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/MyBatis问题/20230316152943.png)
 
 1）**读取 MyBatis 配置文件**：mybatis-config.xml 为 MyBatis 的全局配置文件，配置了 MyBatis 的运行环境等信息，例如数据库连接信息。
 
@@ -142,7 +142,7 @@ SQL优化和移植性
 
 #### MyBatis的功能架构是怎样的
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316152952.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/MyBatis问题/20230316152952.png)
 
 我们把Mybatis的功能架构分为三层：
 
@@ -152,7 +152,7 @@ SQL优化和移植性
 
 #### MyBatis的框架架构设计是怎么样的
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316153000.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/MyBatis问题/20230316153000.png)
 
 这张图从上往下看。MyBatis的初始化，会从mybatis-config.xml配置文件，解析构造成Configuration这个类，就是图中的红框。
 

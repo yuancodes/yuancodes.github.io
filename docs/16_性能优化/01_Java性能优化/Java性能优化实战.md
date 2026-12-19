@@ -19,7 +19,7 @@ categories:
 
 #### 1.1 衡量指标
 
-![image-20230715210352930](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715210354.png)
+![image-20230715210352930](https://janycode.github.io/img/posts/Java性能优化实战/20230715210354.png)
 
 ##### 吞吐量和响应速度
 
@@ -77,7 +77,7 @@ categories:
 
 #### 1.4 七类手段
 
-![image-20230715211914862](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715211915.png)
+![image-20230715211914862](https://janycode.github.io/img/posts/Java性能优化实战/20230715211915.png)
 
 ##### 复用优化
 
@@ -85,7 +85,7 @@ categories:
 
 数据：数据复用，**缓冲 Buffer** - 主要针对写操作、缓存 Cache - 主要针对读操作
 
-![image-20230715212211442](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715212212.png)
+![image-20230715212211442](https://janycode.github.io/img/posts/Java性能优化实战/20230715212212.png)
 
 
 
@@ -129,17 +129,17 @@ categories:
 
 ##### CPU
 
-![image-20230715213410412](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715213411.png)
+![image-20230715213410412](https://janycode.github.io/img/posts/Java性能优化实战/20230715213411.png)
 
 top 命令：CPU 占用情况查看。
 
-![image-20230715213930562](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715213931.png)
+![image-20230715213930562](https://janycode.github.io/img/posts/Java性能优化实战/20230715213931.png)
 
 uptime 命令：查看负载情况，分别显示 1min、5min、15min的数值。
 
 vmstat 命令：CPU 繁忙程度查看。
 
-![image-20230715213953670](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715213954.png)
+![image-20230715213953670](https://janycode.github.io/img/posts/Java性能优化实战/20230715213954.png)
 
 > 每个进程上下文切换的具体数量，查看内存映射文件获取：
 >
@@ -165,7 +165,7 @@ vmstat 命令：CPU 繁忙程度查看。
 
 `iostat` 命令：查看磁盘I/O情况的工具。
 
-![image-20230715214551696](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715214552.png)
+![image-20230715214551696](https://janycode.github.io/img/posts/Java性能优化实战/20230715214552.png)
 
 零拷贝：非常重要的性能优化手段，如kafka、Nginx都使用了这种手段。
 
@@ -173,11 +173,11 @@ vmstat 命令：CPU 繁忙程度查看。
 
 ### 2. 工具支持
 
-![image-20230716235644294](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230716235645.png)
+![image-20230716235644294](https://janycode.github.io/img/posts/Java性能优化实战/20230716235645.png)
 
 #### 2.1 nmon 获取系统性能数据
 
-![image-20230715215007008](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715215007.png)
+![image-20230715215007008](https://janycode.github.io/img/posts/Java性能优化实战/20230715215007.png)
 
 选择对应的版本，如 ./nmon_x86_64_centos7
 
@@ -199,19 +199,19 @@ vmstat 命令：CPU 繁忙程度查看。
 
 插件上加入 jmx 参数：
 
-![image-20230715215508976](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715215514.png)
+![image-20230715215508976](https://janycode.github.io/img/posts/Java性能优化实战/20230715215514.png)
 
 参数的含义：在 14000 端口上开启 jmx，同时不需要 ssl
 
-![image-20230715215450393](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715215451.png)
+![image-20230715215450393](https://janycode.github.io/img/posts/Java性能优化实战/20230715215451.png)
 
 #### 2.3 jmc 获取java应用详细性能数据
 
-![image-20230715215632189](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715215635.png)
+![image-20230715215632189](https://janycode.github.io/img/posts/Java性能优化实战/20230715215635.png)
 
 录制1分钟后查看线程的执行情况：
 
-![image-20230715215801949](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715215817.png)
+![image-20230715215801949](https://janycode.github.io/img/posts/Java性能优化实战/20230715215817.png)
 
 #### 2.4 arthas 获取单个请求的调用链耗时
 
@@ -229,7 +229,7 @@ HTTP 压测工具，和 ab命令类似，命令行工具，参考：https://gith
 
 #### 2.6 java JMH 精准测量方法性能
 
-> ![image-20230715220428006](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715220428.png)
+> ![image-20230715220428006](https://janycode.github.io/img/posts/Java性能优化实战/20230715220428.png)
 >
 > 如上图常用的java代码耗时计算，但并不是一定准确。因为 JVM执行时，会对一些代码或频繁执行的逻辑，进行 JIT编译和内联优化，在得到一个稳定的测试结果之前，需要先循环上万次进行预热。
 
@@ -288,7 +288,7 @@ public class TestJMH {
 
 https://jmh.morethan.io/
 
-![image-20230715224643981](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715224644.png)
+![image-20230715224643981](https://janycode.github.io/img/posts/Java性能优化实战/20230715224644.png)
 
 常用注解：
 
@@ -298,7 +298,7 @@ https://jmh.morethan.io/
 * @OutputTimeUnit：为统计结果的时间单位，可用于类或者方法注解。
 * @Fork：进行 fork 的次数，可用于类或者方法上。一般设置为 1 只使用一个进程进行测试；如果 fork 数是 2 的话，则 JMH 会 fork 出两个进程来进行测试。`独立的进程进行测试的，环境数据隔离。` 它也可以通过 jvmArgsAppend 参数来传入 JVM 参数。
 
-![image-20230715222055856](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715222057.png)
+![image-20230715222055856](https://janycode.github.io/img/posts/Java性能优化实战/20230715222057.png)
 
 * @Threads：每个进程中的测试线程，可用于类或者方法上。如果配置了 Threads.MAX 则使用和处理机器核数相同的线程数。
 * @State：通过 State 可以指定一个对象的作用范围，JMH 根据 scope 来进行实例化和共享操作。
@@ -336,7 +336,7 @@ public class MyBenchmark {
 
 #### 2.7 性能深挖工具
 
-![image-20230716235601629](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230716235602.png)
+![image-20230716235601629](https://janycode.github.io/img/posts/Java性能优化实战/20230716235602.png)
 
 
 
@@ -357,17 +357,17 @@ Buffer 缓冲：数据一般只使用一次，等待缓冲区满了，就执行 
 * 高速日志组件 SLF4J 实现的 Logback，缓冲队列实现异步日志
 * Logback 异步日志配置：
 
-![image-20230715225527191](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715225528.png)
+![image-20230715225527191](https://janycode.github.io/img/posts/Java性能优化实战/20230715225528.png)
 
 ★★★★★`缓冲区优化思路`：
 
 1. 同步操作：控制缓冲区大小，把握处理的时机
 
-![image-20230715225938872](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715225939.png)
+![image-20230715225938872](https://janycode.github.io/img/posts/Java性能优化实战/20230715225939.png)
 
 2. 异步操作：多线程，等待线程超时策略，异步回调函数
 
-![image-20230715225913963](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715225914.png)
+![image-20230715225913963](https://janycode.github.io/img/posts/Java性能优化实战/20230715225914.png)
 
 3. StringBuilder 和 StringBuffer：将要处理的字符串缓冲起来，提高拼接性能
 4. flush函数强制刷新数据：在写入磁盘或网络I/O时
@@ -420,15 +420,15 @@ java的Redis客户端 jedis、redisson、lettuce(Spring默认使用的是lettuce
 
 **示例：秒杀业务处理**
 
-![image-20230715232121924](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715232122.png)
+![image-20230715232121924](https://janycode.github.io/img/posts/Java性能优化实战/20230715232122.png)
 
 * Lua 脚本完成秒杀：解决同步问题
 
-![image-20230715232249700](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715232250.png)
+![image-20230715232249700](https://janycode.github.io/img/posts/Java性能优化实战/20230715232250.png)
 
 * 秒杀代码
 
-![image-20230715232311717](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715232312.png)
+![image-20230715232311717](https://janycode.github.io/img/posts/Java性能优化实战/20230715232312.png)
 
 > 注意事项：
 >
@@ -450,7 +450,7 @@ java的Redis客户端 jedis、redisson、lettuce(Spring默认使用的是lettuce
 
 
 
-![image-20230715233814995](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230715233815.png)
+![image-20230715233814995](https://janycode.github.io/img/posts/Java性能优化实战/20230715233815.png)
 
 
 
@@ -493,7 +493,7 @@ java的Redis客户端 jedis、redisson、lettuce(Spring默认使用的是lettuce
 
 * CPU密集型：核心线程数量 = CPU核数，最大线程数 = 核心线程数，效率是最高的。因为任务之间切换少，可以充分压榨CPU的计算性能。
 
-![image-20230716213710862](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230716213712.png)
+![image-20230716213710862](https://janycode.github.io/img/posts/Java性能优化实战/20230716213712.png)
 
 使用线程池：SpringBoot启动类上加 @EnableAsync 注解，在具体的方法上加 @Async("线程池bean")
 
@@ -544,7 +544,7 @@ server:
 19. `正则表达式可以预先编译，加快速度`：Pattern 可以作为类的静态变量使用来预编译。
 20. ... 参考汇总图
 
-![image-20230717001345505](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230717001346.png)
+![image-20230717001345505](https://janycode.github.io/img/posts/Java性能优化实战/20230717001346.png)
 
 
 
@@ -562,11 +562,11 @@ server:
 
 1. 优化目标
 
-![image-20230716234608573](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230716234609.png)
+![image-20230716234608573](https://janycode.github.io/img/posts/Java性能优化实战/20230716234609.png)
 
 2. 核心维度
 
-![image-20230716235301196](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230716235302.png)
+![image-20230716235301196](https://janycode.github.io/img/posts/Java性能优化实战/20230716235302.png)
 
 * CPU
   * top 命令，注意它的负载 load 和 使用率。比如 `top -Hp` 便能很容易获取占用 CPU 最高的线程，进行针对性的优化。
@@ -588,8 +588,8 @@ server:
 
 3. 基本解决方式
 
-![image-20230717000857067](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230717000858.png)
+![image-20230717000857067](https://janycode.github.io/img/posts/Java性能优化实战/20230717000858.png)
 
 4. PDCA 循环方法论
 
-![image-20230717001504042](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230717001504.png)
+![image-20230717001504042](https://janycode.github.io/img/posts/Java性能优化实战/20230717001504.png)

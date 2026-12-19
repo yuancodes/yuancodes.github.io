@@ -10,7 +10,7 @@ categories:
 - 16_MQTT
 ---
 
-![image-20230523152951628](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523152952.png)
+![image-20230523152951628](https://janycode.github.io/img/posts/Java实现MQTT传输协议通信/20230523152952.png)
 
 ### 1. MQTT
 
@@ -38,7 +38,7 @@ MQTT是基于二进制消息的发布/订阅编程模式的消息协议，最早
 8. 提供服务质量管理。
 9. 假设数据不可知，不强求传输数据的类型与格式，保持灵活性。
 
-![image-20230523153209576](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523153210.png)
+![image-20230523153209576](https://janycode.github.io/img/posts/Java实现MQTT传输协议通信/20230523153210.png)
 
 #### 1.2 发布和订阅模型
 

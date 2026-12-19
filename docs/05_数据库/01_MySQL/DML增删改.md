@@ -10,7 +10,7 @@ categories:
 - 01_MySQL
 ---
 
-![image-20200812132737977](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200812132738.png)
+![image-20200812132737977](https://janycode.github.io/img/posts/DML增删改/20200812132738.png)
 
 
 

@@ -2,7 +2,7 @@
 order: 9
 title: DeepSeek提效：画图&生成sql&生成java代码
 date: 2025-03-03 21:02:43
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250206172444.png
+index_img: https://janycode.github.io/img/posts/DeepSeek提效-画图-生成sql-生成java代码/20250206172444.png
 tags:
   - 第三方
   - OpenAI
@@ -28,7 +28,7 @@ categories:
 
 【联网搜索】可以根据实时查询到的网络数据进行进一步分析总结结果或推理目标。——`必选`
 
-![image-20250227144533533](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250227144534.png)
+![image-20250227144533533](https://janycode.github.io/img/posts/DeepSeek提效-画图-生成sql-生成java代码/20250227144534.png)
 
 > PS：绝大部分场景下，V3 就够用（即无需勾选深度思考-R1模型）。
 >
@@ -40,31 +40,31 @@ categories:
 
 ### 2.1 流程图
 
-![image-20250227100655118](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250227100657.png)
+![image-20250227100655118](https://janycode.github.io/img/posts/DeepSeek提效-画图-生成sql-生成java代码/20250227100657.png)
 
 
 
 ### 2.2 甘特图
 
-![image-20250227100737783](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250227100738.png)
+![image-20250227100737783](https://janycode.github.io/img/posts/DeepSeek提效-画图-生成sql-生成java代码/20250227100738.png)
 
 
 
 ### 2.3 海报
 
-![image-20250227100919668](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250227100921.png)
+![image-20250227100919668](https://janycode.github.io/img/posts/DeepSeek提效-画图-生成sql-生成java代码/20250227100921.png)
 
 
 
 `即梦AI`：
 
-![image-20250227100935051](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250227100936.png)
+![image-20250227100935051](https://janycode.github.io/img/posts/DeepSeek提效-画图-生成sql-生成java代码/20250227100936.png)
 
 
 
 ### 2.4 视频
 
-![image-20250227101149178](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250227101153.png)
+![image-20250227101149178](https://janycode.github.io/img/posts/DeepSeek提效-画图-生成sql-生成java代码/20250227101153.png)
 
 
 
@@ -337,9 +337,9 @@ ORDER BY User, Host;
 
 ## 4. 生成代码
 
-![image-20250227140356717](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250227140358.png)
+![image-20250227140356717](https://janycode.github.io/img/posts/DeepSeek提效-画图-生成sql-生成java代码/20250227140358.png)
 
-![image-20250227140419499](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250227140421.png)
+![image-20250227140419499](https://janycode.github.io/img/posts/DeepSeek提效-画图-生成sql-生成java代码/20250227140421.png)
 
 > 你是一位资深的全栈工程师，来根据我的产品需求构建我所需要的前端（vue）或后端（java）代码实例，需要真实可运行，没有任何bug和缺陷。接下来我会给你需求，你只需要按照我的需求生成页面代码或接口逻辑代码。
 

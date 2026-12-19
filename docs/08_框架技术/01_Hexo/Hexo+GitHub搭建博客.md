@@ -34,15 +34,15 @@ Hexo 博客框架中文官网+文档：https://hexo.bootcss.com/
 
 ## 1. GitHub 准备工作
 #### 1.1 GitHub 账号注册
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150551.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150551.png)
 #### 1.2 GitBash 下载安装
 下载地址：[https://gitforwindows.org/](https://gitforwindows.org/)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150653.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150653.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150737.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150737.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150746.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150746.png)
 
 剩下的，一路默认就行（安装路径根据自己需要更改)。
 
@@ -61,7 +61,7 @@ GitHub 的桌面版，为部署到 github.io 公网路径时使用。
 #### 1.4 Node.js 下载安装
 下载地址：[https://nodejs.org/zh-cn/](https://nodejs.org/zh-cn/)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150755.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150755.png)
 
 一路默认就行（安装路径根据自己需要更改)。
 
@@ -69,26 +69,26 @@ GitHub 的桌面版，为部署到 github.io 公网路径时使用。
 #### 2.1 Hexo 下载安装
 ① 在任意位置点击鼠标右键，选择Git Bash
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150805.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150805.png)
 
 ② 安装Hexo命令：`npm install -g hexo`
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150812.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150812.png)
 
 #### 2.2 Hexo 初始化配置
 1. 创建文件夹（我的是在D盘创建的Hexo）
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150816.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150816.png)
 
 2. 在Hexo文件下，右键运行Git Bash，输入命令：`hexo init`
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150829.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150829.png)
 
 3. 在`_config.yml`,进行基础配置
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150834.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150834.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150842.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150842.png)
 
 4、主题选择（博客整体外观哦）
 
@@ -104,11 +104,11 @@ eg:
 git clone https://github.com/wujun234/hexo-theme-tree.git themes/tree
 ```
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150852.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150852.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150903.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150903.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150907.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150907.png)
 
 
 
@@ -122,43 +122,43 @@ git clone https://github.com/wujun234/hexo-theme-tree.git themes/tree
 
 > 最佳搭档：`markdown语法` + `Typora工具`
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150913.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150913.png)
 
 
 
 #### 3.2 博客本地浏览方式
 ① Git Bash 输入命令：`hexo g && hexo s`
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316150921.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316150921.png)
 
 ② 在浏览器输入：`http://localhost:4000` ，就可以进行访问
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151003.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151003.png)
 
 
 
 #### 3.2 博客部署到 GitHub 上
 ① 登陆 github 账号，`new repository`创建仓库、获取同名的`https 仓库源地址`：
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316153556.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316153556.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151019.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151019.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316153606.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316153606.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151029.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151029.png)
 
 
 
 ② 在 `_config.yml` 进行配置：
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151037.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151037.png)
 
 ③ 安装 hexo-deployer-git 自动部署发布工具：
 
 安装命令(注意路径)：`npm install hexo-deployer-git  --save`
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151043.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151043.png)
 
 ④ 一键发布到 GitHub：
 
@@ -166,11 +166,11 @@ git clone https://github.com/wujun234/hexo-theme-tree.git themes/tree
 
 第一次发布会需要填入 github 账号密码，正确填入即可。
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151049.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151049.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151059.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151059.png)
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151111.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151111.png)
 
 ⑤ 测试访问：
 
@@ -202,7 +202,7 @@ git clone https://github.com/wujun234/hexo-theme-tree.git themes/tree
 
 所有涉及到的命令统一使用右键里的 `Git Bash`，规避各种神坑，你懂的。
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151137.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151137.png)
 
 ## 4. 遇到的问题 & 解决方案
 #### 4.1 _config.yml 中文乱码问题
@@ -210,7 +210,7 @@ _config.yml 配置(我只改了这一部分，用记事本修改好像会出问�
 
 在 localhost:4000 上运行,标题和副标题都出现乱码。
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151143.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151143.png)
 
 为什么设置了zh-CN还会乱码呢？
 
@@ -233,12 +233,12 @@ _config.yml 配置(我只改了这一部分，用记事本修改好像会出问�
 
 此处切记一点，更新到远程git仓库时`使用 Git Bash 的命令行操作`。
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151151.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151151.png)
 
 
 
 #### 4.3 每次部署到远程 github 总是需要输入账号密码
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316151159.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Hexo-GitHub搭建博客/20230316151159.png)
 
 解决方案：
 

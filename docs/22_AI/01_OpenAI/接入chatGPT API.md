@@ -11,13 +11,13 @@ categories:
   - 01_OpenAI
 ---
 
-![image-20230420144823328](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420144824.png)
+![image-20230420144823328](https://janycode.github.io/img/posts/接入chatGPT-API/20230420144824.png)
 
 ChatGPT平台已经为技术提供了一个入口了，作为一个Java程序员，我们第一时间想到的就是快速开发一个应用，接入ChatGPT的接口，很简单的就可以实现了。
 
 > 当然一切的前提是：科学上网，懂的都懂。
 >
-> ![image-20230420151318093](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420151319.png)
+> ![image-20230420151318093](https://janycode.github.io/img/posts/接入chatGPT-API/20230420151319.png)
 
 ### 一、准备工作
 
@@ -29,7 +29,7 @@ ChatGPT平台已经为技术提供了一个入口了，作为一个Java程序员
 
 （4）注意 API 调用是收费的，但是 OpenAI 已经为我们免费提供了18美元的用量，足够大家放心使用。
 
-![image-20230420145025878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420145026.png)
+![image-20230420145025878](https://janycode.github.io/img/posts/接入chatGPT-API/20230420145026.png)
 
 ### 二、补全接口示例
 
@@ -75,7 +75,7 @@ https://platform.openai.com/docs/api-reference/completions/create
 
 登录账号，然后创建API KEY:
 
-![image-20230420145224006](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420145224.png)
+![image-20230420145224006](https://janycode.github.io/img/posts/接入chatGPT-API/20230420145224.png)
 
 这个 API KEY 是用于 HTTP 请求身份验证的，可以创建多个。注意这个创建之后需要马上复制好保存，关闭弹框之后就看不到了。
 
@@ -194,7 +194,7 @@ xhr.setRequestHeader("Authorization", "Bearer API-KEY")。
 
 运行一下html，看下效果：
 
-![image-20230420145410080](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420145410.png)
+![image-20230420145410080](https://janycode.github.io/img/posts/接入chatGPT-API/20230420145410.png)
 
 ### 五、SpringBoot整合ChatGPT
 
@@ -246,6 +246,6 @@ service.createCompletion(completionRequest).getChoices().forEach(System.out::pri
   }'
 ```
 
-![image-20230420150616992](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420150617.png)
+![image-20230420150616992](https://janycode.github.io/img/posts/接入chatGPT-API/20230420150617.png)
 
-![image-20230420151819429](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420151820.png)
+![image-20230420151819429](https://janycode.github.io/img/posts/接入chatGPT-API/20230420151820.png)

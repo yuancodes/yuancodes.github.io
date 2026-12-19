@@ -76,6 +76,6 @@ public class CookieUtils {
         response.setContentType("text/html;charset=utf-8");
         response.getWriter().println(respsb);
 ```
-![Cookie应用](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142619.png)
+![Cookie应用](https://janycode.github.io/img/posts/Cookie记录浏览历史/20230316142619.png)
 点击第一个后：
-![Cookie应用](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142624.png)
+![Cookie应用](https://janycode.github.io/img/posts/Cookie记录浏览历史/20230316142624.png)

@@ -17,7 +17,7 @@ categories:
 
 2. 进行配置：
 
-![image-20210217182039521](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210217182041.png)
+![image-20210217182039521](https://janycode.github.io/img/posts/IDEA-生成Javadoc外部文档/20210217182041.png)
 
 标注的是重要的部分，从上往下分别是配置 javadoc 的范围，输出文件夹路径以及命令行参数。
 
@@ -33,4 +33,4 @@ categories:
 
 3. 配置好后，点击生成按钮，生成好后就会自动在浏览器打开进行查看:
 
-![image-20210217182124296](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210217182125.png)
+![image-20210217182124296](https://janycode.github.io/img/posts/IDEA-生成Javadoc外部文档/20210217182125.png)

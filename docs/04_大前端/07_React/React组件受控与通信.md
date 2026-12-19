@@ -9,7 +9,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React组件受控与通信/20260128100650181.png)
 
 参考：
 
@@ -258,7 +258,7 @@ export default class JerryApp extends Component {
 }
 ```
 
-![image-20260121185034815](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260121185036200.png)
+![image-20260121185034815](https://janycode.github.io/img/posts/React组件受控与通信/20260121185036200.png)
 
 
 
@@ -326,7 +326,7 @@ class Sidebar extends Component {
 
 效果：
 
-![chrome-capture-2026-01-21](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260121195425090.gif)
+![chrome-capture-2026-01-21](https://janycode.github.io/img/posts/React组件受控与通信/20260121195425090.gif)
 
 
 
@@ -727,7 +727,7 @@ class FilmDetail extends Component {
 
 效果：
 
-![chrome-capture-2026-01-22](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122120047193.gif)
+![chrome-capture-2026-01-22](https://janycode.github.io/img/posts/React组件受控与通信/20260122120047193.gif)
 
 #### ② 发布订阅模式
 
@@ -945,7 +945,7 @@ class FilmDetail extends Component {
 
 效果：
 
-![chrome-capture-2026-01-22](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260122120047193.gif)
+![chrome-capture-2026-01-22](https://janycode.github.io/img/posts/React组件受控与通信/20260122120047193.gif)
 
 
 

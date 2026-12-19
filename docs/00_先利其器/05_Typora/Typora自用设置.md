@@ -32,7 +32,7 @@ Typora 中文官网地址：[https://typoraio.cn](https://typoraio.cn/)
 （2）输入 node_inject.exe 按回车，等待提示“**done!**”。
 （3）输入 license-gen.exe 按回车，等待显示序列号。
 
-![image-20251224104229529](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251224112052507.png)
+![image-20251224104229529](https://janycode.github.io/img/posts/Typora自用设置/20251224112052507.png)
 
 #### 打开typora激活
 
@@ -53,7 +53,7 @@ Typora 中文官网地址：[https://typoraio.cn](https://typoraio.cn/)
 2. 解压下载的 typora-vue-theme-master.zip 中的 `vue.css` 和 `vue-dark.css` 文件到下面的目录
 3. 文件 >> 偏好设置 >> 外观 >> 主题 >> 获取主题 >> **打开主题文件夹**
 
-![image-20200601093005044](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200601093005044.png)
+![image-20200601093005044](https://janycode.github.io/img/posts/Typora自用设置/image-20200601093005044.png)
 
 
 
@@ -83,7 +83,7 @@ csdn文章路径: https://blog.csdn.net/xxx/article/details/123
 
 F12开发者工具模式，复制文章内容的div为 outHTML：
 
-![image-20260113104745774](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113104747124.png)
+![image-20260113104745774](https://janycode.github.io/img/posts/Typora自用设置/20260113104747124.png)
 
 在线转md：
 

@@ -11,7 +11,7 @@ categories:
 - 03_JavaScript
 ---
 
-![image-20251212091516356](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212091527.png)
+![image-20251212091516356](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212091527.png)
 
 参考资料：
 
@@ -41,7 +41,7 @@ AJAX 仅仅组合了：
 - 浏览器内建的 XMLHttpRequest 对象（从 web 服务器请求数据）
 - JavaScript 和 HTML DOM（显示或使用数据）
 
-![image-20251212093008815](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212093010.png)
+![image-20251212093008815](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212093010.png)
 
 
 
@@ -70,7 +70,7 @@ XMLHttpRequest 对象的三个重要的属性：
 
 示例：
 
-> ![image-20251212104546805](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212104548.png)
+> ![image-20251212104546805](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212104548.png)
 >
 > 请求地址：http://localhost:5500/ajax/1.json
 >
@@ -163,7 +163,7 @@ https://api.pearktrue.cn/api/dailyhot/?title=百度
 
 效果：
 
-![chrome-capture-2025-12-12](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212104825.gif)
+![chrome-capture-2025-12-12](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212104825.gif)
 
 
 
@@ -219,7 +219,7 @@ Ajax下：
 >
 > 当前电脑已安装版本（VSCode中 `Alt + F12` 打开终端）：
 >
-> ![image-20251212111659796](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212111701.png)
+> ![image-20251212111659796](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212111701.png)
 >
 > 使用 npm 安装 json-server (-g 全局安装)：
 >
@@ -228,7 +228,7 @@ Ajax下：
 > json-server --version
 > ```
 >
-> ![image-20251212111735388](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212111736.png)
+> ![image-20251212111735388](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212111736.png)
 >
 > 此时使用命令 `json-server --version` 如果报错的话，则需要修改一下windows本机的脚本执行策略（允许执行脚本命令）
 >
@@ -237,11 +237,11 @@ Ajax下：
 > Set-ExecutionPolicy RemoteSigned   //修改执行策略
 > ```
 >
-> ![image-20251212112108851](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212112110.png)
+> ![image-20251212112108851](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212112110.png)
 >
 > 再次验证（已OK）：
 >
-> ![image-20251212112215485](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212112216.png)
+> ![image-20251212112215485](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212112216.png)
 >
 > 
 >
@@ -286,15 +286,15 @@ test.json
 json-server .\test.json --watch
 ```
 
-![image-20251212112718710](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212112719.png)
+![image-20251212112718710](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212112719.png)
 
 浏览器查看：
 
-![image-20251212112814447](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212112815.png)
+![image-20251212112814447](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212112815.png)
 
 浏览器查看api接口：
 
-![image-20251212112835004](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212112835.png)
+![image-20251212112835004](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212112835.png)
 
 
 
@@ -707,7 +707,7 @@ index.html
 
 效果：
 
-![chrome-capture-2025-12-12](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212181349.gif)
+![chrome-capture-2025-12-12](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212181349.gif)
 
 
 
@@ -921,7 +921,7 @@ Promise.all([q1, q2]).then(res => {
 
 效果：
 
-![image-20251212193035937](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251212193037.png)
+![image-20251212193035937](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251212193037.png)
 
 
 
@@ -1257,7 +1257,7 @@ then: {...}
 
 第一个 .then 固定返回的数据格式 Response：
 
-![image-20251213111749835](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251213111757.png)
+![image-20251213111749835](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251213111757.png)
 
 
 
@@ -1728,7 +1728,7 @@ fetch("http://localhost:3000/goods", {
 
 #### 代码：
 
-![image-20251215113202261](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251215113203.png)
+![image-20251215113202261](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251215113203.png)
 
 list.html
 
@@ -1952,7 +1952,7 @@ ul img{
 
 效果：
 
-![chrome-capture-2025-12-15](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251215113702.gif)
+![chrome-capture-2025-12-15](https://janycode.github.io/img/posts/Ajax-Promise-fetch/20251215113702.gif)
 
 
 

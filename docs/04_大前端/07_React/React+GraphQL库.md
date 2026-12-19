@@ -10,7 +10,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React-GraphQL库/20260128100650181.png)
 
 参考：
 
@@ -92,7 +92,7 @@ app.listen(3000)
 
 使用 node/node-dev/nodemon 启动后就可以请求接口 http://localhost:3000/graphql
 
-![image-20260128103802400](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128103803429.png)
+![image-20260128103802400](https://janycode.github.io/img/posts/React-GraphQL库/20260128103803429.png)
 
 
 
@@ -188,7 +188,7 @@ app.use("/graphql", graphqlHttp({
 app.listen(3000)
 ```
 
-![image-20260128110033807](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128110034902.png)
+![image-20260128110033807](https://janycode.github.io/img/posts/React-GraphQL库/20260128110034902.png)
 
 
 
@@ -270,7 +270,7 @@ app.use("/graphql", graphqlHttp({
 app.listen(3000)
 ```
 
-![image-20260128112028435](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128112029833.png)
+![image-20260128112028435](https://janycode.github.io/img/posts/React-GraphQL库/20260128112029833.png)
 
 
 
@@ -361,7 +361,7 @@ app.use("/graphql", graphqlHttp({
 app.listen(3000)
 ```
 
-![image-20260128121154313](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128121156284.png)
+![image-20260128121154313](https://janycode.github.io/img/posts/React-GraphQL库/20260128121156284.png)
 
 
 

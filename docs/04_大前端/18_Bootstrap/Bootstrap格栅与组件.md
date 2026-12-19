@@ -9,7 +9,7 @@ categories:
 - 18_Bootstrap
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/Bootstrap格栅与组件/20251128131801.png)
 
 参考资料：
 
@@ -54,7 +54,7 @@ https://v5.bootcss.com/docs/getting-started/contents/
 </html>
 ```
 
-![image-20251216180230967](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216180232.png)
+![image-20251216180230967](https://janycode.github.io/img/posts/Bootstrap格栅与组件/20251216180232.png)
 
 
 
@@ -65,7 +65,7 @@ https://v5.bootcss.com/docs/getting-started/contents/
   * `12栅格`布局，总比例数字加起来为12，比如分 4列，就是 3:3:3:3 就可以实现均分4列。
 * 弹性盒布局：参考：https://v5.bootcss.com/docs/layout/columns/
 
-![image-20251216181431309](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216181432.png)
+![image-20251216181431309](https://janycode.github.io/img/posts/Bootstrap格栅与组件/20251216181432.png)
 
 响应式示例：
 

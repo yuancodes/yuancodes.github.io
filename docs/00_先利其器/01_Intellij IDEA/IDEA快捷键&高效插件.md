@@ -12,7 +12,7 @@ categories:
 ---
 
 ### IDEA 生成 war 包
-![image-20230316112703789](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112704.png)
+![image-20230316112703789](https://janycode.github.io/img/posts/IDEA快捷键-高效插件/20230316112704.png)
 1. 配置：
 **Project Structure**图标 >> **Artifacts** >> `+` 新增**Web Application: Arichive**选择当前项目**xxx:war** >> OK
 2. 生成：
@@ -22,10 +22,10 @@ categories:
 
 ### IDEA 生成 UML 类图
 
-![image-20230316111906745](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316111907.png)
+![image-20230316111906745](https://janycode.github.io/img/posts/IDEA快捷键-高效插件/20230316111907.png)
 
 ### IDEA 常用 快捷键
-![image-20230316111922215](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316111923.png)
+![image-20230316111922215](https://janycode.github.io/img/posts/IDEA快捷键-高效插件/20230316111923.png)
 
 快速单元测试快捷键: **`Ctrl+Shift+T` --> create new test ** 然后选择对应的方法进行测试就好了。
 
@@ -33,7 +33,7 @@ categories:
 
 
 ### IDEA 高效 插件
-![image-20230316112440714](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112441.png)
+![image-20230316112440714](https://janycode.github.io/img/posts/IDEA快捷键-高效插件/20230316112441.png)
 
 > 自用存留最久的插件列表：
 >
@@ -57,7 +57,7 @@ categories:
 
 ### IDEA /** 自动方法注释
 
-![image-20220519225928665](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220519225937.png)
+![image-20220519225928665](https://janycode.github.io/img/posts/IDEA快捷键-高效插件/20220519225937.png)
 
 Template text：
 
@@ -80,7 +80,7 @@ groovyScript("def result = '';def params = \"${_1}\".replaceAll('[\\\\[|\\\\]|\\
 
 > 最好的方式使用插件：Easy Javadoc 一键生成java代码注释，包含类、属性、方法
 
-![image-20230316112335649](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316112336.png)
+![image-20230316112335649](https://janycode.github.io/img/posts/IDEA快捷键-高效插件/20230316112336.png)
 
 Method Template:
 
@@ -101,8 +101,8 @@ Method Template:
 
 可以关联任何支持的脚本。
 
-![65d3ffcae34fb92f2ecce15364683cf3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260427220328979.png)
+![65d3ffcae34fb92f2ecce15364683cf3](https://janycode.github.io/img/posts/IDEA快捷键-高效插件/20260427220328979.png)
 
-![8f5be980d4c4d5de9594e6ac598da3c8](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260427220340827.png)
+![8f5be980d4c4d5de9594e6ac598da3c8](https://janycode.github.io/img/posts/IDEA快捷键-高效插件/20260427220340827.png)
 
 > spotless -> maven 支持的统一格式化插件，需 pom 中单独配置。

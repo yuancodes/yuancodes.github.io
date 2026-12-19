@@ -19,13 +19,13 @@ categories:
 
 参考资料：https://www.yisu.com/zixun/1138.html
 
-![image-20220127112845609](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127112846.png)
+![image-20220127112845609](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220127112846.png)
 
 # CI/CD的开发流程
 
 **开发流程：**编码 -> 构建 -> 集成 -> 测试 -> 交付 -> 部署
 
-![image-20230624111535488](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230624111536.png)
+![image-20230624111535488](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20230624111536.png)
 
 ### 一、Jenkins安装和配置
 
@@ -66,9 +66,9 @@ categories:
   654321
 ```
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130112630.png)
+![Image](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220130112630.png)
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130112638.png)
+![Image](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220130112638.png)
 
 
 
@@ -98,17 +98,17 @@ categories:
   6.2 源码管理：需安装 Git 插件、安装 SVN 插件(看源码位置)、安装 Generic Webhook Trigger 插件
 ```
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130112803.png)
+![Image](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220130112803.png)
 
 源码管理 - 构建触发器 - 构建 - 构建后操作通知
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130112818.png)
+![Image](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220130112818.png)
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130112824.png)
+![Image](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220130112824.png)
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130112828.png)
+![Image](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220130112828.png)
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130112834.png)
+![Image](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220130112834.png)
 
 ### 三、Jenkins权限管理
 
@@ -132,13 +132,13 @@ categories:
 
 管理角色：
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130112955.png)
+![Image](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220130112955.png)
 
 分配角色：
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130113031.png)
+![Image](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220130113031.png)
 
 测试dev用户：
 
-![Image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220130113045.png)
+![Image](https://janycode.github.io/img/posts/Docker-Jenkins持续集成/20220130113045.png)
 

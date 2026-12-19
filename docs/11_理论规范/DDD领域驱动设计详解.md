@@ -24,7 +24,7 @@ categories:
 
 假如你的公司叫“智学公司”，公司的主营业务是做知识付费，这个知识付费的产品叫做“智慧课堂”（名字是ChatGPT帮我起的）
 
-![image-20230617185452069](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617185453.png)
+![image-20230617185452069](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230617185453.png)
 
 公司会邀请一些业界专家来当作者，作者会在“智慧课堂”中开设课程专栏，用户可以选择自己感兴趣的专栏进行付费订阅，用户可以阅读订阅过的专栏文稿。“智学公司”会根据最初的合同给作者佣金分成。
 
@@ -42,7 +42,7 @@ categories:
 
 ### 1.2 行文逻辑
 
-![image-20230617185525156](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617185526.png)
+![image-20230617185525156](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230617185526.png)
 
 ### 1.3 MVC模式
 
@@ -50,7 +50,7 @@ categories:
 
 拿大家熟悉的MVC模式举例，这里的Model是数据库模型，业务逻辑在Controller中实现（一般会由Service来辅助实现），View层主要负责视图展示。
 
-![image-20230617185556817](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617185557.png)
+![image-20230617185556817](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230617185557.png)
 
 对于业务逻辑不复杂的软件开发，MVC是简单高效的方法。但是随着业务逻辑愈来愈复杂，MVC会开始力不从心。主要体现在这几个方面：
 
@@ -104,7 +104,7 @@ categories:
 
 以“智慧课堂”商业模式中的这句话“用户可以选择自己感兴趣的专栏进行付费订阅”，进行简单的建模。
 
-![image-20230617185707194](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617185708.png)
+![image-20230617185707194](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230617185708.png)
 
 根据这个模型，可以形成统一语言：
 
@@ -133,7 +133,7 @@ categories:
 
 在DDD中可以分为战略设计和战术设计，各自包含的内容如下图所示：
 
-![image-20230617190031641](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617190032.png)
+![image-20230617190031641](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230617190032.png)
 
 战略设计指的是对整个领域进行分析和规划，确定领域中的概念、业务规则和领域边界等基础性问题。在战略设计中，需要对领域进行全面的了解和分析，探究业务的规则和本质，并且需要考虑到领域的未来发展趋势和可能的变化。`领域、子域和限界上下文属于战略设计的范畴`。
 
@@ -204,7 +204,7 @@ categories:
 
 领域、子域、限界上下文、聚合都是用来表示一个业务范围，那他们的关系是怎样的呢？领域、子域、限界上下文属于战略设计，而聚合属于战术设计，聚合的范围是小于前三者的，范围大小图如下：
 
-![image-20230617190720257](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617190721.png)
+![image-20230617190720257](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230617190721.png)
 
 #### 工厂
 
@@ -264,7 +264,7 @@ categories:
 
 事件风暴通过事件、命令与策略之间的响应关系来组织逻辑。它定义了一套彩色贴纸的”语法”: 不同颜色的贴纸都有定义。浅黄色代表角色(Actor)、蓝色表示命令(Command)、粉色代表业务规则(Policy)、紫色代表系统（System）、橙色代表事件（Event）, 绿色表示阅读模型(Read Model)、红色代表热点问题(HotSpot)。
 
-![image-20230617190837953](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617190838.png)
+![image-20230617190837953](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230617190838.png)
 
 每种语法的具体含义如下：
 
@@ -314,7 +314,7 @@ categories:
 
 追问unhappy path梳理出业务的完整视图，当大家发现新事件的速度接近停滞的时候，就应进入梳理业务规则的阶段了。
 
-![image-20230617190943014](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617190943.png)
+![image-20230617190943014](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230617190943.png)
 
 ###### 第二步：业务规则（粉色贴纸）
 
@@ -349,7 +349,7 @@ categories:
 
 邀请一名现场成员，按事件发生的时间顺序串讲业务，过程中，听众注意到不一致的地方，提出问题；大家一起讨论，调整相关的事件、逻辑来达成一致。
 
-![image-20230618093007393](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618093008.png)
+![image-20230618093007393](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618093008.png)
 
 ###### 第六步：产出架构
 
@@ -361,7 +361,7 @@ categories:
 
 但是事件风暴也有一些不足之处，一方面是事件风暴的模式偏重，需要不同角色的成员集体参与，涉及的人员多、流程长。另一方面，也是最关键的一点，事件风暴的成功关键在于收敛逻辑。
 
-![image-20230618093035640](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618093036.png)
+![image-20230618093035640](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618093036.png)
 
 在发散阶段，所有参与者可以天马行空。不过这样的方法在产生有效信息的同时，也会产生大量的噪音。但是在收敛阶段，则会按照某一逻辑主线，合并相似概念，过滤无用信息。那么可以很容易地想到，如果主持人采用不同的逻辑去收敛事件，最后获得的结果也可能不尽相同。
 
@@ -398,11 +398,11 @@ categories:
 * 参与方 party-place-thing
 * 描述 description
 
-![image-20230618093737296](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618093738.png)
+![image-20230618093737296](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618093738.png)
 
 #### 四色建模法操作流程
 
-![image-20230618093931174](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618093932.png)
+![image-20230618093931174](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618093932.png)
 
 - Step1: **寻找关键现金往来**，构造一个凭证表示它。然后在凭证上罗列关键数据项，主要有发生的时间点、金额等
 - Step2: **针对每一项关键数据项，寻找它的来源**。来源只能有三个：用户输入，由前序凭证提供，或者根据算法计算。需要以此为依据去寻找前序凭证
@@ -421,7 +421,7 @@ categories:
 
 首先需要思考一下在“智慧课堂”专栏的模型中，有哪些现金往来（Payment 和 Commission Payment）？很容易想到的就是读者购买专栏以及专栏作者分成这两项，构造的模型如下：
 
-![image-20230618094137800](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094138.png)
+![image-20230618094137800](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094138.png)
 
 如图所示，构造了两个凭证去表示这两个现金往来，然后分别列出它们的关键数据项：时间点和金额。接着就可以开始追溯前序凭证了。
 
@@ -429,19 +429,19 @@ categories:
 
 它的关键数据项金额（amount）显然不可能由读者输入，而应该由前序凭证提供。支付的前序凭证是什么呢？是订单，因为是针对订单进行支付的。因此支付的金额应该与订单的金额相等。而订单的金额显然也不可能是由读者输入的，那么订单的前序凭证是什么呢？是专栏报价，订单的金额应该与专栏报价相等。那报价哪里来的呢？是由编辑输入的。到此为止，就完成了一条完整的追溯，如图所示：
 
-![image-20230618094219765](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094220.png)
+![image-20230618094219765](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094220.png)
 
 在寻找完前序凭证之后，Payment 有什么履约凭证吗？那要看一看，从客户那里收到的钱表示了什么权责。根据业务上下文，读者购买的是阅读专栏的权利，那么就需要一个凭证表示读者可以在后续阅读对应专栏里的内容。
 
 于是可以引入凭证订阅（Subscription），它具有关键数据项开始时间（start_time），也就是从何时开始，用户可以阅读对应专栏的内容。知道这个时间必须晚于支付完成，不能允许读者在支付完成前就阅读专栏，哪怕早一毫秒都不行：
 
-![image-20230618094240142](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094241.png)
+![image-20230618094240142](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094241.png)
 
 现在再来看专栏作者分成，和上面支付单类似，佣金支付单也有一个前序凭证，是佣金。 这里的难点在于佣金的关键数据项金额（amount）。显然不可能让作者自己输入要提取多少分成。这个分成通常是按某个规定好的时间段作为账期，比如每月一次，或者每季度一次。然后按照账期找到所有账期内读者购买的凭证，求出总销售金额，然后再按约定好的分成比例，计算作者的分成。
 
 不过这里就有一些数据项来路不明了：分成比例（percentage）、账期日（payment days）和上次分成付款日（last paid）。那么如果往前追溯，可以发现包含分成比例、账期日的凭证，是专栏撰写合同，而上次分成付款日则是通过计算得到的（分成支付凭证中最晚的那个。如果没有，则默认是合同签约日）。于是可以得到：
 
-![image-20230618094311564](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094312.png)
+![image-20230618094311564](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094312.png)
 
 到此为止，获得了一条由通过关键数据项彼此关联的凭证链，同时也是领域事件流。这条凭证链表示了从作者签约、专栏定价、读者付费、作者分成的全过程，捕捉了“智慧课堂”专栏这项业务的收入流，称之为业务的脊梁（Backbone of the business）。
 
@@ -449,13 +449,13 @@ categories:
 
 接下来寻找与凭证相关的角色，然后再寻找能够扮演这些角色的参与者，以及与凭证相关的标的物，如图所示：
 
-![image-20230618094344850](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094347.png)
+![image-20230618094344850](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094347.png)
 
 ##### 获得领域模型
 
 按照关键数据项间的关联，将模型连在一起，稍加润色，就能得到领域模型了：
 
-![image-20230618094414259](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094415.png)
+![image-20230618094414259](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094415.png)
 
 ##### 验证业务脊梁以及领域模型的有效性
 
@@ -491,7 +491,7 @@ categories:
 
 从前面的四色建模法中，已经得到了领域模型，稍加整理后得到下图：
 
-![image-20230618094532874](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094533.png)
+![image-20230618094532874](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094533.png)
 
 读者、编辑以及作者都可以看做是用户，但是三者在系统中所从事的动作，拥有的能力差异巨大，用户的共性仅体现在登录等极少数场景，因此本文建模更倾向于将“读者”、“编辑”以及“作者”视为三个独立的模型。下文中将不再出现“用户”。
 
@@ -499,7 +499,7 @@ categories:
 
 针对上面的领域模型进行子域划分，子域划分时尽量要体现出聚合根，因此子域往往只包含一到两个领域模型，子域中的实体会以值对象的方式聚合其他子域的实体。子域划分如下图：
 
-![image-20230618094553665](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094554.png)
+![image-20230618094553665](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094554.png)
 
 根据子域对于业务重要性的不同，可以分为核心域、支撑域和通用域：
 
@@ -515,7 +515,7 @@ categories:
 
 限界上下文中划分的一个技巧就是考虑一个完整的业务流程，保证这个业务流程所涉及的领域都在一个限界上下文中，例如“专栏订阅上下文”中包含了用户订阅这个业务流程的关键领域对象。
 
-![image-20230618094613245](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094613.png)
+![image-20230618094613245](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094613.png)
 
 限界上下文是指导微服务系统拆分的依据，上图中根据限界上下文的划分，需要拆分成5个微服务系统，分别是 专栏订阅系统、专栏信息系统、签约分佣系统、金融系统以及用户信息系统。
 
@@ -531,33 +531,33 @@ categories:
 
 用例图可以清晰的表示出系统的功能，例如针对专栏订阅系统，用例图如下：
 
-![image-20230618094640527](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094641.png)
+![image-20230618094640527](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094641.png)
 
 ##### 状态机
 
 逻辑清晰的状态机是刻画实体生命周期的关键，例如针对专栏订阅系统，状态机如下：
 
-![image-20230618094733522](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094734.png)
+![image-20230618094733522](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094734.png)
 
-![image-20230618094746158](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094746.png)
+![image-20230618094746158](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094746.png)
 
 ##### 活动图
 
 活动图也叫流程图，是用来展示具体的业务流程，可以描述清楚业务具体的处理逻辑，一般流程图采用泳道图的形式表达。例如订阅和取消订阅的流程图如下：
 
-![image-20230618094804806](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094805.png)
+![image-20230618094804806](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094805.png)
 
 ##### 时序图
 
 时序图描述了完成某个业务流程，系统中各个对象之间的交互过程和消息传递序列，时序图可以帮助厘清系统间的依赖和调用。例如订阅的时序图如下：
 
-![image-20230618094825746](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094826.png)
+![image-20230618094825746](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094826.png)
 
 ##### ER图
 
 ER图是描述的数据库建模，可用于直接指导数据库建表。对于习惯面向数据库模型编程的工程师来说，可能画ER图是需求研发的第一步，但是在领域驱动设计中，ER图只是仓储实施细节，只会在领域建模完成后才进行ER设计。 例如专栏订阅域中ER图如下：
 
-![image-20230618094845289](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094846.png)
+![image-20230618094845289](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094846.png)
 
 
 
@@ -567,13 +567,13 @@ ER图是描述的数据库建模，可用于直接指导数据库建表。对于
 
 上文在“限界上下文划分”一节中建议分成5个微服务。为了尽可能演示出分布式业务系统，但同时又不至于让示例工程太复杂，在演示工程中就只分为两个应用，本文重点演示“专栏订阅”中的实践，将其他限界上下文统一放到了“smart-classroom-misc”系统中。
 
-![image-20230618094919365](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094920.png)
+![image-20230618094919365](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094920.png)
 
 ##### 应用模块分层
 
 在每个微服务应用分层有多种方法，一个核心原则就是“`高内聚，低耦合`”，本文参考COLA架构并结合实际工作经验，总结了如下的应用分层：
 
-![image-20230618094950329](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618094951.png)
+![image-20230618094950329](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618094951.png)
 
 ##### 基本思想
 
@@ -746,7 +746,7 @@ XXConfiguration是应用中的配置类，各层负责自己层的配置，例�
 
 各种类型的对象及Bean所处位置如下图所示：
 
-![image-20230618104055189](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230618104055.png)
+![image-20230618104055189](https://janycode.github.io/img/posts/DDD领域驱动设计详解/20230618104055.png)
 
 ##### 方法命名【建议】
 

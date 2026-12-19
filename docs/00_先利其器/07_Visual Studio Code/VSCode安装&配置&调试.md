@@ -14,7 +14,7 @@ categories:
 
 
 
-![image-20220212163939405](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220212163940.png)
+![image-20220212163939405](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20220212163940.png)
 
 参考资料(官网)：https://code.visualstudio.com/
 
@@ -37,28 +37,28 @@ categories:
 ### 1.3 配置中文
 
 1. 使用快捷键组合【Ctrl+Shift+p】，在搜索框中输入“configure display language”，选择 `Install Additional Languages`回车
-   ![image-20220212164305619](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220212164306.png)
+   ![image-20220212164305619](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20220212164306.png)
 2. 选择第一个默认的就是中文简体
-   ![image-20220212164414893](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220212164416.png)
-   ![image-20220212164436693](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220212164437.png)
+   ![image-20220212164414893](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20220212164416.png)
+   ![image-20220212164436693](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20220212164437.png)
 
 ### 1.4 使用技巧
 
 * 新建.html文件后，输入英文 `!` 然后 TAB，可以快速新建 html 默认页面结构模板。
 
-  ![image-20220212164608039](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220212164609.png)
+  ![image-20220212164608039](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20220212164609.png)
 
-  ![image-20220212164553341](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220212164554.png)
+  ![image-20220212164553341](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20220212164554.png)
 
 * 快速在编辑器中预览当前代码的效果，只需要 `Ctrl+Shift+X` 搜索 `live server(即端口为 5500 的本地web服务器)` ，默认安装第一个即可，右键在编辑器中即可看到。
 
-  ![image-20220212165445258](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220212165446.png)
+  ![image-20220212165445258](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20220212165446.png)
 
-  ![image-20220212165714680](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220212165716.png)
+  ![image-20220212165714680](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20220212165716.png)
 
 * 配置快捷键方案为 IDEA 方案，需要安装插件 `IntelliJ IDEA Keybindings`，无需重启即可生效
 
-  ![image-20220213092801032](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220213092802.png)
+  ![image-20220213092801032](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20220213092802.png)
 
 * 推荐插件 `Microsoft Edge Tools for VS Code`,  在VS Code中使用 Edge 进行调试（有 Live Server 可作为替代）, 安装后工具在左侧栏
 * Vue 代码提示插件 `Vue 2 Snippets` 和 `VueHelper`
@@ -67,7 +67,7 @@ categories:
 
 打开同步：默认修改的配置和安装的插件都会进行同步
 
-![image-20220213120413155](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220213120415.png)
+![image-20220213120413155](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20220213120415.png)
 
 
 
@@ -75,7 +75,7 @@ categories:
 
 F12 开发者工具：
 
-![image-20251205105557876](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251205105605.png)
+![image-20251205105557876](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20251205105605.png)
 
 
 
@@ -107,7 +107,7 @@ taskkill /F /PID 1234  # 1234是占用端口的进程PID
 
 ### 3.2 在继承终端打开没反应
 
-![image-20251222150952910](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251222150954.png)
+![image-20251222150952910](https://janycode.github.io/img/posts/VSCode安装-配置-调试/20251222150954.png)
 
 
 

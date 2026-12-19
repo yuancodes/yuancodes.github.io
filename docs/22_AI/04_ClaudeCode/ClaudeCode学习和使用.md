@@ -2,7 +2,7 @@
 order: 1
 title: ClaudeCode学习和使用
 date: 2026-01-22 23:35:05
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260725193855771.png
+index_img: https://janycode.github.io/img/posts/ClaudeCode学习和使用/20260725193855771.png
 tags:
   - ai
   - 大模型
@@ -12,7 +12,7 @@ categories:
   - 04_ClaudeCode
 ---
 
-![image-20260725193854305](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260725193855771.png)
+![image-20260725193854305](https://janycode.github.io/img/posts/ClaudeCode学习和使用/20260725193855771.png)
 
 参考资料：
 
@@ -248,21 +248,21 @@ LLM 经常默默选择一种解释然后执行。这个原则强制明确推理�
 
 ### 三大文件
 
-![d16c7c425b42b4fc76066f87cb0a7572](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260427215818847.png)
+![d16c7c425b42b4fc76066f87cb0a7572](https://janycode.github.io/img/posts/ClaudeCode学习和使用/20260427215818847.png)
 
-![399e6a0627db7402fcffb730fc781906](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260427215827678.png)
+![399e6a0627db7402fcffb730fc781906](https://janycode.github.io/img/posts/ClaudeCode学习和使用/20260427215827678.png)
 
 * **CLAUDE.md**
 
-![9ae99973df6193dfe220f6c9c368618c](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260427215706464.png)
+![9ae99973df6193dfe220f6c9c368618c](https://janycode.github.io/img/posts/ClaudeCode学习和使用/20260427215706464.png)
 
 * **settings.json**
 
-![a9270577532d422b42a954d0793b2caf](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260427215724982.png)
+![a9270577532d422b42a954d0793b2caf](https://janycode.github.io/img/posts/ClaudeCode学习和使用/20260427215724982.png)
 
 * **rules/**
 
-![e16f38daa54384d801db629e9d8c6403](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260427215739860.png)
+![e16f38daa54384d801db629e9d8c6403](https://janycode.github.io/img/posts/ClaudeCode学习和使用/20260427215739860.png)
 
 
 
@@ -302,7 +302,7 @@ LLM 经常默默选择一种解释然后执行。这个原则强制明确推理�
 
 设置 ClaudeCode 默认语言为中文。
 
-![image-20260426120153286](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260426120156759.png)
+![image-20260426120153286](https://janycode.github.io/img/posts/ClaudeCode学习和使用/20260426120156759.png)
 
 如果不达预期，就使用提示词让其记住，以后本项目的所有对话全部使用中文，包括文档。
 
@@ -344,11 +344,11 @@ claude-code-project/
 
 认准 `Claude Code [Beta]` 为官方插件。
 
-![image-20260426120951789](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260426120953352.png)
+![image-20260426120951789](https://janycode.github.io/img/posts/ClaudeCode学习和使用/20260426120953352.png)
 
 MCP 需要 IDEA 2026版本（注意同版本的 jetBrain 的产品都需要爆破）
 
-![image-20260426121631166](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260426121633985.png)
+![image-20260426121631166](https://janycode.github.io/img/posts/ClaudeCode学习和使用/20260426121633985.png)
 
 
 

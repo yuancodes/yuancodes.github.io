@@ -10,7 +10,7 @@ categories:
 - 05_限流降级
 ---
 
-![image-20200731140445075](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200731143429.png)
+![image-20200731140445075](https://janycode.github.io/img/posts/Sentinel/20200731143429.png)
 
 官网地址：https://github.com/alibaba/Sentinel/releases
 
@@ -26,7 +26,7 @@ Sentinel:阿里巴巴开源的服务容错框架，也叫：流量防卫兵。�
 
 介绍信息：https://github.com/alibaba/Sentinel/wiki/%E4%BB%8B%E7%BB%8D
 
-![image-20200815230043664](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815230044.png)
+![image-20200815230043664](https://janycode.github.io/img/posts/Sentinel/20200815230044.png)
 
 
 
@@ -58,7 +58,7 @@ Sentinel 控制台提供一个轻量级的控制台，它提供机器发现、�
 
 > ps：默认没有任何监控，需要访问对应的服务接口才会有监控（如从网关访问或消费者接口访问）
 
-![image-20200731141523302](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200731141525.png)
+![image-20200731141523302](https://janycode.github.io/img/posts/Sentinel/20200731141525.png)
 
 
 
@@ -137,4 +137,4 @@ feign:
 4. 测试
     必须请求一次才能看到对应请求被监控的效果。
 
-![image-20200801094723956](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200801094725.png)
+![image-20200801094723956](https://janycode.github.io/img/posts/Sentinel/20200801094725.png)

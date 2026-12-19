@@ -15,7 +15,7 @@ categories:
 
 ### 1. JDBC 封装连接数据库工具类
 
-![image-20230316140738757](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140739.png)
+![image-20230316140738757](https://janycode.github.io/img/posts/ORM封装DAO思想/20230316140739.png)
 #### 1.1 可重用方式
 封装了获取连接、释放资源两个方法：
 public static Connection `getConnection`( )
@@ -271,4 +271,4 @@ public class StuDaoImpl {
 
 
 看我一张图，胜写10行码！
-![image-20230316140806732](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140807.png)
+![image-20230316140806732](https://janycode.github.io/img/posts/ORM封装DAO思想/20230316140807.png)

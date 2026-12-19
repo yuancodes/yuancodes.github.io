@@ -12,7 +12,7 @@ categories:
 
 
 
-![image-20200815225425196](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815225426.png)
+![image-20200815225425196](https://janycode.github.io/img/posts/OSS对象存储/20200815225426.png)
 
 
 
@@ -22,7 +22,7 @@ OSS对象存储API：https://help.aliyun.com/document_detail/32011.html
 
 ### 1. 简介
 
-![image-20200801135730021](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200801135756.png)
+![image-20200801135730021](https://janycode.github.io/img/posts/OSS对象存储/20200801135756.png)
 
 ### 2. Demo
 

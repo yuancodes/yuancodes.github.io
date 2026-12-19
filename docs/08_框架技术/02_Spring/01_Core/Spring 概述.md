@@ -13,7 +13,7 @@ categories:
 
 
 
-![LOGO](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200617144911.png)
+![LOGO](https://janycode.github.io/img/posts/Spring-概述/20200617144911.png)
 
 
 
@@ -37,7 +37,7 @@ Spring 是由 Rod Johnson 组织和开发的一个分层的 Java SE/EE full-stac
 - 控制反转(IOC)：松耦合。依赖被注入到对象，而不是创建或寻找依赖对象。
 - 面向切面编程(AOP)： 把应用的业务逻辑与系统的服务分离开来。消除样板式代码.
 
-![spring中的编程思想](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104910.png)
+![spring中的编程思想](https://janycode.github.io/img/posts/Spring-概述/20231224104910.png)
 
 
 
@@ -51,7 +51,7 @@ Spring 是由 Rod Johnson 组织和开发的一个分层的 Java SE/EE full-stac
 6. 如果 bean 的 scope 是 singleton（单例），会重用，将这个 bean 放到一个 map 里，每次用都先从这个 map 里面找。
 7. 如果 scope 是 session，则该 bean 会放到 session 里面。
 
-![spring中常用设计模式和场景](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20231224104943.png)
+![spring中常用设计模式和场景](https://janycode.github.io/img/posts/Spring-概述/20231224104943.png)
 
 
 
@@ -77,14 +77,14 @@ Spring 是由 Rod Johnson 组织和开发的一个分层的 Java SE/EE full-stac
   * Spring Context
   * Spring Web MVC
 
-  ![image-20230606215438733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230606215440.png)
+  ![image-20230606215438733](https://janycode.github.io/img/posts/Spring-概述/20230606215440.png)
 
 * **Spring 体系结构**
   分层架构，20个模块。
 
 | Spring 分层结构，包含 20 个模块                              |
 | :------------------------------------------------------------: |
-| ![1545011849499-spring框架结构](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200617144906.png) |
+| ![1545011849499-spring框架结构](https://janycode.github.io/img/posts/Spring-概述/20200617144906.png) |
 
 
 
@@ -95,7 +95,7 @@ Spring 是由 Rod Johnson 组织和开发的一个分层的 Java SE/EE full-stac
   * **Context** ：建立在 Core 和 Beans 模块的基础之上， 是访问定义和配置的任何对象的媒介。其中ApplicationContext 接口是上下文模块的焦点。
   * **Context-support** ：提供对第三方库嵌入 Spring 应用的集成支持， 比如缓存(Eh Cache、Guava、J Cache) 、邮件服务(JavaMail) 、任务调度(Common J、Quartz) 和模板引擎(FreeMarker、JasperReports、速率) 。
   * **SpEL** ：Spring 3.0+提供，Spring Expression Language支持，是运行时查询和操作对象图的强大的表达式语言。
-    ![image-20200601234349015](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200601234349015.png)
+    ![image-20200601234349015](https://janycode.github.io/img/posts/Spring-概述/image-20200601234349015.png)
 * **`Data Access/Integration` - 数据集成访问**
   包括 JDBC、ORM、OXM、JMS 和 Transactions 模块。
   * **JDBC**：抽象层，简化数据库操作。

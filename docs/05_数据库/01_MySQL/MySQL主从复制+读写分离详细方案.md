@@ -11,7 +11,7 @@ categories:
 - 01_MySQL
 ---
 
-![image-20200812132737977](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200812132738.png)
+![image-20200812132737977](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20200812132738.png)
 
 > 正常情况下，只要当单机真的顶不住压力了才会集群，不要一上来就集群，没这个必要。有关于软件的东西都是越简单越好，复杂都是形势所迫。
 >
@@ -29,7 +29,7 @@ categories:
 
 ## 1.2mysql主从复制的工作过程
 
-![image-20230223153753599](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223153755.png)
+![image-20230223153753599](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223153755.png)
 
 
 
@@ -315,7 +315,7 @@ setenforce 0
 
 ## 3.3搭建MySQL主从复制
 
-![image-20230223154017562](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154018.png)
+![image-20230223154017562](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154018.png)
 
 ### 3.3.1搭建时间同步（主服务器：192.168.145.10）
 
@@ -348,7 +348,7 @@ service ntpd start
 yum install ntp -y
 ```
 
-![image-20230223154108789](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154109.png)
+![image-20230223154108789](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154109.png)
 
 
 
@@ -361,7 +361,7 @@ server 127.127.137.0   #设置本地时钟源
 fudge 127.127.137.0 stratum 8  #设置时间层级为8 限制在15 以内
 ```
 
-![image-20230223154143317](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154144.png)
+![image-20230223154143317](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154144.png)
 
 
 
@@ -372,7 +372,7 @@ fudge 127.127.137.0 stratum 8  #设置时间层级为8 限制在15 以内
 service ntpd start
 ```
 
-![image-20230223154159087](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154200.png)
+![image-20230223154159087](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154200.png)
 
 
 
@@ -412,7 +412,7 @@ yum install ntp -y
 yum install ntpdate -y
 ```
 
-![image-20230223154254426](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154255.png)
+![image-20230223154254426](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154255.png)
 
 
 
@@ -423,7 +423,7 @@ yum install ntpdate -y
 service ntpd start
 ```
 
-![image-20230223154325643](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154326.png)
+![image-20230223154325643](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154326.png)
 
 
 
@@ -434,7 +434,7 @@ service ntpd start
 /usr/sbin/ntpdate 192.168.145.10
 ```
 
-![image-20230223154345396](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154346.png)
+![image-20230223154345396](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154346.png)
 
 
 
@@ -446,7 +446,7 @@ crontab -e
 */30 * * * *  /usr/sbin/ntpdate 192.168.145.10
 ```
 
-![image-20230223154416779](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154417.png)
+![image-20230223154416779](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154417.png)
 
 从mysql服务器192168.145.12上的配置（与上文配置相同）
 
@@ -524,7 +524,7 @@ binlog_format=MIXED       #二进制日志格式为MIXED
 log-slave-updates=true    #开启从服务器同步
 ```
 
-![image-20230223154536462](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154537.png)
+![image-20230223154536462](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154537.png)
 
 
 
@@ -545,7 +545,7 @@ flush privileges; #刷新数据库
 show master status; #查看主服务器二进制文件
 ```
 
-![image-20230223154612671](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154613.png)
+![image-20230223154612671](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154613.png)
 
 ### 3.3.4配置从服务器（192.168.145 .21/192.168.145.12）
 
@@ -594,7 +594,7 @@ relay_log_recovery = 1                      #选配项
 #当 slave 从库宕机后，假如 relay-log 损坏了，导致一部分中继日志没有处理，则自动放弃所有未执行的 relay-log，并且重新从 master 上获取日志，这样就保证了relay-log 的完整性。默认情况下该功能是关闭的，将 relay_log_recovery 的值设置为 1 时， 可在 slave 从库上开启该功能，建议开启
 ```
 
-![image-20230223154711309](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223154712.png)
+![image-20230223154711309](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223154712.png)
 
 ②重启服务
 
@@ -614,7 +614,7 @@ change master to master_host='192.168.145.10',master_user='myslave',master_passw
 #配置同步，注意 master_log_file 和 master_log_pos 的值要与Master查询的一致，这里的是例子，每个人的都不一样
 ```
 
-![image-20230223155057278](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223155058.png)
+![image-20230223155057278](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223155058.png)
 
 ④启动同步
 
@@ -626,7 +626,7 @@ Slave_IO_Running: Yes    #负责与主机的io通信
 Slave_SQL_Running: Yes    #负责自己的slave mysql进程
 ```
 
-![image-20230223155109605](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223155110.png)
+![image-20230223155109605](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223155110.png)
 
 一般 Slave_IO_Running: Connecting/No 的可能性：
 
@@ -683,7 +683,7 @@ Slave_SQL_Running: Yes              #负责自己的slave mysql进程
 create database ceshi;
 ```
 
-![image-20230223155811178](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223155812.png)
+![image-20230223155811178](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223155812.png)
 
 
 
@@ -692,7 +692,7 @@ create database ceshi;
 show databases;
 ```
 
-![image-20230223155826595](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223155827.png)
+![image-20230223155826595](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223155827.png)
 
 注：如果需要新加入从服务器，需要先锁住主服务器（防止别人写入数据造成数据丢失），然后将主服务器的数据全部备份到新的从服务器上，然后在新添加的从服务器上 master_log_file 和 master_log_pos 的值是最新的。
 
@@ -745,7 +745,7 @@ java -version
 
 ①下载 安装包
 
-![image-20230223160035044](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160036.png)
+![image-20230223160035044](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160036.png)
 
 ②把jdk复制到/usr/local下
 
@@ -761,7 +761,7 @@ cd /usr/local/
 ./jdk-6u14-linux-x64.bin  #一路回车到底，最后输入yes 自动安装
 ```
 
-![image-20230223160246554](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160247.png)
+![image-20230223160246554](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160247.png)
 
 ④把jdk改个名字
 
@@ -769,7 +769,7 @@ cd /usr/local/
 mv jdk1.6.0_14/ jdk1.6
 ```
 
-![image-20230223160311207](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160312.png)
+![image-20230223160311207](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160312.png)
 
 ⑤配置环境并刷新
 
@@ -786,7 +786,7 @@ source /etc/profile      #刷新配置文件
 java -version #查看版本
 ```
 
-![image-20230223160331149](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160332.png)
+![image-20230223160331149](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160332.png)
 
 ### 3.4.2配置amoeba
 
@@ -822,7 +822,7 @@ tar zxvf amoeba-mysql-binary-2.2.0.tar.gz -C /usr/local/amoeba
 cd /usr/local/ 切换至目录查看
 ```
 
-![image-20230223160439347](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160440.png)
+![image-20230223160439347](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160440.png)
 
 ③给目录/usr/local/amoeba赋予执行权限并运行amoeba
 
@@ -834,7 +834,7 @@ chmod -R 755 /usr/local/amoeba/
 # 显示amoeba start|stop就算是成功了
 ```
 
-![image-20230223160454387](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160455.png)
+![image-20230223160454387](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160455.png)
 
 ### 3.4.3配置amoeba读写分离
 
@@ -896,7 +896,7 @@ amoeba start
 netstat -ntap |grep java
 ```
 
-![image-20230223160512040](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160513.png)
+![image-20230223160512040](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160513.png)
 
 分部演示：
 
@@ -953,7 +953,7 @@ vim dbServers.xml
 #写上从节点名
 ```
 
-![image-20230223160625748](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160626.png)
+![image-20230223160625748](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160626.png)
 
 ④启动amoeba，并测试
 
@@ -964,7 +964,7 @@ amoeba start
 netstat -ntap |grep java
 ```
 
-![image-20230223160644172](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160645.png)
+![image-20230223160644172](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160645.png)
 
 ### 3.4.4进行主从复制测试
 
@@ -974,7 +974,7 @@ netstat -ntap |grep java
 yum install mariadb mariadb-server.x86_64 -y
 ```
 
-![image-20230223160708858](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160709.png)
+![image-20230223160708858](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160709.png)
 
 ②登入并查看数据库
 
@@ -982,7 +982,7 @@ yum install mariadb mariadb-server.x86_64 -y
 mysql -uamoeba -p123456 -h 192.168.145.11 -P8066
 ```
 
-![image-20230223160728127](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160728.png)
+![image-20230223160728127](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160728.png)
 
 ③测试同步
 
@@ -996,11 +996,11 @@ show tables;
  insert intotest values(3,'ll');
 ```
 
-![image-20230223160739948](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160740.png)
+![image-20230223160739948](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160740.png)
 
 ④在从服务器上查看
 
-![image-20230223160811897](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160812.png)
+![image-20230223160811897](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160812.png)
 
 ### 3.4.5进行读写分离测试
 
@@ -1010,7 +1010,7 @@ show tables;
 stop slave;     #关闭同步
 ```
 
-![image-20230223160910298](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160911.png)
+![image-20230223160910298](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160911.png)
 
 ```
 #在主服务器 上
@@ -1021,7 +1021,7 @@ insert into test values('2','始');
 insert into test values('3','le');
 ```
 
-![image-20230223160920909](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230223160921.png)
+![image-20230223160920909](https://janycode.github.io/img/posts/MySQL主从复制-读写分离详细方案/20230223160921.png)
 
 # 四、总结
 

@@ -11,7 +11,7 @@ categories:
 - 02_CSS
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/Sass教程/20251128131801.png)
 
 
 
@@ -36,7 +36,7 @@ categories:
 
 * 可以自动将`.scss`的样式代码文件转成 css 代码文件，即会自动生成 `.css` 和 `.min.css` 两个文件
 
-![image-20251216184955175](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216184956.png)
+![image-20251216184955175](https://janycode.github.io/img/posts/Sass教程/20251216184956.png)
 
 
 
@@ -66,7 +66,7 @@ $width: 100px;
 }
 ```
 
-![image-20251216185818531](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216185819.png)
+![image-20251216185818531](https://janycode.github.io/img/posts/Sass教程/20251216185819.png)
 
 
 
@@ -103,7 +103,7 @@ div{
 }
 ```
 
-![image-20251216192437039](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216192437.png)
+![image-20251216192437039](https://janycode.github.io/img/posts/Sass教程/20251216192437.png)
 
 ### 2.3 for 循环
 
@@ -119,7 +119,7 @@ div{
 }
 ```
 
-![image-20251216192505465](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216192506.png)
+![image-20251216192505465](https://janycode.github.io/img/posts/Sass教程/20251216192506.png)
 
 ### 2.4 each 遍历
 
@@ -134,7 +134,7 @@ $colors: red, green, yellow;
 }
 ```
 
-![image-20251216192532448](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216192533.png)
+![image-20251216192532448](https://janycode.github.io/img/posts/Sass教程/20251216192533.png)
 
 ### 2.5 mixin 混入
 
@@ -156,7 +156,7 @@ $colors: red, green, yellow;
 }
 ```
 
-![image-20251216192601483](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216192602.png)
+![image-20251216192601483](https://janycode.github.io/img/posts/Sass教程/20251216192602.png)
 
 ## 3. 嵌套
 
@@ -191,7 +191,7 @@ ul {
 }
 ```
 
-![image-20251216192339424](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216192340.png)
+![image-20251216192339424](https://janycode.github.io/img/posts/Sass教程/20251216192340.png)
 
 
 
@@ -217,7 +217,7 @@ ul {
 }
 ```
 
-![image-20251216192931458](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216192933.png)
+![image-20251216192931458](https://janycode.github.io/img/posts/Sass教程/20251216192933.png)
 
 
 
@@ -243,7 +243,7 @@ $width: 100px;
 }
 ```
 
-![image-20251216193336862](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216193337.png)
+![image-20251216193336862](https://janycode.github.io/img/posts/Sass教程/20251216193337.png)
 
 
 

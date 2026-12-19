@@ -11,7 +11,7 @@ categories:
 - 04_Docker
 ---
 
-![docker](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711093637.jpg)
+![docker](https://janycode.github.io/img/posts/Docker-安装/20200711093637.jpg)
 
 参考资料：http://c.biancheng.net/docker/
 
@@ -41,7 +41,7 @@ categories:
 
 Docker 作者：所罗门
 
-![image-20200711094017220](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711094018.png)
+![image-20200711094017220](https://janycode.github.io/img/posts/Docker-安装/20200711094018.png)
 
 
 
@@ -54,7 +54,7 @@ Docker 的思想：
 * **镜像（Image）- eg: Java类模版/菜谱**：Docker 镜像（Image），就相当于是一个 root 文件系统。比如官方镜像 ubuntu:16.04 就包含了完整的一套 Ubuntu16.04 最小系统的 root 文件系统。
 * **容器（Container）- eg: Java类实例/菜肴**：镜像（Image）和容器（Container）的关系，就像是面向对象程序设计中的类和实例一样，镜像是静态的定义，容器是镜像运行时的实体。容器可以被创建、启动、停止、删除、暂停等。
 
-![image-20260221100330147](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260221100331414.png)
+![image-20260221100330147](https://janycode.github.io/img/posts/Docker-安装/20260221100331414.png)
 
 ### 2. Docker 安装
 

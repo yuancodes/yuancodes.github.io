@@ -10,7 +10,7 @@ categories:
 - 02_数据库设计
 ---
 
-![image-20230610213247135](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610213248.png)
+![image-20230610213247135](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610213248.png)
 
 参考资料(变量命名): https://fanyi.phpstudyhelper.com/  （推荐，可选格式）
 
@@ -30,7 +30,7 @@ categories:
 
 数据库设计概述图：
 
-![image-20230610214611195](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610214612.png)
+![image-20230610214611195](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610214612.png)
 
 数据库是信息系统的核心和基础，它把信息系统中大量的数据按一定的模型组织起来，并提供存储、维护、检索数据的功能，最终使信息系统可以方便、及时、准确地从数据库中获得所需的信息。即数据库的设计目标是：为用户和各种应用系统提供一个信息基础设施和高效率的运行环境，这里的高效率代表的是冗余少、易维护和便于使用。
 
@@ -40,7 +40,7 @@ categories:
 
 数据库设计阶段：
 
-![image-20230610214624636](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610214625.png)
+![image-20230610214624636](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610214625.png)
 
 总而言之，数据库设计是一个**不断迭代和逐步求精**的过程。而在这个过程中，重中之重的阶段为**概念设计**与**逻辑设计**。
 
@@ -83,7 +83,7 @@ categories:
 
 概念模型的位置层次：
 
-![image-20230610214808984](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610214810.png)
+![image-20230610214808984](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610214810.png)
 
 概念结构设计的特点：
 
@@ -110,7 +110,7 @@ categories:
 
 教师实体：
 
-![image-20230610214851447](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610214852.png)
+![image-20230610214851447](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610214852.png)
 
 这张图描述了一个教师的实体对象以及它拥有的姓名、性别等属性，是对现实世界信息的直观描述。
 
@@ -118,7 +118,7 @@ categories:
 
 复合属性的层次结构：
 
-![image-20230610214939069](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610214939.png)
+![image-20230610214939069](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610214939.png)
 
 复合属性的用途有两个：
 
@@ -133,7 +133,7 @@ categories:
 
 多值属性的描述方式：
 
-![image-20230610215058057](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215058.png)
+![image-20230610215058057](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215058.png)
 
 实体属性之间可能具有某种联系，例如人的年龄属性和出生日期有一种相互依赖关系，根据出生日期可以推导出人的年龄，就称年龄为**导出属性**或派生属性。导出属性不仅可以从另外的属性中导出，也可以从相关的实体导出。例如一个公司实体的员工数量属性的值可以通过累计该公司所有员工数得到。
 
@@ -169,19 +169,19 @@ categories:
 
 两实体间的联系：
 
-![image-20230610215150031](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215150.png)
+![image-20230610215150031](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215150.png)
 
 单实体联系也可分为一对一、一对多、多对多联系，如员工和员工之间的“领导”关系就是一对多联系，员工与员工之间的配偶关系是一种一对一联系。
 
 单实体间的联系：
 
-![image-20230610215204084](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215205.png)
+![image-20230610215204084](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215205.png)
 
 一般地，两个以上的实体之间也存在一对一、一对多和多对多的联系。例如学生选课系统中有三个实体：学生、教师、课程，此时它们之间的联系如下：
 
 三个实体间的联系：
 
-![image-20230610215221924](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215222.png)
+![image-20230610215221924](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215222.png)
 
 它表示一个教师可以教授多门课程，一个课程可以被多个教师教授；一个学生可以选择多门课程，一门课程可被多个学生选择，学生在选课的同时选择教师。
 
@@ -199,7 +199,7 @@ categories:
 
 标示联系存在性：
 
-![image-20230610215333974](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215334.png)
+![image-20230610215333974](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215334.png)
 
 > 它表示一个项目至少要有一个员工参加（强制性的），而一个员工可能不参加任何一个项目（可选的）。
 
@@ -227,13 +227,13 @@ categories:
 
 例如，实体型飞机、火车和汽车可以泛化出超类运输工具，图中的双线表示运输工具实体型的每个实体必须属于一个子类，即表示子类完全包含了超类，超类中的每一个实例，子类中都有该实例，这种情形称为完全性限制。
 
-![image-20230610215709](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215709.png)
+![image-20230610215709](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215709.png)
 
 *特化（演绎）*
 
 特化是泛化的逆过程，它也称为演绎，是根据超类而演绎出子类的过程。例如，实体型教师可以演绎形成子类教授、副教授、教师和助教，这个过程是按照教师职称对教师实体的分类，它还可以使用不同的分类规则进行多种演绎。例如，可以按照教师的专业对教师实体进行演绎，得到文科教师、理科教师和外语教师等等。
 
-![image-20230610215812935](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215813.png)
+![image-20230610215812935](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215813.png)
 
 **（2）汇集层次**
 
@@ -243,7 +243,7 @@ categories:
 
 汇集的概念类似于面向对象概念中的聚合关系。例如，一个教室由房间、门窗、电脑、投影仪等等组合而成，它们之间没有继承关系。
 
-![image-20230610215828920](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215830.png)
+![image-20230610215828920](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215830.png)
 
 **（3）弱实体**
 
@@ -253,7 +253,7 @@ categories:
 
 如在人事管理系统中，职工家属的信息就是以职工的存在为前提的，家属实体是弱实体，子女与职工的联系是一种依赖联系。又如，学生家长是一种弱实体，因为只有学生实体存在，家长实体才会存在。
 
-![image-20230610215845182](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215846.png)
+![image-20230610215845182](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215846.png)
 
 上图就表示了家属实体是弱实体，不能单独存在必须依赖与职工实体，这里的标示的依赖信息为存在依赖（E）和标识依赖（ID）：
 
@@ -269,21 +269,21 @@ categories:
 
 （1）**自顶向下**：首先定义全局概念结构的框架，然后逐步细化。
 
-![image-20230610215905851](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215906.png)
+![image-20230610215905851](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215906.png)
 
 （2）**自底向上**：首先定义各局部应用的概念结构，然后将它们集成起来，最终得到全局概念结构。
 
-![image-20230610215921138](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215921.png)
+![image-20230610215921138](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215921.png)
 
 （3）**逐步扩张**：首先定义最重要的核心概念结构，然后向外扩充，以滚雪球的方式逐步生成其他概念结构，直至总体概念结构。
 
-![image-20230610215941085](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610215941.png)
+![image-20230610215941085](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610215941.png)
 
 （4）**混合策略**：将应用划分为相对独立的不同功能，针对每一种功能设计相应的局部 E-R 模型，最终通过归纳合并，消去冗余和不一致，形成全局 E-R 模型。
 
 最常用的策略是自底向上法，即先进行自顶向下的需求分析，再进行自底向上的概念设计，如下图所示。
 
-![image-20230610220017397](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610220018.png)
+![image-20230610220017397](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610220018.png)
 
 正如上图所示，一般会根据需求中的一个独立的小模块进行概念模式的设计，然后再对这些局部视图进行集成，最终汇总成一个符合需求分析要求的全局概念模式。
 
@@ -292,7 +292,7 @@ categories:
 1. 抽象数据并设计局部视图；
 2. 集成局部视图，得到全局概念结构。
 
-![image-20230610220102688](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610220103.png)
+![image-20230610220102688](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610220103.png)
 
 ------
 
@@ -417,7 +417,7 @@ categories:
 
 概念设计阶段得到的 E-R 模型是针对用户的概念模型，它独立于具体的 DBMS，而逻辑设计阶段的主要任务就是将其转化为具体 DBMS 所支持的数据模型。
 
-![image-20230610220828400](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610220829.png)
+![image-20230610220828400](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610220829.png)
 
 逻辑设计阶段
 
@@ -463,7 +463,7 @@ categories:
 
 例如，一个负责人管理一个部门：
 
-![image-20230610220858361](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610220859.png)
+![image-20230610220858361](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610220859.png)
 
 一个 `1:n 联系` 可以转化为一个独立的关系模式，但更常用的是把联系与 n 端对应的关系模式合并。
 
@@ -471,7 +471,7 @@ categories:
 
 在实际应用中比较常用的转化方式是把联系与 n 端实体的关系模式合并。例如，对于一个部门由多个员工组成：
 
-![image-20230610220914613](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610220915.png)
+![image-20230610220914613](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610220915.png)
 
 可以转化为关系模式：部门（部门号，部门名称）、员工（工号，姓名，性别，部门号）。
 
@@ -479,7 +479,7 @@ categories:
 
 例如学生选课操作：
 
-![image-20230610220932083](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610220933.png)
+![image-20230610220932083](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610220933.png)
 
 选课联系可以转化为模式：选课（学号，课程号，课程成绩），其中的课程成绩是联系中带的属性。
 
@@ -543,7 +543,7 @@ categories:
 
 如上几种范式的递进过程如下图所示。
 
-![image-20230610221042093](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610221043.png)
+![image-20230610221042093](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610221043.png)
 
 ------
 
@@ -575,7 +575,7 @@ categories:
 
 数据库物理设计一般包含两个步骤：确定数据库的物理结构（存取方法和存储结构）、对物理结构进行评价（时间和空间效率）。
 
-![image-20230610221138724](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610221139.png)
+![image-20230610221138724](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610221139.png)
 
 **（1）确定数据库物理结构**
 
@@ -612,7 +612,7 @@ categories:
 4. 数据库试运行；
 5. 整理相关文档。
 
-![image-20230610221203508](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230610221205.png)
+![image-20230610221203508](https://janycode.github.io/img/posts/深究数据库E-R模型设计/20230610221205.png)
 
 ## 7 数据库运行和维护
 

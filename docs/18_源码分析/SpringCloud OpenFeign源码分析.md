@@ -12,7 +12,7 @@ categories:
 
 
 
-![image-20200729130824878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200729130826.png)
+![image-20200729130824878](https://janycode.github.io/img/posts/SpringCloud-OpenFeign源码分析/20200729130826.png)
 
 官网文档：https://spring.io/projects/spring-cloud-openfeign
 
@@ -74,11 +74,11 @@ public class MpServiceApplication {
 
 调用外部易观的PV和UV访问数据测试(数据已解析)：
 
-![image-20210307175426921](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210307175428.png)
+![image-20210307175426921](https://janycode.github.io/img/posts/SpringCloud-OpenFeign源码分析/20210307175428.png)
 
 请求和响应(日志)：
 
-![image-20210307175816223](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210307175817.png)
+![image-20210307175816223](https://janycode.github.io/img/posts/SpringCloud-OpenFeign源码分析/20210307175817.png)
 
 
 
@@ -203,9 +203,9 @@ public @interface FeignClient {
 
 2. Feign源码分析(图解)
 
-![image-20210307174113861](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210307174115.png)
+![image-20210307174113861](https://janycode.github.io/img/posts/SpringCloud-OpenFeign源码分析/20210307174115.png)
 
-![image-20210307174301648](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210307174303.png)
+![image-20210307174301648](https://janycode.github.io/img/posts/SpringCloud-OpenFeign源码分析/20210307174303.png)
 
 
 

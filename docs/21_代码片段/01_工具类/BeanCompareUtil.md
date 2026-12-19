@@ -15,7 +15,7 @@ categories:
 
 > 还在担心对象字段太多？有了这个，真香。
 
-![image-20201203201741748](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201203201743.png)
+![image-20201203201741748](https://janycode.github.io/img/posts/BeanCompareUtil/20201203201743.png)
 
 ### 1. 测试代码
 
@@ -83,7 +83,7 @@ class Student {
 }
 ```
 
-![image-20201203201238110](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201203201239.png)
+![image-20201203201238110](https://janycode.github.io/img/posts/BeanCompareUtil/20201203201239.png)
 
 
 

@@ -2,7 +2,7 @@
 order: 8
 title: SSO单点登录sa-token接入流程
 date: 2025-03-01 21:11:06
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250217171430.png
+index_img: https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250217171430.png
 tags:
 - 架构设计
 - 系统设计
@@ -11,7 +11,7 @@ categories:
 - 01_业务设计
 ---
 
-![image-20250217171428798](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250217171430.png)
+![image-20250217171428798](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250217171430.png)
 
 
 
@@ -135,11 +135,11 @@ public class SaTokenDemoApplication {
 
 创建好后的项目是这样的，此时可以启动一下，看一下有没有报错
 
-![image-20250218095742939](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218095744.png)
+![image-20250218095742939](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218095744.png)
 
 启动成功：
 
-![image-20250218105145415](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218105146.png)
+![image-20250218105145415](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218105146.png)
 
 ### 5.创建数据库文件
 
@@ -160,7 +160,7 @@ CREATE TABLE `users`  (
 
 创建数据库，执行SQL语句
 
-![image-20250218113007458](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218113008.png)
+![image-20250218113007458](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218113008.png)
 
 ### 6.引入依赖
 
@@ -328,11 +328,11 @@ public class TestAutoGenerate {
 
 生成完成，在com.pj包下自动生成了下列文件，需要把mapper/xml/UsersMapper.xml文件放到resources/mapper文件夹内，没有这个文件夹的话，就创建一个
 
-![image-20250218113138349](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218113139.png)
+![image-20250218113138349](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218113139.png)
 
 最终的目录是这样的
 
-![image-20250218113230547](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218113231.png)
+![image-20250218113230547](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218113231.png)
 
 ## 二、登录认证
 
@@ -450,11 +450,11 @@ public class PasswordUtil {
 接下来让我们重启一下项目，使用测试工具测试一下接口是否可用
 调用该接口是成功的
 
-![image-20250218133830973](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218133832.png)
+![image-20250218133830973](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218133832.png)
 
 > 数据库中也有这条数据，userType属性，后续使用权限校验会用到
 
-![image-20250218134109920](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218134110.png)
+![image-20250218134109920](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218134110.png)
 
 接下来，我们就可以测试Sa-Token自带的登录认证了
 
@@ -541,11 +541,11 @@ public R login(LoginBody loginBody) {
 
 测试登录接口，登录成功
 
-![image-20250218134225917](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218134226.png)
+![image-20250218134225917](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218134226.png)
 
 因为我们配置了拦截器，只有先登录之后，才可以访问查询接口
 
-![image-20250218134336117](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218134337.png)
+![image-20250218134336117](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218134337.png)
 
 ### 6.测试登录认证功能
 
@@ -555,7 +555,7 @@ public R login(LoginBody loginBody) {
 
 由此可见，我们配置的sa-token登录认证功能和配置的拦截器是生效的
 
-![image-20250218134358629](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218134359.png)
+![image-20250218134358629](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218134359.png)
 
 ## 三、权限校验
 
@@ -704,11 +704,11 @@ public List<Users> queryAllUser() {
 
 此时我们新增用户，却发现，报错了，500，也就是未登录，Sa-Token框架检测到我们没有登录就想要访问新增接口，这是不允许的，所以我们需要先登录
 
-![image-20250218134736377](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218134737.png)
+![image-20250218134736377](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218134737.png)
 
 登录过后，在新增用户.成功
 
-![image-20250218134752699](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218134753.png)
+![image-20250218134752699](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218134753.png)
 
 #### 4.1 测试管理员权限
 
@@ -716,19 +716,19 @@ public List<Users> queryAllUser() {
 
 * 第一步:我们先用管理员账户登录，登录成功
 
-![image-20250218134846379](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218134847.png)
+![image-20250218134846379](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218134847.png)
 
 * 第二步:访问查询和新增接口
 
   可以看到，新增接口访问成功，新增加了一个用户，我们可以查询全部用户看一下是否新增成功
 
-![image-20250218134914102](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218134914.png)
+![image-20250218134914102](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218134914.png)
 
 可以看到，test2用户是新增成功的，
 
 管理员拥有*上帝权限，可以访问所有的接口，以 /selectAllUser 为例：
 
-![image-20250218134939125](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218134940.png)
+![image-20250218134939125](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218134940.png)
 
 接下来，让我们测试访客权限
 
@@ -740,19 +740,19 @@ public List<Users> queryAllUser() {
 
 登录成功
 
-![image-20250218135046627](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218135047.png)
+![image-20250218135046627](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218135047.png)
 
 * 第二步:访问新增接口，新增一个用户test3
 
 没有权限，添加失败
 
-![image-20250218135110756](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218135111.png)
+![image-20250218135110756](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218135111.png)
 
 此时我们再访问一下查询接口
 
 是访问成功的，和管理员权限访问的结果一样
 
-![image-20250218135136300](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218135137.png)
+![image-20250218135136300](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218135137.png)
 
 可以看到，我们设置的权限校验功能是成功的。
 
@@ -778,11 +778,11 @@ Sa-Token-SSO 由简入难划分为三种模式，解决不同架构下的 SSO �
 
 ### 模式1：前端同域、后端同Redis
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218153917.gif)
+![img](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218153917.gif)
 
 ### 模式2：前端不同域、后端同Redis
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218154108.gif)
+![img](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218154108.gif)
 
 ### 模式3：前端不同域、后端不同Redis
 
@@ -792,7 +792,7 @@ Sa-Token-SSO 由简入难划分为三种模式，解决不同架构下的 SSO �
 
 ### 无刷单点注销
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250218160048.gif)
+![img](https://janycode.github.io/img/posts/SSO单点登录sa-token接入流程/20250218160048.gif)
 
 所谓单点登录，其本质就是`多个系统之间的会话共享`。
 

@@ -103,7 +103,7 @@ inherit 继承父元素
 > 注意：body有默认的margin(`8px`)
 
 ### 2. CSS 盒子模型
-![CSS 盒子模型](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141849.png)
+![CSS 盒子模型](https://janycode.github.io/img/posts/CSS属性-CSS盒子/20230316141849.png)
 1. 边框 `border`
 - border-style:边框样式，值有以下情况：
     solid:实线

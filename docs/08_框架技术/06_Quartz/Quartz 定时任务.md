@@ -9,7 +9,7 @@ categories:
 - 06_Quartz
 ---
 
-![image-20200630095455577](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200630095456.png)
+![image-20200630095455577](https://janycode.github.io/img/posts/Quartz-定时任务/20200630095456.png)
 
 
 
@@ -36,7 +36,7 @@ Quartz 是 OpenSymphony 开源组织在 Job scheduling 领域又一个开源项�
 
 ### 2. 使用
 
-![image-20200630130618198](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200630130619.png)
+![image-20200630130618198](https://janycode.github.io/img/posts/Quartz-定时任务/20200630130619.png)
 
 Quartz 核心类：
 
@@ -138,7 +138,7 @@ public class TestQuartz {
 
 Job 执行 execute() 方法的时候，可以获取到 JobExecutionContext 中的信息：
 
-![image-20200630131044877](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200630131046.png)
+![image-20200630131044877](https://janycode.github.io/img/posts/Quartz-定时任务/20200630131046.png)
 
 
 

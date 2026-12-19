@@ -2,7 +2,7 @@
 order: 4
 title: 如何写好B端产品技术方案
 date: 2025-01-21 23:14:31
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141400.png
+index_img: https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141400.png
 tags:
 - 项目管理
 - 项目经理
@@ -12,7 +12,7 @@ categories:
 - 06_PMP
 ---
 
-![image-20250109141359521](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141400.png)
+![image-20250109141359521](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141400.png)
 
 参考资料
 
@@ -62,7 +62,7 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 一个复杂项目，通常需要好几次评审才能通过，记录每次评审纪要，根据评审建议改进，是非常重要的。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141652.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141652.png)
 
 ### 二、业务分析【强制】
 
@@ -74,7 +74,7 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 举例说明
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141656.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141656.png)
 
 小项目如何设计？
 
@@ -92,13 +92,13 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 举例说明
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141718.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141718.png)
 
 小项目如何设计？
 
 在原有业务流程图的基础上，需要用不同颜色标识出需要修改的部分。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141721.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141721.png)
 
 #### 2.3概念模型分析
 
@@ -114,7 +114,7 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 举例说明
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141724.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141724.png)
 
 ### 三、方案选型分析【可选】
 
@@ -148,7 +148,7 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 方案3：。。。（描述）
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141731.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141731.png)
 
 ### 四、业务平台化设计【可选】
 
@@ -174,7 +174,7 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 举例说明
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141738.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141738.png)
 
 #### 4.2 系统工作流与扩展点设计
 
@@ -186,7 +186,7 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 举例说明
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141742.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141742.png)
 
 ### 五、概要设计【强制】
 
@@ -204,7 +204,7 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 举例说明
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141746.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141746.png)
 
 #### 5.2应用架构设计
 
@@ -216,11 +216,11 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 容器级应用架构：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141751.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141751.png)
 
 组件级应用架构：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141754.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141754.png)
 
 #### 5.3 领域模型设计
 
@@ -230,7 +230,7 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 举例说明
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141757.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141757.png)
 
 小项目如何设计？
 
@@ -242,7 +242,7 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 举例说明
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141801.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141801.png)
 
 小项目如何设计？
 
@@ -256,7 +256,7 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 举例说明
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141803.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141803.png)
 
 小项目如何设计？
 
@@ -268,31 +268,31 @@ B端产品中的专业名称非常多，对专业名词进行汇总解释，方�
 
 XX领域实体
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141807.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141807.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141810.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141810.png)
 
 XX值对象
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141813.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141813.png)
 
 6.2.2 领域服务定义
 
 XXDomainService
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141815.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141815.png)
 
 6.2.3 应用服务定义
 
 XXAppService
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141818.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141818.png)
 
 6.2.4 领域事件定义
 
 XX领域事件
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141820.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141820.png)
 
 6.2.5 领域实体状态机定义
 
@@ -300,7 +300,7 @@ XX领域事件
 
 要货申请单的状态机：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141823.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141823.png)
 
 #### 6.3 物理模型详细设计
 
@@ -310,7 +310,7 @@ XX领域事件
 
 XX表结构
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141826.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141826.png)
 
 #### 6.4前端接口详细设计
 
@@ -318,15 +318,15 @@ XX表结构
 
 入参设计：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141829.png) 
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141829.png) 
 
 返回值设计：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141832.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141832.png)
 
 错误码解释：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141835.png)
+![img](https://janycode.github.io/img/posts/如何写好B端产品技术方案/20250109141835.png)
 
 ### 七、非功能性需求设计【强制】
 

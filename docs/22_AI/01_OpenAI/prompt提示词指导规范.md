@@ -12,7 +12,7 @@ categories:
   - 01_OpenAI
 ---
 
-![image-20230420144823328](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420144824.png)
+![image-20230420144823328](https://janycode.github.io/img/posts/prompt提示词指导规范/20230420144824.png)
 
 参考资料：https://www.promptingguide.ai/zh
 

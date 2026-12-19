@@ -10,7 +10,7 @@ categories:
 - 14_RocketMQ
 ---
 
-![image-20220225231712788](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225231718.png)
+![image-20220225231712788](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220225231718.png)
 
 
 
@@ -35,7 +35,7 @@ https://rocketmq.apache.org/dowloading/releases/
 变量名：`ROCKETMQ_HOME`
 变量值：rocketmq解压路径
 
-![image-20220225234134073](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225234135.png)
+![image-20220225234134073](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220225234135.png)
 
 #### 1.3 启动 NameServer
 
@@ -47,11 +47,11 @@ start mqnamesrv.cmd
 
 启动成功如图：
 
-![image-20220225234339944](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225234341.png)
+![image-20220225234339944](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220225234341.png)
 
 > 如果弹出以下窗口，说明不能分配足够的内存。
 >
-> ![image-20220225234422616](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225234423.png)
+> ![image-20220225234422616](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220225234423.png)
 >
 > 需要修改jvm相关参数，set “JAVA_OPT=%JAVA_OPT% -server -Xms2g -Xmx2g -Xmn1g”，将参数改小。broker的同理。两个文件分别位于：“rocketmq解压路径/bin/runserver.cmd”，“rocketmq解压路径/bin/runbroker.cmd”
 >
@@ -67,13 +67,13 @@ start mqbroker.cmd -n 127.0.0.1:9876 autoCreateTopicEnable=true
 
 启动成功如图：
 
-![image-20220225234746620](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225234747.png)
+![image-20220225234746620](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220225234747.png)
 
 > 启动 broker 可能会出现以下3个问题：
 >
 > （1）Invalid maximum direct memory size: -XX:MaxDirectMemorySize=15g
 >
-> ![image-20220225234838086](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225234838.png)
+> ![image-20220225234838086](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220225234838.png)
 >
 > 解决：修改runbroker.cmd的参数，将-XX:MaxDirectMemorySize=15g的值改小。
 >
@@ -81,7 +81,7 @@ start mqbroker.cmd -n 127.0.0.1:9876 autoCreateTopicEnable=true
 >
 > （2）找不到或无法加载主类
 >
-> ![image-20220225234911310](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225234912.png)
+> ![image-20220225234911310](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220225234912.png)
 >
 > 解决：将runbroker.cmd中的
 >
@@ -119,11 +119,11 @@ start mqadmin.cmd updateTopic -n 127.0.0.1:9876 -b 192.168.31.244:10911 -t demo
 
 其中用-b指定Broker, 即步骤1.4中显示的地址。
 
-![image-20220226000220703](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220226000221.png)
+![image-20220226000220703](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220226000221.png)
 
 > mqadmin.cmd 命令以及其他控制台命令说明参考: https://www.iteye.com/blog/jameswxx-2091971
 >
-> ![image-20220225235710108](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225235711.png)
+> ![image-20220225235710108](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220225235711.png)
 
 
 
@@ -131,7 +131,7 @@ start mqadmin.cmd updateTopic -n 127.0.0.1:9876 -b 192.168.31.244:10911 -t demo
 
 建立一个SpringBoot项目, 目录结构：
 
-![image-20220225235950477](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225235951.png)
+![image-20220225235950477](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220225235951.png)
 
 添加依赖。
 
@@ -279,5 +279,5 @@ public class ConsumerService {
 
 
 
-![image-20220226001059373](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220226001101.png)
+![image-20220226001059373](https://janycode.github.io/img/posts/RocketMQ-使用demo/20220226001101.png)
 

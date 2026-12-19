@@ -22,7 +22,7 @@ categories:
 
 最近在做系统设计的时候，发现要画不少时序图，以前我用的最顺手的工具是draw.io，后来也尝试了语雀自带的画图工具，感觉画画简单的图还行，但是复杂一点的，就比较吃力了。
 
-![image-20250308100842364](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308100843.png)
+![image-20250308100842364](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308100843.png)
 
 最开始看下官方文档，发现PlantUML类似MarkDown，似乎需要一点学习成本，简单用了一下，曲线还是挺平缓的，上手相当快！
 
@@ -32,7 +32,7 @@ categories:
 
 PlantUML是一个开源工具，它允许我们用简单的文本描述来创建UML图，包括序列图、用例图、类图、对象图、活动图、组件图、部署图、状态图，以及我们今天要讲的时序图。
 
-![image-20250308101003697](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308101005.png)
+![image-20250308101003697](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308101005.png)
 
 除了UML图之外，PlantUML 还支持一系列其他图表，例如JSON数据、YAML数据、EBNF图表、架构图等等。PlantUML的一大优势，是图表完全用文本代码描述，这就意味着它可以作为文档嵌入到源代码中，也非常方便版本控制和多人协作，不管是迭代设计、文档编写、系统建模，PlantUML都能胜任。
 
@@ -44,11 +44,11 @@ PlantUML是一个开源工具，它允许我们用简单的文本描述来创建
 
 - IntelliJ IDEA：比如 "PlantUML integration" 可以让我们直接在 IDE 中查看和编辑 PlantUML 图表
 
-  ![image-20250308101106582](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308101107.png)
+  ![image-20250308101106582](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308101107.png)
 
 - - 插件使用效果
 
-![image-20250308101202924](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308101204.png)
+![image-20250308101202924](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308101204.png)
 
 - VS Code也是一样，从插件市场搜索安装即可。
 
@@ -66,7 +66,7 @@ PlantUML是一个开源工具，它允许我们用简单的文本描述来创建
 @enduml
 ```
 
-![image-20250308101457200](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308101458.png)
+![image-20250308101457200](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308101458.png)
 
 ## 三、PlantUML时序图语法
 
@@ -97,7 +97,7 @@ queue       Queue       as Foo7
 @enduml
 ```
 
-![image-20250308101756317](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308103826.png)
+![image-20250308101756317](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308103826.png)
 
 默认的颜色比较单调，也可以通过`#`来设置参与者的颜色：
 
@@ -115,7 +115,7 @@ Bob->L: Log transaction
 @enduml
 ```
 
-![image-20250308101842864](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308101844.png)
+![image-20250308101842864](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308101844.png)
 
 ### 消息传递
 
@@ -127,7 +127,7 @@ Bob->L: Log transaction
 A -> B: 同步消息文本
 ```
 
-![image-20250308101949606](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308101950.png)
+![image-20250308101949606](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308101950.png)
 
 - 异步消息：由发送者A指向接收者B，表示A发送后不需要等待B立即处理。
 
@@ -135,7 +135,7 @@ A -> B: 同步消息文本
 A ->> B: 异步消息文本
 ```
 
-![image-20250308102006472](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102007.png)
+![image-20250308102006472](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102007.png)
 
 - 返回消息：通常从接收者返回到发送者，标识一个回应。
 
@@ -143,7 +143,7 @@ A ->> B: 异步消息文本
 A <-- B: 返回消息文本
 ```
 
-![image-20250308102025165](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102026.png)
+![image-20250308102025165](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102026.png)
 
 - 自调用：一个参与者直接发送消息给自己，表示自我处理或运算。
 
@@ -151,11 +151,11 @@ A <-- B: 返回消息文本
   A ->A: 自调用
   ```
 
-  ![image-20250308102042692](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102043.png)
+  ![image-20250308102042692](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102043.png)
 
 整体效果：
 
-![image-20250308102141209](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102142.png)
+![image-20250308102141209](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102142.png)
 
 ### 生命线与激活条
 
@@ -187,7 +187,7 @@ deactivate A
 @enduml
 ```
 
-![image-20250308102215147](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102218.png)
+![image-20250308102215147](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102218.png)
 
 - 生命线的嵌套与颜色：我们还可以使用嵌套激活条来表示内部调用，并可以给生命线添加颜色。
 
@@ -208,7 +208,7 @@ deactivate A
 @enduml
 ```
 
-![image-20250308102232088](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102233.png)
+![image-20250308102232088](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102233.png)
 
 - 自动激活：在发送消息时自动显示激活条。
 
@@ -216,7 +216,7 @@ deactivate A
 A->B++: 激活B并发送消息
 ```
 
-![image-20250308102251041](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102252.png)
+![image-20250308102251041](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102252.png)
 
 - 自动去激活：在接收回应时自动隐藏激活条。
 
@@ -225,7 +225,7 @@ A->B++: 激活B并发送消息
 A <--B--: B去激活并回应消息
 ```
 
-![image-20250308102304078](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102305.png)
+![image-20250308102304078](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102305.png)
 
 ### 分组和替代
 
@@ -238,7 +238,7 @@ A -> B: 消息
 end group
 ```
 
-![image-20250308102357436](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102358.png)
+![image-20250308102357436](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102358.png)
 
 - 替代（Alt/Else）：表示基于条件的替代执行流程。
 
@@ -250,7 +250,7 @@ A -> B: 满足条件2的消息
 end
 ```
 
-![image-20250308102407533](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102409.png)
+![image-20250308102407533](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102409.png)
 
 ### 注释
 
@@ -281,7 +281,7 @@ end note
 @enduml
 ```
 
-![image-20250308102422537](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102423.png)
+![image-20250308102422537](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102423.png)
 
 ### 颜色
 
@@ -300,7 +300,7 @@ activate 参与者 #Blue
 @enduml
 ```
 
-![image-20250308102437424](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102438.png)
+![image-20250308102437424](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102438.png)
 
 - 使用 `skinparam` 设置颜色：除了直接为特定元素指定颜色外，还可以使用 `skinparam` 全局设置时序图中的颜色。用这种方式更改元素的默认颜色比较方便：
 
@@ -314,7 +314,7 @@ participant 参与者
 @enduml
 ```
 
-![image-20250308102454757](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102455.png)
+![image-20250308102454757](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102455.png)
 
 当使用 `skinparam` 时，我们可以设置许多不同属性的颜色，如边框颜色（BorderColor）、背景颜色（BackgroundColor）、字体颜色（FontColor）和激活条颜色（SequenceGroupBodyBackgroundColor）。更多语法可以直接查看官方文档：顺序图的语法和功能，目前这些内容，已经足够我们常见的时序图需求了。
 
@@ -390,7 +390,7 @@ deactivate client
 @enduml
 ```
 
-![image-20250308102520473](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250308102521.png)
+![image-20250308102520473](https://janycode.github.io/img/posts/PlantUML插件快速生成时序图/20250308102521.png)
 
 ## 五、总结
 

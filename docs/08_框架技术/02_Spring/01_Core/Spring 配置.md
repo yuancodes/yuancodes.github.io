@@ -13,7 +13,7 @@ categories:
 
 
 
-![LOGO](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200617144911.png)
+![LOGO](https://janycode.github.io/img/posts/Spring-配置/20200617144911.png)
 
 
 
@@ -49,7 +49,7 @@ categories:
 
 解压后目录结构如下：
 
-![image-20200601235805813](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200601235805813.png)
+![image-20200601235805813](https://janycode.github.io/img/posts/Spring-配置/image-20200601235805813.png)
 
 > 在目录 **E:\spring\libs** 中发现所有的 Spring 库。确保在这个目录上正确的设置 CLASSPATH 变量。
 
@@ -63,9 +63,9 @@ Eclipse 为例。
 
 第一步是使用 Eclipse 按 `Ctrl + N` 创建一个 `Dynamic Web Project` 项目，命名 **TestSpring**，如下所示：
 
-![image-20200603221829646](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200603221829646.png)
+![image-20200603221829646](https://janycode.github.io/img/posts/Spring-配置/image-20200603221829646.png)
 
-![image-20200603222015694](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200603222015694.png)
+![image-20200603222015694](https://janycode.github.io/img/posts/Spring-配置/image-20200603222015694.png)
 
 
 
@@ -73,7 +73,7 @@ Eclipse 为例。
 
 第二步将依赖库 jar 包拷入 WebContent > WEB-INF > **lib** 目录即可，如图：
 
-![image-20200603222226424](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200603222226424.png)
+![image-20200603222226424](https://janycode.github.io/img/posts/Spring-配置/image-20200603222226424.png)
 
 ```
 commons-logging-1.2.jar
@@ -170,4 +170,4 @@ beans.xml 用于给不同的 bean 分配唯一 ID，并控制不同值的对象�
 Spring: UserDaoImpl say hello, spring!
 ```
 
-![image-20200603223254572](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200603223254572.png)
+![image-20200603223254572](https://janycode.github.io/img/posts/Spring-配置/image-20200603223254572.png)

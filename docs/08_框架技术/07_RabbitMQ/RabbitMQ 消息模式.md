@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20200721101643278](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721101644.png)
+![image-20200721101643278](https://janycode.github.io/img/posts/RabbitMQ-消息模式/20200721101644.png)
 
 
 
@@ -263,7 +263,7 @@ public class MqController {
 
 ExChange 的 fanout 的特点就是`将交换器获取的消息，直接全部转发给所有绑定的队列`。  
 
-![image-20200721144617585](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721144618.png)
+![image-20200721144617585](https://janycode.github.io/img/posts/RabbitMQ-消息模式/20200721144618.png)
 
 * Java 原生 demo
 
@@ -377,7 +377,7 @@ public class PubsubConsumer01 {
 }
 ```
 
-![image-20200721145210629](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721145211.png)
+![image-20200721145210629](https://janycode.github.io/img/posts/RabbitMQ-消息模式/20200721145211.png)
 
 
 
@@ -497,7 +497,7 @@ public class MqController {
 
 ExChange 的 direct 消息的特点是`交换器转发消息可以进行路由过滤，路由只支持精确匹配`。
 
-![image-20200721150010902](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721150011.png)
+![image-20200721150010902](https://janycode.github.io/img/posts/RabbitMQ-消息模式/20200721150011.png)
 
 * Java 原生 demo
 
@@ -579,7 +579,7 @@ public class DirectConsumer01 {
 
 运行测试：
 
-![image-20200721150452129](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721150453.png)
+![image-20200721150452129](https://janycode.github.io/img/posts/RabbitMQ-消息模式/20200721150453.png)
 
 
 
@@ -694,7 +694,7 @@ public class MqController {
 
 Exchange的 Topic 模式，路由模式，支持路由匹配，且支持路由的`模糊匹配`。  
 
-![image-20200721153830956](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721153831.png)
+![image-20200721153830956](https://janycode.github.io/img/posts/RabbitMQ-消息模式/20200721153831.png)
 
 > 模糊匹配：
 >
@@ -869,7 +869,7 @@ Headers 根据消息头的信息进行匹配队列，而且消息头支持整型
 * `all`: 默认 headers 中的键值对和消息的键值对完全匹配，才可以实现转发
 * `any`: 只需要匹配任意一个，就可以实现消息的转发
 
-![image-20200721160014965](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721160016.png)
+![image-20200721160014965](https://janycode.github.io/img/posts/RabbitMQ-消息模式/20200721160016.png)
 
 * Java 原生 demo
 
@@ -1100,7 +1100,7 @@ RabbitMQ可以为消息队列设置内部消息的有效期，如果消息超过
 
 借助 RabbitMQ 的死信机制实现延迟消息处理。
 
- ![image-20200721200449222](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721200450.png)
+ ![image-20200721200449222](https://janycode.github.io/img/posts/RabbitMQ-消息模式/20200721200450.png)
 
 ```java
 // 配置类

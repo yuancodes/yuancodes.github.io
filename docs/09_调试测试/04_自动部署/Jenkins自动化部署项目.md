@@ -14,7 +14,7 @@ categories:
 
 参考资料(官网)：https://www.jenkins.io/zh/
 
-![image-20220127112845609](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127112846.png)
+![image-20220127112845609](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127112846.png)
 
 ### 一、安装 jenkins
 
@@ -23,7 +23,7 @@ categories:
 
 下载完后把它部署到你的tomcat上运行：放到tomcat的webapps目录下，启动tomcat（windows下双击startup.bat或者linux下运行`sh startup.sh`），然后通过浏览器访问，如我的电脑上访问：`localhost:8080/jenkins` 。启动后的界面如下：
 
-![image-20220127111025593](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127111026.png)
+![image-20220127111025593](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127111026.png)
 
 然后到提示的文件中把里面的文本复制出来填到管理员密码中。
 
@@ -78,21 +78,21 @@ export PATH=$MAVEN_HOME/bin:$PATH
 
 在jenkins中选择**系统管理**——》新建节点
 
-![image-20220127111431009](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127111431.png)
+![image-20220127111431009](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127111431.png)
 
 其中远程工作目录即你在Linux上创建的jenkins目录。在Credentials添加一个远程用户，输入你的远程机器用户名和密码保存。
 
-![image-20220127111503594](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127111504.png)
+![image-20220127111503594](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127111504.png)
 
 点击TestEnv,启动代理。
 
 在全局工具配置中配置git命令：
 
-![image-20220127111559244](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127111600.png)
+![image-20220127111559244](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127111600.png)
 
 3、自动化部署过程原理：
 
-![image-20220127111658342](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127111659.png)
+![image-20220127111658342](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127111659.png)
 
 所以需要编写一个shell脚本来执行这个过程。
 
@@ -168,15 +168,15 @@ sh bin/startup.sh
 
 2. 在jenkins上点击新建一个任务，填好任务名，填写运行的节点（上文中新建节点时创建的）：
 
-![image-20220127111928388](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127111929.png)
+![image-20220127111928388](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127111929.png)
 
 3. 点击源码管理，填写github（或gitlab等）地址：
 
-![image-20220127112004139](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127112005.png)
+![image-20220127112004139](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127112005.png)
 
 4. 点击add，选择`check out to a sub-directory `,添加源码下载到jenkins目录下的指定目录（可以命名为你的项目名）：
 
-![image-20220127112023087](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127112024.png)
+![image-20220127112023087](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127112024.png)
 
 5、填写构建任务时的shell脚本，然后保存，点击立即构建完成自动构建。（这里有一个坑，一定要`给tomcat下所有sh文件加上x权限`才能启动tomcat成功，具体为在tomcat目录上层执行`chmod a+x  -R tomcat`目录或者在tomcat的bin目录下执行`chmod +x *.sh`）
 
@@ -196,11 +196,11 @@ export TOMCAT_APP_PATH=/root/tomcats/tomcat-my-scrum
 sh /root/jenkins/deploy.sh
 ```
 
-![image-20220127112123466](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127112124.png)
+![image-20220127112123466](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127112124.png)
 
 6. 自动化构建成功：
 
-![image-20220127112317237](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127112318.png)
+![image-20220127112317237](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127112318.png)
 
 7. 后续代码如果有改动，只要push到github或者gitlab等上，在jenkins界面中再次执行构建任务就可以了，非常方便，自动化部署，再也不用手动上传项目到服务器了。
 
@@ -232,31 +232,31 @@ sh /root/jenkins/deploy.sh
 
 常见的项目自动化流程应该构建机从代码仓拉取代码进行构建，构建完成后会将产物推送到制品库中，比如镜像仓， 然后中间会有测试环境，用于进行自动化测试或人工测试，最后进行远程部署。
 
-![image-20220127113127259](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127113128.png)
+![image-20220127113127259](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127113128.png)
 
 #### 6.1 新建jenkins项目
 
-![image-20220127113204007](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127113205.png)
+![image-20220127113204007](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127113205.png)
 
 #### 6.2 点击配置按钮
 
-![image-20220127113304678](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127113308.png)
+![image-20220127113304678](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127113308.png)
 
-![image-20220127113342135](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127113343.png)
+![image-20220127113342135](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127113343.png)
 
-![image-20220127113415906](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127113416.png)
+![image-20220127113415906](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127113416.png)
 
-![image-20220127113444513](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127113445.png)
+![image-20220127113444513](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127113445.png)
 
-![image-20220127113511631](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127113512.png)
+![image-20220127113511631](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127113512.png)
 
-![image-20220127113534109](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127113534.png)
+![image-20220127113534109](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127113534.png)
 
 
 
 说明：gitlab需要勾选标签推送事件，即可正常打tag
 
-![image-20220127113637575](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220127113638.png)
+![image-20220127113637575](https://janycode.github.io/img/posts/Jenkins自动化部署项目/20220127113638.png)
 
 > 需要自己编写对应项目构建的 jenkinsfile。
 >

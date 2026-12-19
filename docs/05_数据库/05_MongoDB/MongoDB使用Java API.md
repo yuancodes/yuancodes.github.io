@@ -2,7 +2,7 @@
 order: 4
 title: MongoDB使用Java API
 date: 2022-08-14 10:45:26
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813214425.png
+index_img: https://janycode.github.io/img/posts/MongoDB使用Java-API/20220813214425.png
 tags:
 - 数据库
 - NoSQL
@@ -12,7 +12,7 @@ categories:
 - 05_MongoDB
 ---
 
-![image-20220813214346098](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813214347.png)
+![image-20220813214346098](https://janycode.github.io/img/posts/MongoDB使用Java-API/20220813214347.png)
 
 
 
@@ -94,19 +94,19 @@ categories:
 
 首先让我们回顾下Spring runtime体系：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212316093.png)
+![img](https://janycode.github.io/img/posts/MongoDB使用Java-API/20260116212316093.png)
 
 Spring Data是基于Spring runtime体系的：
 
 > 下面这个图能够直观反映出它们之间的依赖关系，以及包中类之间的以来关系。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212327556.png)
+![img](https://janycode.github.io/img/posts/MongoDB使用Java-API/20260116212327556.png)
 
 ### springboot-data-mongo层次结构
 
 我们通过引入`springboot-data-mongo-starter`包来看它们之间的层次结构：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212344795.png)
+![img](https://janycode.github.io/img/posts/MongoDB使用Java-API/20260116212344795.png)
 
 ## mongodb+Java用法
 
@@ -133,7 +133,7 @@ Spring Data是基于Spring runtime体系的：
 
 [spring-data/mongodb 官方的参考文档  (opens new window)](https://docs.spring.io/spring-data/mongodb/docs/3.0.3.RELEASE/reference/html/#preface)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212400572.png)
+![img](https://janycode.github.io/img/posts/MongoDB使用Java-API/20260116212400572.png)
 
 ### 一些案例的参考
 
@@ -146,5 +146,5 @@ Spring Data是基于Spring runtime体系的：
 
 - [官方spring-data-mongodb 例子  (opens new window)](https://spring.io/projects/spring-data-mongodb#samples)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212410345.png)
+![img](https://janycode.github.io/img/posts/MongoDB使用Java-API/20260116212410345.png)
 

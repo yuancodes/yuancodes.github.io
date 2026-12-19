@@ -282,6 +282,6 @@ public XXX method() {
 
 测试调用：
 
-![image-20220324221640949](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220324221642.png)
+![image-20220324221640949](https://janycode.github.io/img/posts/ThreadPoolConfig/20220324221642.png)
 
-![image-20220324221655243](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220324221656.png)
+![image-20220324221655243](https://janycode.github.io/img/posts/ThreadPoolConfig/20220324221656.png)

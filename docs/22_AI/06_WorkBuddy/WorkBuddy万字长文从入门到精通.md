@@ -2,7 +2,7 @@
 order: 1
 title: WorkBuddy万字长文从入门到精通
 date: 2026-8-16 11:55:05
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816115442261.png
+index_img: https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816115442261.png
 tags:
   - ai
   - 大模型
@@ -20,50 +20,50 @@ categories:
 #### 1.1.1 下载
 首先安装WorkBuddy，点击登录网址[https://www.codebuddy.cn/work/](https://www.codebuddy.cn/work/)，选择WorkBuddy，点击立即下载WorkBuddy
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816124441036.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816124441036.png)
 
 #### 1.1.2 安装
 下载之后，双击安装
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125701_001.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125701_001.png)
 
 点击我同意此协议
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125701_002.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125701_003.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125701_004.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125701_005.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_006.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125701_002.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125701_003.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125701_004.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125701_005.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_006.png)
 
 点击完成
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_007.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_007.png)
 
 #### 1.1.3 登录（用户）
 点击登录
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_008.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_008.png)
 
 选择微信登录
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_009.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_009.png)
 
 扫码登录
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_010.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_010.png)
 
 登录之后，在头像处点击，选择语言，可以切换语言：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_011.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_011.png)
 
 #### 1.1.4 更新
 单击头像，单击检查更新
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_012.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_012.png)
 
 这个表示是最新版本，没有的话它会自动下载安装更新
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_013.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_013.png)
 
 ### 1.2 Mac 安装
 #### 1.2.1 下载
@@ -71,49 +71,49 @@ categories:
 
 点击“下载WorkBuddy”，电脑搭载M系列处理器（M1，M2或以上版本）选择“Mac ARM64”，老款英特尔处理器选择“Mac X64”。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_014.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_014.png)
 
 允许下载
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_015.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_015.png)
 
 #### 1.2.2 安装
 双击浏览器下载内容或访达-下载目录下的WorkBuddy安装包，打开安装程序
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_016.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_016.png)
 
 拖动图标至Applications
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_017.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_018.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_017.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_018.png)
 
 等待安装
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_019.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_019.png)
 
 “推出”WorkBuddy安装程序，清理桌面
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_020.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_020.png)
 
 #### 1.2.3 登录（用户）
 在程序坞启动软件，或使用Command+空格检索WorkBuddy启动
 
 启动界面如图，点击登陆按钮
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_021.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_021.png)
 
 跳转网页登陆，阅读并勾选服务条款和隐私协议，微信扫码即可登陆，若电脑已登陆微信可选微信快捷登陆
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_022.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_022.png)
 
 登陆成功后返回WorkBuddy即可开始使用
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_023.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_023.png)
 
 #### 1.2.4 更新
 点击左下角个人中心，选择检查更新即可检查是否有新版本，并且更新
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_024.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_024.png)
 
 ## 2. 功能篇
 你可能用过 ChatGPT 等 AI 聊天工具——你问它一个问题，它给你一段回答，然后就没有然后了，剩下的事还得你自己动手。
@@ -126,12 +126,12 @@ WorkBuddy 不一样，它不只是跟你聊天，而是真的能动手帮你做�
 ### 2.1 新建任务栏：本地日常 AI 工作台
 在新建任务中可以看到左侧是我们的功能区，右侧对话框是我们的产品功能
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_025.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_025.png)
 
 #### 2.1.1 页面介绍
 ##### 2.1.1.1 选择适合你的工作模式
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_026.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_026.png)
 
 WorkBuddy 提供了三种工作模式，对应不同的"放权程度"。
 
@@ -145,7 +145,7 @@ WorkBuddy 提供了三种工作模式，对应不同的"放权程度"。
 
 Ask 模式不会直接执行操作，仅作为对话聊天，适合先问清楚怎么做，再切换 Craft Agent 模式执行。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_027.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_027.png)
 
 **做一做（默认Craft 模式）**
 
@@ -153,7 +153,7 @@ Ask 模式不会直接执行操作，仅作为对话聊天，适合先问清楚�
 
 比如"帮我把桌面上这堆文件按月份分好类"、"根据这份数据做一个汇报用的PPT"，它就会自己动手完成。就像你把钥匙交给了助手，让他放手去干，效率最高，体验也最顺畅。建议在指定好工作文件夹、做好备份之后使用。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_028.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_028.png)
 
 **想一想（Plan 模式）**
 
@@ -161,19 +161,19 @@ Ask 模式不会直接执行操作，仅作为对话聊天，适合先问清楚�
 
 等你看过计划觉得没问题了，再让它去执行。就像装修房子之前先看设计图纸，你点头了师傅才开工。适合任务比较复杂、或者你希望对过程有更多掌控的时候使用。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_029.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_029.png)
 
 **新手建议：**刚开始使用可以先从"Ask"模式入手，熟悉之后再切换到"Plan"或"Craft"，逐步放开权限。重要文件记得提前备份，用起来更安心。
 ##### 2.1.1.2 切换模型
 WorkBuddy 内置了多个主流 AI 大模型，你可以根据手头的任务随时切换。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_030.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_030.png)
 
 这就像你手边有好几支不同的笔——签字笔写得正式、彩笔画得好看、铅笔方便修改——你可以根据需要随时换一支，也可以让 WorkBuddy 帮你挑。
 
 下面简单介绍几个可选的模型，帮你在需要的时候做出选择：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_031.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_031.png)
 
 **MiniMax M2.5**
 
@@ -192,7 +192,7 @@ WorkBuddy 内置了多个主流 AI 大模型，你可以根据手头的任务随
 以性价比著称，日常对话、文案撰写、知识问答都很在行，响应速度快，消耗的额度也相对较少。如果你的任务不算特别复杂，用它既省钱又好使，是个实用的"万金油"选手。
 ##### 2.1.1.3 设置工作目录
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_032.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_032.png)
 
 在开始使用 WorkBuddy 之前，有一个很重要的步骤：告诉它你要在哪个文件夹里干活。这就是"设置工作目录"。
 
@@ -208,11 +208,11 @@ WorkBuddy 内置了多个主流 AI 大模型，你可以根据手头的任务随
 
 Windows 电脑：C:\Users\你的用户名\Desktop\工作资料
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_033.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_033.png)
 
 Mac 电脑：/Users/你的用户名/Desktop/工作资料
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_034.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_034.png)
 
 看起来有点复杂？不用担心，你完全不需要手动去拼这串地址。在 WorkBuddy 里设置工作目录时，你只需要点击选择按钮，然后像平时找文件一样，一层一层点进去，找到你想要的文件夹，选中它就行了。就跟你用微信发文件时选择文件是一样的操作。
 
@@ -234,7 +234,7 @@ Mac 电脑：/Users/你的用户名/Desktop/工作资料
 ##### 2.1.1.4 选择技能
 WorkBuddy 刚装好的时候，它已经能帮你做不少事了——写文档、整理文件、回答问题。但就像一个新员工，虽然脑子聪明，手边的工具还不够多。技能（Skills） 就是给它"配装备"的。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_035.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_035.png)
 
 打个比方：WorkBuddy 本身是一个聪明的大脑，但光有大脑还不够。你想让它做海报，就给它装一个"海报设计"的技能；想让它做 PPT，就装一个"PPT制作"的技能；想让它帮你上网查资料，就装一个"联网搜索"的技能。每装一个技能，它就多长出一双"手"，能多干一类活。
 
@@ -242,7 +242,7 @@ WorkBuddy 刚装好的时候，它已经能帮你做不少事了——写文档�
 
 在对话框里，你可以直接选择想要启用的已安装的技能。选中之后，WorkBuddy 在执行任务时就会调用对应的技能来完成工作。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_036.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_036.png)
 
 比如：
 
@@ -252,7 +252,7 @@ WorkBuddy 刚装好的时候，它已经能帮你做不少事了——写文档�
 
 你选了"自动化报表"技能，然后说"把这几张 Excel 表合并，生成一份图表报告"——它就能一步到位。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_037.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_037.png)
 
 WorkBuddy 目前内置了超过 20 种技能包，覆盖了文档处理、数据报表、海报设计、文件整理等常见办公场景，而且完全兼容 OpenClaw 社区的上万个技能，可以按需导入。你也可以自己创建新技能，不需要写代码，用自然语言描述就行。
 
@@ -270,7 +270,7 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 如何新建任务？操作很简单：在 WorkBuddy 的主界面，点击"新建任务"，就可以新建一个任务了。若未指定文件夹，则默认为你创一个Claw 的工作目录。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_038.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_038.png)
 
 在输入框输入你想让 AI 做的事，选好工作目录和模型，按回车发送就行了，一个新的任务就跑起来了。这时候你不用等它做完，可以再点"新建任务"，开第二个、第三个任务，让它们同时干活。
 
@@ -292,7 +292,7 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 点击“助理”后的文件夹图案，可以看到其工作目录
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_039.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_039.png)
 
 **和普通任务有什么不同？**
 
@@ -308,21 +308,21 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 #### 2.2.2 如何配置助理远程连接
 点击左下角个人中心中的“设置”。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_040.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_040.png)
 
 选择“助理设置”，后续可以配置企业微信集成、企微AIBot集成、微信客服号集成等等功能，具体配置方法详见下文。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_041.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_041.png)
 
 ##### 2.2.2.1 接入QQ
 点击“QQ机器人集成”的配置按钮
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_042.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_042.png)
 
 ###### 方案一：扫码绑定
 选择“扫码绑定”，使用手机QQ扫描二维码
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_043.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_043.png)
 
 手机界面出现确认连接界面。
 
@@ -330,7 +330,7 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 2）若不存在机器人，点击创建新机器人，选中创建的机器人，点击连接，点击同意，则连接成功。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_044.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_044.png)
 
 ###### 方案二：WebSocket长连接
 ###### 1.登录 QQ 开放平台
@@ -340,18 +340,18 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 若之前没有使用过QQ开放平台，请点击立即注册并注册账号。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_045.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_045.png)
 
 按照要求填写邮箱地址，设置登录密码，并完成实名认证后，完成账号注册。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_046.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_046.png)
 
 ###### 2.配置超级管理员、主体及认证信息
 设置超级管理员。
 
 填写相关信息，可为自己或他人设置超级管理员。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_047.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_047.png)
 
 填写主体信息。
 
@@ -359,41 +359,41 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 下图以个人为主体为例，表单填写完成后点击继续。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_048.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_048.png)
 
 信息审核成功且通过人脸识别后，即可入驻 QQ 开放平台。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_049.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_049.png)
 
 ###### 3.创建 QQ 机器人
 打开[https://q.qq.com/#/](https://q.qq.com/#/)网站，扫码登录。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_050.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_050.png)
 
 选择类型进行创建资源，选择机器人后，点击创建QQ机器人。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_051.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_051.png)
 
 然后点击创建机器人，即可完成创建。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_052.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_052.png)
 
 可以修改机器人的名称，头像及介绍，点击确认即可。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_053.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_053.png)
 
 提交后，可以看到修改后的机器人。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_054.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_054.png)
 
 ###### 4.获取 AppID 和 AppSecret 信息进行连接
 复制AppID、查看 AppSecret 并复制。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_055.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_055.png)
 
 **注意：**当第二次复制 AppSecret 时需要重置。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_056.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_056.png)
 
 在 WorkBuddy 中填写刚刚获得的 AppID、AppSecret。
 
@@ -401,92 +401,92 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 点击注册即可开始使用
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_057.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_057.png)
 
 ###### 方案三：使用URL回调
 ###### 1.选择“使用URL回调”，复制粘贴获得的 AppID、AppSecret，点击注册
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_058.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_058.png)
 
 ###### 2.从“助理设置”中获得QQ集成的 Webhook
 返回WorkBuddy复制得到的 Webhook。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_059.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_059.png)
 
 ###### 3. 在QQ 开发平台配置回调地址
 点击机器人后台[https://q.qq.com/#/apps?tab=1](https://q.qq.com/#/apps?tab=1)，选择需要配置的机器人，点击高级设置（⚠️注意如有多个机器人，请选择对应的机器人配置Webhook）。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_060.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_060.png)
 
 在回调配置请求地址，粘贴复制上述 Webhook，保存此WebHook。
 
 [https://q.qq.com/qqbot/#/developer/webhook-setting](https://q.qq.com/qqbot/#/developer/webhook-setting)
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_061.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_061.png)
 
 ⚠️注意由于 Claw 中默认带有https ，粘贴的地址需要去掉 https:// 后进行复制到请求地址中。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_062.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_062.png)
 
 确认配置 WebHooks 回调地址。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_063.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_063.png)
 
 在回调配置栏添加所有单聊权限。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_064.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_064.png)
 
 ###### 4.开始使用 WorkBuddy Claw
 完成配置后， QQ 扫码进行聊天[https://q.qq.com/qqbot/openclaw/index.html](https://q.qq.com/qqbot/openclaw/index.html)
 
 首先点击沙箱配置后，点击在消息列表配置处的二维码。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_065.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_066.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_065.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_066.png)
 
 回到 QQ 中与 WorkBuddy 互动，发送一个需求。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_067.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_067.png)
 
 实时执行效果预览。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_068.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_068.png)
 
 ##### 2.2.2.2 接入元宝
 ###### 方案一：扫码接入
 在“助理设置”中找到元宝扫码绑定
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_069.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_069.png)
 
 打开手机“元宝”APP，选择“我们”，点击“我的Bot”。
 
 选择“关联已有OpenClaw”，点击“扫描二维码”，扫描桌面端二维码即可
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_070.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_070.png)
 
 手机端需点击“授权关联元宝”，即可连接成功
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_071.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_072.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_071.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_072.png)
 
 ###### 方案二：配置集成
 在“助理设置”中找到“元宝机器人集成”，点击右侧的“配置”按钮
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_073.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_073.png)
 
 打开手机“元宝”APP，选择“我们”，点击“我的Bot”。
 
 选择“关联已有OpenClaw”，在这里可以看到App Id和App Secret
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_074.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_074.png)
 
 回到桌面端，中对应位置输入App Id和App Secret，点击注册
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_075.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_075.png)
 
 连接成功
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_076.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_076.png)
 
 ##### 2.2.2.3 接入企业微信
 ###### 前提条件
@@ -504,23 +504,23 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 打开 WorkBuddy，在「助理设置」里找到「企微助理集成」，点击「配置」。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_077.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_077.png)
 
 在弹窗中选择「WebSocket 长连接」，选择快捷绑定接入。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_078.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_078.png)
 
 使用手机企业微信APP扫描弹出的二维码。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_079.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_079.png)
 
 手机完成授权与确认。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_080.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_080.png)
 
 回到客户端，点击「注册」完成绑定。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_081.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_081.png)
 
 编辑机器人信息
 
@@ -532,7 +532,7 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 可见范围 | 选择哪些员工、部门或标签可以使用这个机器人
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_082.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_082.png)
 
 ###### 使用 URL 回调接入
 **创建企业微信智能机器人**
@@ -541,17 +541,17 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 **管理员：****前往**[企业微信管理后台](https://work.weixin.qq.com/wework_admin/frame)，扫码登录。进入**「**安全与管理**」**→**「管理工具」**→「智能机器人」→「创建机器人」→「手动创建」。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_083.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_084.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_083.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_084.png)
 
 **普通成员：**在**企业微信客户端**依次点击**「工作台」**→「智能机器人」→「创建机器人」→「手动创建」。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_085.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_086.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_085.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_086.png)
 
 **填写基本信息**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_087.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_087.png)
 
 根据实际情况填写机器人名称，科技范围，简介等。
 
@@ -559,7 +559,7 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 随机获取Token 和 Encoding-AESKey并保存，此字段是用户户企微与WorkBuddy 通信时进行加解密密钥。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_088.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_088.png)
 
 **重要**
 
@@ -573,26 +573,26 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 填写c中获取到的 Token 和 Encoding-AESKey。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_089.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_089.png)
 
 注册成功后，复制生成的 Webhook URL。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_090.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_090.png)
 
 **回填URL并保存**
 
 **回到企业微信机器人创建页面，填入刚才复制的 **Webhook 地址粘贴到 URL 输入框并保存。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_091.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_091.png)
 
 ###### 使用企微机器人
 添加完成后，即可在企业微信聊天窗中与机器人直接进行对话。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_092.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_092.png)
 
 发送一条简单消息（例如“你好”）进行联通测试。如果配置正确，WorkBuddy 会接收到消息并在企业微信中返回回复。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_093.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_093.png)
 
 **恭喜**
 
@@ -601,25 +601,25 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 ###### 进入助理设置打开微信客服号集成。
 点击右侧的「配置」按钮。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_094.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_094.png)
 
 ###### 等待绑定初始化
 点击配置后，WorkBuddy 会先创建一条用于绑定的客服会话，按钮会短暂显示为「绑定中...」。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_095.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_095.png)
 
 ###### 使用微信扫描二维码
 初始化完成后，页面会展示一个二维码。使用手机微信扫描该二维码，即可将当前微信账号
 
 与 WorkBuddy 绑定。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_096.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_096.png)
 
 **注意：**二维码有时效限制。如果二维码过期或扫码失败，请重新点击「配置」生成新的二维码后再试。
 ###### 确认绑定成功
 扫码完成后，WorkBuddy 会展示当前已绑定的微信头像和昵称，右侧状态会变为「已绑定」。如果后续需要更换账号，也可以在这里点击「解绑」后重新绑定。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_097.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_097.png)
 
 ###### 开始使用
 绑定完成后，您就可以直接在微信里和 WorkBuddy 对话，例如：
@@ -632,7 +632,7 @@ WorkBuddy 的多任务就是这个意思——你可以同时开好几个"窗口
 
 WorkBuddy 会在电脑上自动执行任务，并把执行过程和最终结果同步回微信聊天窗口。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_098.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_098.png)
 
 恭喜：如果您已经能在微信里收到 WorkBuddy 的执行结果，说明微信接入已经完成。
 ##### 2.2.2.5 接入微信小程序
@@ -646,15 +646,15 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 接入微信小程序
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_099.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_099.png)
 
 打开微信，下拉进入「小程序」搜索栏，搜索 腾讯 WorkBuddy，点击进入小程序。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_100.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_100.png)
 
 浏览并勾选《用户协议》和《隐私政策》，然后点击「授权手机号登陆」按钮。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_101.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_101.png)
 
 **❗️注意：****登录微信****小程序****需要与电脑端登录的微信账号保持一致，否则无法连接到本机****。**
 
@@ -662,7 +662,7 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 ###### 主页面介绍
 **顶部导航：**点击左侧菜单（≡）打开侧边栏。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_102.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_102.png)
 
 环境切换：在「☁ 云上」和「🖥 电脑」之间切换任务执行环境
 
@@ -672,7 +672,7 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 🖥 电脑模式 | 远程操控桌面端 WorkBuddy，人走了电脑还能干活 | 已经离开工位，但需要电脑上的 WorkBuddy 执行任务
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_103.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_103.png)
 
 快捷入口：常用场景的快捷标签，可点击更多查看全部（仅支持云上模式）
 
@@ -688,26 +688,26 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 ... | 横向滑动查看更多场景
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_104.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_104.png)
 
 输入栏：消息输入框 + 附件按钮 + 语音按钮 + 切换模型按钮（仅云上模式支持）+发送按钮
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_105.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_105.png)
 
 ###### 侧边栏介绍
 点击左上角菜单（≡）即可展开侧边栏，包含以下内容：
 
 用户信息：显示当前登录的微信用户头像与昵称，右侧齿轮图标进入设置 。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_106.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_106.png)
 
 执行环境（电脑/云上）：当前执行环境选中项为白色。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_107.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_107.png)
 
 新建任务：点击新建任务，可以建立一个独立任务。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_108.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_108.png)
 
 自动化和专家功能
 
@@ -729,7 +729,7 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 ❗️注：这两个功能会在3.6和3.7中详细介绍
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_109.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_109.png)
 
 任务列表：展示所有历史任务
 
@@ -737,7 +737,7 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 点击右上角「编辑」可对任务进行管理（**任务名称编辑和任务****删除**）
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_110.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_110.png)
 
 ###### 添加附件、功能与技能
 可添加照片、视频、微信文件/手机本地文件、腾讯文档等附件
@@ -762,7 +762,7 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 如需拍摄多张，需再次点击 **+** → **摄像头** 重复操作
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_111.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_111.png)
 
 照片/视频：点击 **照片****/视频** 后，进入手机相册选择界面。
 
@@ -774,7 +774,7 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 ✅**推荐做法**：需要多张图片时，先用手机自带相机拍完，再通过「照片」一次性选择上传。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_112.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_112.png)
 
 微信文件：点击 **微信文件** 后，选择对应聊天框，进入文件选择界面。
 
@@ -784,13 +784,13 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 支持常见文件格式：Excel、Word、PDF 等
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_113.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_113.png)
 
 手机本地文件：点击 **手机文件** 后，进入文件选择界面。
 
 特点同上述微信文件
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_114.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_114.png)
 
 腾讯文档：点击 **腾讯文档 **后，进入文件选择界面（首次使用需授权绑定腾讯文档账号）。
 
@@ -800,7 +800,7 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 支持常见文件格式：Excel、Word、收集表 等
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_115.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_115.png)
 
 可添加技能（Skills）
 
@@ -808,7 +808,7 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 点击 **添加技能** 后，打开技能选择面板➡️根据自身的需求，选择对应的技能添加到对话框。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_116.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_116.png)
 
 **常用技能示例： **
 
@@ -828,36 +828,36 @@ WorkBuddy 微信小程序实现把完整的 AI 生产力从桌面解绑，装进
 
 如果技能列表中没有你需要的技能，可以通过 **SkillHub** 获取更多：[SkillHub-专为中国用户优化的Skills社区](https://skillhub.tencent.com/)**，搜索所需 Skill 后复制其****安装指令****，将安装指令粘贴至 WorkBuddy 对话框中发送即可**，安装成功后即可在技能列表中使用。具体步骤如下：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_117.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_117.png)
 
 搜索所需的skill
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_118.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_118.png)
 
 点击「安装方式」
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_119.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_119.png)
 
 选择「通过对话安装」，复制安装指令后，发送给WorkBuddy让其帮助安装skill，安装成功后即可在技能列表中使用。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_120.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_120.png)
 
 可添加定时任务
 
 点击 **定时任务** 将其添加到输入框上方，可参照上方的示例在输入框中输入您的定时任务需求。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_121.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_121.png)
 
 可添加专家
 
 点击 **专家中心**，在专家或专家中心搜索您需要的专家，点击对应的专家或专家团即可将其添加到输入框上方。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_122.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_122.png)
 
 ###### 选择模型（仅云上模式支持）
 点击输入框中的模型名称（如「Hy3 preview▾」），弹出模型选择面板。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_123.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_123.png)
 
 可用模型一览
 
@@ -907,7 +907,7 @@ Credits 消耗
 
 点击卡片右侧 **>** 可展开查看详细过程
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_124.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_124.png)
 
 继续追问
 
@@ -915,7 +915,7 @@ Credits 消耗
 
 WorkBuddy 会保持上下文，无需重复描述背景。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_125.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_125.png)
 
 中断执行
 
@@ -923,7 +923,7 @@ WorkBuddy 会保持上下文，无需重复描述背景。
 
 中断后仍可继续补充说明或调整需求。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_126.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_126.png)
 
 电脑模式
 
@@ -931,24 +931,24 @@ WorkBuddy 会保持上下文，无需重复描述背景。
 
 可处理电脑上的文件，并将AI助手返回的结果同步在微信小程序和电脑端Claw页面中
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_127.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_127.png)
 
 **AI助手的工具调用和思考过程信息仅在电脑端的Claw页面中展示**
 
 **对于下图中的任务（无需操作电脑上的文件）可在云上和电脑模式执行**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_128.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_128.png)
 
 ###### 案例实践
 一拍即得，两个大脑同时在学习（云上模式）
 
 老师刚讲完一个章节，板书写满了整块黑板。你掏出手机，打开 WorkBuddy 小程序，拍一张照，语音说一句「整理成笔记，保存起来」。就这样，任务交给了云端的 WorkBuddy。手机放回口袋，继续听下一节。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_129.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_129.png)
 
 下课后你还可以继续追问：让它针对这节课的内容出几道练习题，考察你对知识点的掌握程度。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_130.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_130.png)
 
 紧急任务即收即处理（电脑模式）
 
@@ -962,88 +962,88 @@ WorkBuddy 会保持上下文，无需重复描述背景。
 
 接下来不用管了。电脑端的 WorkBuddy 会调用工具完成2026年AI领域关键概念的深度搜索，并自动读取本地桌面的2025年前AI发展历程研究报告，在后台完成内容的合并处理——小林不需要坐在电脑前，电脑端就像一个远程待命的助手。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_131.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_132.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_131.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_132.png)
 
 ### 2.3 项目页面：多人协同，打造超级团队
 点击项目
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_133.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_133.png)
 
 点击“新建项目”，然后根据提示，填入项目名称、指令，可以选择需要的连接器/专家/技能等。全部编辑完之后点击确定，即可创建新的项目
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_134.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_135.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_134.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_135.png)
 
 点击进入刚才新建的测试项目
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_136.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_136.png)
 
 点击右上角的邀请、复制链接，可以分享给项目成员，进入项目
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_137.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_137.png)
 
 选中动态，分别可以查看“与我相关”和“成员动态”
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_138.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_138.png)
 
 在下方聊天框中可以选择执行模式、模型、技能、连接器，也可以选择附件进行输入
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_139.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_139.png)
 
 开启这个任务之后，点击右上方的🔍，可以搜索对话内容
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_140.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_140.png)
 
 点击任务流转图标，可以进入任务流转，在任务流转里可以输入相应信息
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_141.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_141.png)
 
 选择处理人，状态（包含四种，分别是待开始、进行中、已暂停、已完成）以及截止日期
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_142.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_142.png)
 
 在最下方附件标识中可以上传本地文件/项目资产
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_143.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_143.png)
 
 可以点击增加成员，并复制链接给新增成员
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_144.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_144.png)
 
 点击右侧边栏，可以查看项目所产生的产物，与常规模式一致
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_145.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_145.png)
 
 与模型的对话会存储中“任务”中，点击任务可以查看
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_146.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_146.png)
 
 点击计划，可以查看代开始、进行中、暂停和完成的任务
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_147.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_147.png)
 
 点击新建待办
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_148.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_148.png)
 
 输入待办事项，点击创建
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_149.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_149.png)
 
 可以在对应的状态栏中看到新建的待办任务
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_150.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_150.png)
 
 点击添加数据源，可以选择添加所需要的外部数据源
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_151.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_152.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_153.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_151.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_152.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_153.png)
 
 对于已经添加的数据源，可以选择编辑、禁用或删除
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_154.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_154.png)
 
 点击资产，项目文件统一存放在这里。
 
@@ -1051,20 +1051,20 @@ WorkBuddy 会保持上下文，无需重复描述背景。
 
 可以新建/上传文件，可以依据文件类型或关键词搜索定位具体文件。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_155.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_155.png)
 
 ### 2.3 右侧边栏：随时查看 AI 工作成果
 WorkBuddy 的右侧有一个结果面板，任何任务只要有对话就可以在右上角打开这个面板。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_156.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_156.png)
 
 展开后如图所示：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_157.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_157.png)
 
 这个面板分为四个标签页，你可以理解为四个不同角度的"查看方式"。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_158.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_158.png)
 
 #### 2.3.1 产物
 这里展示 AI 在当前对话中为你**全新生成的文件**，包括 PPT、PDF 报告、文档等各类创作成果。所有产出内容将自动在此处展示，并默认开启预览模式。如同助手完成工作后，将成品整齐呈现在桌面，打开「产物」即可查看本次对话的全部工作成果。
@@ -1073,7 +1073,7 @@ WorkBuddy 的右侧有一个结果面板，任何任务只要有对话就可以�
 
 点击文件夹图标还可以在 Finder 中打开文件，直观显示文件位置。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_159.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_159.png)
 
 #### 2.3.2 全部文件
 这里展示的是当前工作目录下的**所有文件**，以树状结构排列，点击右上角“展开箭头”展开。
@@ -1082,7 +1082,7 @@ WorkBuddy 的右侧有一个结果面板，任何任务只要有对话就可以�
 
 你不需要切到别的软件去翻找，在 WorkBuddy 里就能直接浏览整个工作目录的文件结构。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_160.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_160.png)
 
 #### 2.3.3 变更
 这里记录的是 AI **修改了哪些内容**，点击右上角展开即可查看哪些文件发送了变更。
@@ -1091,13 +1091,13 @@ WorkBuddy 的右侧有一个结果面板，任何任务只要有对话就可以�
 
 就像老师批改作文一样，红笔划掉的是删的，绿笔写上的是加的，改了哪里一清二楚。如果你觉得改得不对，也能及时发现并纠正。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_161.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_162.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_161.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_162.png)
 
 #### 2.3.4 预览
 在这里可以预览开发的网页，无需跳转到浏览器即可直接打开。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_163.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_163.png)
 
 ### 2.4 技能市场：给你的 AI 助手装上更多本领
 前面我们提到，技能（Skills）就是给 WorkBuddy 配装备，让它能干更多种类的活。而**技能专栏**就是管理这些装备的地方——装了哪些、还能装哪些、想开想关，全在这里搞定。
@@ -1108,7 +1108,7 @@ WorkBuddy 的右侧有一个结果面板，任何任务只要有对话就可以�
 
 **下半部分：**展示推荐安装的技能。这些是 WorkBuddy 为你推荐的热门或实用技能，觉得有用就点击安装，像手机应用商店里的"推荐 App"一样，看中了就装上
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_164.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_164.png)
 
 #### 2.4.2 如何安装新技能
 有三种安装方式：技能页面直接安装、导入本地技能包、向WorkBuddy描述任务需求查找和创建技能。
@@ -1117,8 +1117,8 @@ WorkBuddy 的右侧有一个结果面板，任何任务只要有对话就可以�
 
 在技能页面展示的技能卡片中找到您任务需要的技能，然后鼠标悬停在文件上，点击出现的添加图标即可安装技能
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_165.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_166.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_165.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_166.png)
 
 除了从技能页面直接安装外，你还可以**导入自己下载的技能**。比如你在网上看到一个好用的技能包，下载下来是一个 zip 压缩文件，操作流程是这样的：
 
@@ -1126,7 +1126,7 @@ WorkBuddy 的右侧有一个结果面板，任何任务只要有对话就可以�
 
 在 WorkBuddy 的技能专栏里点击"添加技能"下的上传技能。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_167.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_167.png)
 
 - 选中解压好的技能文件夹。
 
@@ -1138,19 +1138,19 @@ WorkBuddy 会自动把技能配置到正确的位置，你完全不需要知道�
 
 点击"添加技能"下的查找技能，输入任务描述，WorkBuddy将自动查找相关技能。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_168.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_169.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_168.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_169.png)
 
 点击"添加技能"下的创建技能，输入任务描述，WorkBuddy将自动调用skill-creator技能，创建相关技能。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_170.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_171.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_170.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_171.png)
 
 #### 2.4.3 启动/关闭技能
 装了一个技能之后，如果暂时用不上，不需要卸载，直接**一键关闭**就行。就像手机上的 App 通知开关一样——关掉之后这个技能不会在对话中被调用，但它还在那里，哪天想用了再一键打开，不需要重新下载安装。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_172.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_173.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_172.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_173.png)
 
 你可以根据手头的工作灵活开关技能。
 
@@ -1158,17 +1158,17 @@ WorkBuddy 会自动把技能配置到正确的位置，你完全不需要知道�
 #### 2.4.4 技能搜索
 随着你安装的技能越来越多，列表可能会变得很长。不用担心，技能专栏支持**搜索功能**——在搜索框里输入关键词，比如"PPT"、"海报"、"表格"，就能快速定位到你想找的技能，不用一个一个翻。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_174.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_174.png)
 
 #### 2.4.5 卸载技能
 需要在本机完全卸载技能时，可选择卸载技能：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_175.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_175.png)
 
 支持批量操作卸载：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_176.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_177.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_176.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_177.png)
 
 ### 2.5 连接器 ：借助连接器，打通现有业务系统
 #### 2.5.1 连接器是什么
@@ -1176,7 +1176,7 @@ WorkBuddy 会自动把技能配置到正确的位置，你完全不需要知道�
 
 **打个比方：你是一个老板，AI 是你的助理。连接器就是你给助理配的一串钥匙 — 邮箱的钥匙、文档的钥匙、项目管理工具的钥匙。助理有了钥匙，就能自己跑去各个平台帮你办事，你只需要坐在椅子上下指令就行。**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_178.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_178.png)
 
 **能连哪些平台？**
 
@@ -1228,7 +1228,7 @@ TAPD | 查项目进度、管任务
 
 入口一：左侧边栏：点击左侧边栏的 "连接器" 图标，进入连接器管理页面
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_179.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_179.png)
 
 入口二：消息框快捷入口：在对话输入框区域，也支持快捷管理连接器，不用专门切到管理页面
 
@@ -1240,7 +1240,7 @@ TAPD | 查项目进度、管任务
 
 无圆点 = 未连接
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_180.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_180.png)
 
 **连接平台（以QQ邮箱和腾讯乐享为例）**
 
@@ -1252,32 +1252,32 @@ QQ 邮箱连接器支持收发、搜索和整理 QQ 邮件，用自然语言读�
 
 在连接器管理页面找到 QQ邮箱 卡片，点击右侧的 + 按钮发起连接。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_181.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_181.png)
 
 扫码授权
 
 系统会跳转到 QQ 邮箱授权页面，显示二维码。使用 QQ 邮箱 App（7.1.5 / 鸿蒙 0.2.9 及更新版本）扫码进行授权。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_182.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_182.png)
 
 确认权限
 
 在手机端确认 WorkBuddy 申请的访问权限，包括：账号信息、读取邮件、发送邮件、删除邮件（可选），确认无误后点击 同意授权。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_183.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_183.png)
 
 授权成功
 
 手机端显示 授权成功，可在「设置 - 账号 - 安全管理 - 登录设备和授权码 - 应用授权」中管理授权应用。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_184.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_184.png)
 
 连接完成
 
 回到 WorkBuddy，QQ 邮箱卡片名称旁会出现绿色圆点，并提示 连接器 QQ邮箱 已连接，右侧显示启用/禁用开关。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_185.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_186.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_185.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_186.png)
 
 **示例：连接腾讯乐享**
 
@@ -1287,13 +1287,13 @@ QQ 邮箱连接器支持收发、搜索和整理 QQ 邮件，用自然语言读�
 
 在连接器管理页面找到 腾讯乐享 卡片，点击右侧的 + 按钮发起连接。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_187.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_187.png)
 
 登录乐享知识库
 
 系统会跳转到腾讯乐享登录页面，支持 微信登录、手机号登录 和 企业微信登录 三种方式。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_188.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_188.png)
 
 确认授权
 
@@ -1307,19 +1307,19 @@ QQ 邮箱连接器支持收发、搜索和整理 QQ 邮件，用自然语言读�
 
 确认无误后点击 继续。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_189.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_189.png)
 
 授权成功
 
 页面显示 Authentication Successful，表示已成功完成认证，可关闭当前窗口返回 WorkBuddy。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_190.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_190.png)
 
 连接完成
 
 回到 WorkBuddy，腾讯乐享卡片名称旁会出现绿色圆点，右侧显示启用/禁用开关，表示连接已就绪。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_191.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_191.png)
 
 **自定义连接器**
 
@@ -1329,19 +1329,19 @@ QQ 邮箱连接器支持收发、搜索和整理 QQ 邮件，用自然语言读�
 
 在连接器管理页面右上角，点击 "自定义连接器" 按钮
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_192.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_192.png)
 
 按引导配置
 
 系统会引导你填写第三方服务的配置信息（基于 MCP 协议），包括服务的连接地址、认证信息等，配置方式与标准的 MCP 配置类似。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_193.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_193.png)
 
 **在司外我们和腾讯云开发者社区提供了更多丰富的 MCP 市场： **https://cloud.tencent.com/developer/mcp**（仅对司外）**
 
 **您可在MCP市场上选择任务需要的MCP服务，然后使用说明逐步配置。**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_194.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_194.png)
 
 配置完成
 
@@ -1355,15 +1355,15 @@ QQ 邮箱连接器支持收发、搜索和整理 QQ 邮件，用自然语言读�
 
 配置路径： 新建企业微信用户群--添加群机器人--> 获取 WebHook URL 地址。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_195.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_195.png)
 
 打开WorkBuddy，选择侧边栏的“连接器”，点击右上角“自定义连接器”。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_196.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_196.png)
 
 **点击配置MCP**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_197.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_197.png)
 
 **在 ****WorkBuddy**** 中配置mcp.json， 添加企业微信机器人 MCP Server，保存即可****，可复制配置文件。**
 ```
@@ -1388,19 +1388,19 @@ https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=8ef877d5-7f76-45fa-b1f9-c8f
 ```
 配置路径及效果图。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_198.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_198.png)
 
 如果安装成功后 MCP Server 将显示绿色状态，否则显示红色状态，例如：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_199.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_199.png)
 
 **在WorkBuddy ****中描述你的需求，****WorkBuddy ****将根据您的任务需求进行分析，然后调用 MCP Server 工具来完成您的任务，例如：利用企业微信机器人 MCP 通知 企业微信机器人 MCP Server 正式产品发布， @****xxxx**** 进行验收 → Wecom Bot 自动@对应人员通知处理**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_200.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_200.png)
 
 **应用效果****: 群里直接@对应人员处理**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_201.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_201.png)
 
 从此，让 AI "连接万物"这件事，变得像安装手机 App 一样简单。
 
@@ -1420,15 +1420,15 @@ WorkBuddy 是一个"什么都能聊、什么都能做"的通用助手，但有�
 
 **打开专家中心➡️找到专家团➡️召唤一个专家团帮你干活**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_202.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_202.png)
 
 **打开专家中心➡️往下滑找到专家➡️召唤一个专家帮你干活**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_203.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_203.png)
 
 支持在搜索框中输入您想要召唤的专家/专家团功能定位，查询相应的专家/专家团。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_204.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_204.png)
 
 打开专家中心，你会看到一排排"专家卡片"。
 
@@ -1446,7 +1446,7 @@ WorkBuddy 是一个"什么都能聊、什么都能做"的通用助手，但有�
 
 严过关 — QA工程师：构造测试用例，测试并验证开发的软件产品。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_205.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_205.png)
 
 专家每张卡片上有专家名称、头衔、擅长的领域和任务示例。
 
@@ -1460,11 +1460,11 @@ WorkBuddy 是一个"什么都能聊、什么都能做"的通用助手，但有�
 
 像素君 — UI设计师：精通设计系统和组件库，追求像素级完美，打造无障碍用户界面。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_206.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_206.png)
 
 看中哪个专家/专家团，点击"召唤"，就会以这个专家/专家团的身份开启一个新的对话。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_207.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_207.png)
 
 之后你跟它交流时，它就会自动带入这个专业角色的知识和思维方式来帮你工作。
 
@@ -1472,7 +1472,7 @@ WorkBuddy 是一个"什么都能聊、什么都能做"的通用助手，但有�
 
 **技能**** VS 专家 VS 专家团**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_208.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_208.png)
 
 维度 | 技能 | 专家（Agent型） | 专家团（Team型）
 
@@ -1494,18 +1494,18 @@ WorkBuddy 的**自动化功能**就是帮你解决这个问题的。
 
 你只需要设置一次，告诉它"做什么"和"什么时候做"，之后它就会像一个准时打卡的员工，到点自动开工，做完把成果放到指定的文件夹里，等你查看。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_209.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_209.png)
 
 #### 2.7.1 如何设置一个自动化任务？
 打开自动化页面，点击“定时任务”可以看到已经安排的自动化任务，点击“运行记录”可以看到已完成的历史任务。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_210.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_211.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_210.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_211.png)
 
 点击右上角“添加”，你会看到一个配置表单，需要填的内容很直观：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_212.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_213.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_212.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_213.png)
 
 任务名称：给这个任务起个名字，方便你区分。比如"每日行业新闻"、"周五周报汇总"。
 
@@ -1539,12 +1539,12 @@ WorkBuddy 的**自动化功能**就是帮你解决这个问题的。
 
 你可以把模板理解为别人**帮你写好的"任务说明书"**。比如"竞品分析报告"、"周报生成"、"会议纪要整理"这些常见的办公场景，都有对应的模板。你只需要选一个模板，点击一键导入，相关的提示词、工作流程就自动配置好了，你稍微改改里面的具体内容（比如把公司名换成你自己的），就可以直接用。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_214.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_215.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_214.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_215.png)
 
 譬如选择“每日 AI 新闻推送”模版，选择工作空间，切换模型即可直接上手使用。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_216.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_216.png)
 
 #### 2.7.3 进阶玩法：干完活直接把结果发到你邮箱
 前面我们介绍了自动化功能——AI 按时干活，把成果存在指定文件夹里。但有时候你不方便打开电脑去翻文件夹，或者你就想第一时间看到结果。这时候可以用一个进阶玩法：打通邮件，让 AI 干完活直接把结果发到你邮箱。（详细配置见实践篇）
@@ -1559,7 +1559,7 @@ WorkBuddy 的**自动化功能**就是帮你解决这个问题的。
 
 那么每天早上你还没到公司，手机邮箱里就已经收到了一份整理好的行业简报。到了办公室打开电脑，文件夹里也有一份备份。你什么都不用做，AI 已经帮你把活干了，并且把结果送到了手边。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_217.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_217.png)
 
 **一句话总结：**预设模板让你不用从零开始写指令，一键导入就能用。邮件打通之后，AI 不光帮你干活，还会主动把成果"送上门"。
 #### 2.7.4 进阶玩法：干完活直接把结果推送到WorkBuddy小程序
@@ -1567,38 +1567,38 @@ WorkBuddy 的**自动化功能**就是帮你解决这个问题的。
 
 打开配置后，WorkBuddy 可在任务执行完成后自动将结果发送至**WorkBuddy小程序**，便于第一时间查看。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_218.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_218.png)
 
 在小程序中查看推送结果
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_219.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_219.png)
 
 ### 2.7 我的文件
 点击更多、我的文件
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_220.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_220.png)
 
 可以查看对话生成的文件
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_221.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_221.png)
 
 点击后方的...可以根据自己的需求保存、分享、收藏对应文件
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_222.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_222.png)
 
 不同类型的对话文件存在于不同分组
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_223.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_223.png)
 
 点击全部类型，可以根据文件类型检索相应文件
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_224.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_224.png)
 
 点击“云端网盘”，选择“上传文件”，可上传电脑文件至云端。
 
 在云端网盘的文件可以实现跨端同步
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_225.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_225.png)
 
 ### 2.8 资料库：借助 资料库，打造无缝衔接工作台
 #### 2.8.1 资料库是什么
@@ -1618,23 +1618,23 @@ WorkBuddy 的**自动化功能**就是帮你解决这个问题的。
 #### 2.8.2 如何连接腾讯文档
 在左侧边栏点击**资料库**，选择**腾讯文档**。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_226.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_226.png)
 
 点击**立即前往授权**后 WorkBuddy 将能读取您的文档内容，为您提供总结提炼、智能问答，以及自动化文档创作与管理。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_227.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_227.png)
 
 支持**微信/QQ扫码登录**对应文档账户。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_228.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_228.png)
 
 其他授权信息如下图，**同意**后即可使用。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_229.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_229.png)
 
 如果需要换绑资料库账号或关闭连接，可以点击对应文档，在右上角点击**解除绑定**。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_230.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_230.png)
 
 资料库完整操作流程其实就是三步：**找到文件 → 交给 AI 干活 → 结果存回去**。
 
@@ -1650,17 +1650,17 @@ WorkBuddy 的**自动化功能**就是帮你解决这个问题的。
 
 "帮我找一下腾讯文档终端旅游助手文件"
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_231.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_231.png)
 
 **方式二：关键词搜索（自己精准搜）**
 
 打开资料库页面，在右上方搜索框输入关键词后回车。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_232.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_232.png)
 
 系统会按文档标题和文档所有者两个维度帮你筛选。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_233.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_233.png)
 
 如果你知道文件名大概叫什么，用关键词搜索更快；如果只知道"大概是什么内容"，用语义搜索更省心。
 
@@ -1672,7 +1672,7 @@ WorkBuddy 的**自动化功能**就是帮你解决这个问题的。
 
 不仅支持选择在线文档，腾讯文档可以上传Word、Excel、PPT、PDF等本地文件，也可以在资料库中勾选，并添加到任务中。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_234.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_234.png)
 
 添加文件后，AI 就能直接读取文件内容来帮你处理了。在输入框里告诉 AI 你想干什么，比如：
 
@@ -1682,7 +1682,7 @@ WorkBuddy 的**自动化功能**就是帮你解决这个问题的。
 
 "根据这份 PDF 的内容，写一段 200 字的摘要"
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_235.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_235.png)
 
 第三步：产物存回资料库
 
@@ -1690,33 +1690,33 @@ AI 干完活后，结果怎么保存？
 
 在右侧 产物区域 找到 AI 生成的文件，点击文件上的 "上传到云端" 按钮，选择要存到的位置（对应的资料库）。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_236.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_236.png)
 
 存储成功后，直接在腾讯文档的 "我的文档" 里就能找到。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_237.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_237.png)
 
 **一句话总结： 资料库 = 你的云端文档 + AI 的直接通道，省去了下载/上传/切换应用的繁琐步骤。**
 #### 2.8.3 如何连接ima知识库
 在左侧边栏点击**资料库**，选择ima**文档**。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_238.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_238.png)
 
 点击**立即前往授权**后 WorkBuddy 将能读取您的文档内容，为您提供总结提炼、智能问答，以及自动化文档创作与管理。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_239.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_239.png)
 
 **使用****微信扫码****授权访问**。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_240.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_240.png)
 
 其他授权信息如下图，**同意**后即可使用。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_241.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_241.png)
 
 如果需要换绑资料库账号或关闭连接，可以点击对应文档，在右上角点击**解除绑定**。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_242.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_242.png)
 
 资料库完整操作流程其实就是三步：**找到文件 → 交给 AI 干活 → 结果存回去**。
 
@@ -1732,13 +1732,13 @@ AI 干完活后，结果怎么保存？
 
 "帮我找一下ima知识库终端旅游助手文件"
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_243.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_243.png)
 
 **方式二：关键词搜索（自己精准搜）**
 
 打开资料库页面，在右上方搜索框输入关键词后回车。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_244.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_244.png)
 
 **第二步：在任务中引用指定文件**
 
@@ -1748,7 +1748,7 @@ AI 干完活后，结果怎么保存？
 
 不仅支持选择在线文档，腾讯文档可以上传Word、Excel、PPT、PDF等本地文件，也可以在资料库中勾选，并添加到任务中。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_245.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_245.png)
 
 添加文件后，AI 就能直接读取文件内容来帮你处理了。在输入框里告诉 AI 你想干什么，比如：
 
@@ -1758,7 +1758,7 @@ AI 干完活后，结果怎么保存？
 
 "根据这份 PDF 的内容，写一段 200 字的摘要"
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_246.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_246.png)
 
 第三步：产物存回资料库
 
@@ -1766,29 +1766,29 @@ AI 干完活后，结果怎么保存？
 
 在右侧 产物区域 找到 AI 生成的文件，点击文件上的 "上传到云端" 按钮，选择要存到的位置（对应的资料库）。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_247.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_247.png)
 
 **一句话总结： 资料库 = 你的云端文档 + AI 的直接通道，省去了下载/上传/切换应用的繁琐步骤。**
 #### 2.8.4 如何连接乐享知识库
 在左侧边栏点击**资料库**，选择乐享知识库。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_248.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_248.png)
 
 点击**立即前往授权**后 WorkBuddy 将能读取您的文档内容，为您提供总结提炼、智能问答，以及自动化文档创作与管理。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_249.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_249.png)
 
 点击继续
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_250.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_250.png)
 
 授权成功
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_251.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_251.png)
 
 如果需要换绑资料库账号或关闭连接，可以点击对应文档，在右上角点击**解除绑定**。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_252.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_252.png)
 
 资料库完整操作流程其实就是三步：**找到文件 → 交给 AI 干活 → 结果存回去**。
 
@@ -1804,13 +1804,13 @@ AI 干完活后，结果怎么保存？
 
 "帮我找一下ima知识库终端旅游助手文件"
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_253.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_253.png)
 
 **方式二：****前往乐享知识库**
 
 打开资料库页面，在右上方点击“前往乐享知识库”。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_254.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_254.png)
 
 **第二步：在任务中引用指定文件**
 
@@ -1820,7 +1820,7 @@ AI 干完活后，结果怎么保存？
 
 不仅支持选择在线文档，腾讯文档可以上传Word、Excel、PPT、PDF等本地文件，也可以在资料库中勾选，并添加到任务中。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_255.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_255.png)
 
 添加文件后，AI 就能直接读取文件内容来帮你处理了。在输入框里告诉 AI 你想干什么，比如：
 
@@ -1830,7 +1830,7 @@ AI 干完活后，结果怎么保存？
 
 "根据这份 PDF 的内容，写一段 200 字的摘要"
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_256.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_256.png)
 
 第三步：产物存回资料库
 
@@ -1838,7 +1838,7 @@ AI 干完活后，结果怎么保存？
 
 在右侧 产物区域 找到 AI 生成的文件，点击文件上的 "上传到云端" 按钮，选择要存到的位置（对应的资料库）。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_257.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_257.png)
 
 **一句话总结： 资料库 = 你的云端文档 + AI 的直接通道，省去了下载/上传/切换应用的繁琐步骤。**
 ### 2.9 灵感：零配置直接生成属于你的成品
@@ -1895,7 +1895,7 @@ AI 干完活后，结果怎么保存？
 
 就像逛淘宝首页：有推荐爆款，有分类导航，还有搜索框，三种方式都能找到你想要的。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_258.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_258.png)
 
 **第二步：选择案例**
 
@@ -1911,7 +1911,7 @@ AI 干完活后，结果怎么保存？
 
 就像在短视频平台刷到一个好的教程视频：看看封面预览、了解视频内容，喜欢就收藏。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_259.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_259.png)
 
 **第三步：开始制作**
 
@@ -1933,7 +1933,7 @@ AI 干完活后，结果怎么保存？
 
 就像用美图秀秀的滤镜：系统已经帮你调好了所有参数，你直接用就行；想微调也可以，但完全不是必须的。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_260.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_260.png)
 
 **第四步：成果查看**
 
@@ -1943,7 +1943,7 @@ AI 干完活后，结果怎么保存？
 
 网页类产物（HTML 页面）— 系统会自动打开内置浏览器，直接预览最终效果，所见即所得。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_261.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_261.png)
 
 **探索 VS 技能 VS 专家**
 
@@ -1988,7 +1988,7 @@ Skill 是锅碗瓢盆（厨具）
 ```
 效果：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_262.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_262.png)
 
 结果生成后，如果你觉得某些地方不对，不需要自己动手改文档——直接用自然语言告诉 WorkBuddy 即可，就像给同事提修改意见一样。比如：
 
@@ -2004,18 +2004,18 @@ WorkBuddy 会在原有基础上按你的要求更新，不需要重新写提示�
 
 还可以召唤”文档生成专家“辅助制作
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_263.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_263.png)
 
 效果：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_264.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_264.png)
 
 ### 3.3 数据分析并可视化
 #### 3.3.1 Excel表格转为可视化图表
 当已有 Excel（.xlsx / .csv）格式的数据文件时，WorkBuddy 可以直接读取文件内容，根据需求生成对应的可视化图表。
 ##### 3.3.1.1 导入数据文件
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_265.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_265.png)
 
 ##### 3.3.1.2 描述需求
 示例提示词：
@@ -2024,8 +2024,8 @@ WorkBuddy 会在原有基础上按你的要求更新，不需要重新写提示�
 ```
 ##### 3.3.1.3 预览结果
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_266.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_267.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_266.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_267.png)
 
 #### 3.3.2 数据搜集并生成可视化报告
 当数据尚未整理成文件，或需要从网络、多个来源搜集信息时，WorkBuddy 可以完成从数据采集到报告生成的端到端流程。
@@ -2051,7 +2051,7 @@ AI 将根据需求，从公开数据源搜集相关信息，完成数据分析�
 ```
 配置完成后效果如下：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_268.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_268.png)
 
 #### 3.4.2 发出你的第一条简报报指令
 先手动触发一次，验证效果。把以下指令粘贴到 WorkBuddy 的对话框，按回车发送：
@@ -2060,7 +2060,7 @@ AI 将根据需求，从公开数据源搜集相关信息，完成数据分析�
 ```
 WorkBuddy 会自动拆解这个任务，你能在界面上看到它一步步执行：搜索天气 → 抓取资讯 → 读取你的任务文件 → 生成文案 → 发送到QQ邮箱。整个过程约 2-3 分钟。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_269.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_269.png)
 
 #### 3.4.3 设置每日定时发送
 手动跑通之后，接下来告诉 WorkBuddy 每天自动重复这件事：
@@ -2069,9 +2069,9 @@ WorkBuddy 会自动拆解这个任务，你能在界面上看到它一步步执�
 ```
 可以看到AI自动创建了一个自动化任务，在左侧边栏“自动化”目录下可以管理所有自动任务。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_270.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_271.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_272.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_270.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_271.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_272.png)
 
 #### 3.4.4 个性化调整
 WorkBuddy 的强大之处在于，改一条自然语言就能改变早报内容。以下是一些常见调整方向：
@@ -2087,7 +2087,7 @@ WorkBuddy 的强大之处在于，改一条自然语言就能改变早报内容�
 #### 3.5.1 让AI帮你设计应用
 为了更好的执行应用开发工作，让AI完成所有的代码和界面开发，我们选择**代码开发模式****开始新的对话****。**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_273.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_273.png)
 
 在对话框中输入以下提示词：
 ```
@@ -2095,7 +2095,7 @@ WorkBuddy 的强大之处在于，改一条自然语言就能改变早报内容�
 ```
 WorkBuddy 会理解你的需求，自动生成完整的应用代码并运行，最终效果如图：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_274.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_274.png)
 
 #### 3.5.2 让AI帮你解决报错
 当项目运行中出现异常时，只需在对话中描述观察到的现象，例如：
@@ -2140,7 +2140,7 @@ AI 将自动执行以下步骤：
 ```
 AI执行完成后，打开技能栏，在已安装目录下可以看到新增的Skill，即为安装成功。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_275.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_275.png)
 
 效果：
 
@@ -2148,8 +2148,8 @@ AI执行完成后，打开技能栏，在已安装目录下可以看到新增的
 
 WorkBuddy 会自动识别到这是一条"灵感"类型的内容，然后将内容梳理后存入系统，最后回复告知你已记录成功。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_276.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_277.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_276.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_277.png)
 
 ## 4. 高效养虾小技巧
 ### 4.1 从桌面端、痛点开始，别一来就远程
@@ -2163,7 +2163,7 @@ WorkBuddy 会自动识别到这是一条"灵感"类型的内容，然后将内�
 
 想让虾精准执行，记住这个三要素公式：
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_278.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_278.png)
 
 💡 **新手小贴士：**如果不确定从哪里开始，可以先问虾：「我想做 XX，你需要我提供哪些信息？」让虾帮你梳理需要补充的要素，再开始正式提问。
 ### 4.3 小步快跑，一次搞定一件事
@@ -2173,7 +2173,7 @@ WorkBuddy 会自动识别到这是一条"灵感"类型的内容，然后将内�
 
 更好的做法是：把大任务拆解成独立的小目标，一次只推进一步。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_279.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_279.png)
 
 这样每一步都有明确的验收标准，出了问题也方便定位和回滚，不用推倒重来。
 ### 4.4 不满意就追问，别一轮定生死
@@ -2181,7 +2181,7 @@ WorkBuddy 会自动识别到这是一条"灵感"类型的内容，然后将内�
 
 很多用户第一次得到不满意的回答，就放弃了——这是最可惜的。AI 对话的精髓在于多轮迭代，第一次回答只是起点，而不是终点。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_280.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_280.png)
 
 追问公式参考：
 ```
@@ -2193,7 +2193,7 @@ WorkBuddy 会自动识别到这是一条"灵感"类型的内容，然后将内�
 
 AI 对你用词的细微差异非常敏感。同一个需求，换一种表达方式，可能会得到完全不同质量的回答。描述越具体、越有场景感，AI 越能「代入」你的处境，给出更贴切的结果。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_281.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_281.png)
 
 优化问法的几个方向：
 
@@ -2211,7 +2211,7 @@ AI 对你用词的细微差异非常敏感。同一个需求，换一种表达�
 
 WorkBuddy 内置了「专家」功能，提供了各行各业的预设角色——法律顾问、产品经理、数据分析师、营销文案……一键召唤，虾就会以该身份来回答你的问题。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_282.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_282.png)
 
 本质上，这是在给虾设定一个「初始化角色提示」，让它的回答框架和专业用语立刻对齐对应领域的思维方式。使用专家角色的回答，在专业性和针对性上，效果会好得多。
 ### 4.7 给虾看例子，比说一堆要求管用
@@ -2219,7 +2219,7 @@ WorkBuddy 内置了「专家」功能，提供了各行各业的预设角色—�
 
 语言描述有时候难以精确传达你期望的「感觉」。这时候，最省力也最有效的方式是：直接把一个你满意的样本扔给虾，告诉它「照这个来」。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_283.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_283.png)
 
 **AI 更擅长"模仿"而不是"从零想象"**。给它一个锚点，它就能在那个基础上发挥得更好。
 ### 4.8 善用多任务，别在烂上下文里死磕
@@ -2227,7 +2227,7 @@ WorkBuddy 内置了「专家」功能，提供了各行各业的预设角色—�
 
 就像给每件事单独准备一张桌子，互不干扰，同时推进。写方案一个窗口、整理数据一个窗口、回邮件一个窗口，效率翻倍。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_284.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_284.png)
 
 另一方面，当一个会话太长、虾开始"前说后忘"时，果断开新窗口，把关键背景简洁重述一遍。**AI 的上下文窗口有限**，对话越长能"记住"的越少。保持会话干净，才能让虾保持清醒。
 ### 4.9 易「虾」改，频繁备份和版本管理
@@ -2237,7 +2237,7 @@ WorkBuddy 再能干，也不是每次都稳。让虾帮你修改文档、方案�
 
 虾有时候会改过头：删掉你想留的内容、打乱原有的格式、或者越改越偏。等你发现不对劲，原来的版本可能已经覆盖掉了。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_285.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_285.png)
 
 真正成熟的用法不是“希望它永远不出错”，而是： 出错也不怕，因为你留了后路。
 ### 4.10 用户自动化，让虾自动干活
@@ -2255,7 +2255,7 @@ WorkBuddy 支持自动化能力，你不必每次都手动触发虾。通过定�
 
 📬 定期抓取并整理行业资讯
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_286.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_286.png)
 
 这才是 AI 助手的终极形态：不需要你每次守着屏幕，它自己就把事情干完了。
 
@@ -2269,7 +2269,7 @@ WorkBuddy 支持自动化能力，你不必每次都手动触发虾。通过定�
 
 而"PUA 虾"的意思是——适当给 AI 心理暗示和正向激励，往往能让输出质量更上一层楼。别笑，这真的管用。虽然虾没有情绪，但这种「激励」会影响它选择的词语框架和回答的深度。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_287.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_287.png)
 
 **底层逻辑：**你的精力应该花在"做决策"和"创造性思考"上，机械性的执行工作让 AI 代劳。这不是偷懒，是让对的人（和AI）做对的事。
 ## 5. 最值得装的 10 个零成本 Skill
@@ -2310,11 +2310,11 @@ WorkBuddy 支持自动化能力，你不必每次都手动触发虾。通过定�
 ```
 可以看到 WorkBuddy 正在模拟人类阅读这篇文章
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_288.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_288.png)
 
 最终给出了非常到位的总结和文档
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_289.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_289.png)
 
 ### 5.2. 办公文档四件套：PDF / Word / PPT / Excel
 仓库：
@@ -2344,7 +2344,7 @@ xlsx：清洗表格、补公式、整理列、输出汇总版结果
 使用PDF / Word / PPT / Excel skill各自创建一个对应格式的文件，我现在需要展示你的办公能力，文件内容你自己添加合适的
 ```
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_290.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_290.png)
 
 ### 5.3. Local Whisper
 安装名：local-whisper
@@ -2369,7 +2369,7 @@ local-whisper 好用的地方，是它把语音转文字这件事拉回了本地
 帮我把2384e2002bc3666f30b1a252e1dfe679这段中文音频转成文字，再基于转写结果整理成一个概览
 ```
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_291.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_291.png)
 
 ### 5.4. yt-dlp-downloader
 安装名：yt-dlp-downloader
@@ -2394,7 +2394,7 @@ yt-dlp-downloader 把这个链路打通了。它不只是能下载 YouTube，也
 帮我把https://www.bilibili.com/video/BV11MwXzyEtG/?spm_id_from=333.1007.tianma.4-2-12.click&vd_source=0e5a5abd004459fa9fbd8221ab8dfb49这个 B 站视频下载下来，优先保留字幕；然后根据字幕内容，整理成一份 5 点式摘要。
 ```
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_292.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_292.png)
 
 ### 5.5. Web Search
 安装名：web-search
@@ -2420,7 +2420,7 @@ web-search 的价值，不只是单纯把“搜索”塞给 AI，而是让 WorkB
 帮我搜索最近 30 天关于“AI 浏览器代理”的文章，筛出最值得看的 5 篇，并各用一句话告诉我为什么值得看。
 ```
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_293.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_293.png)
 
 ### 5.6 Obsidian
 安装名：obsidian
@@ -2447,7 +2447,7 @@ obsidian Skill 的意义，就是让 AI 直接进入你的第二大脑。不是�
 帮我把 WorkBuddy 文件夹下今天新建的文件夹的内容读取一下，然后把每一个文件夹下的内容梳理成一个独立的md放在obsidian文件夹下，在obsidian文件夹下创建一个以今天日期命名的文件夹汇总这些md文件，方便我写日报
 ```
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_294.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_294.png)
 
 可以看到今日工作情况已经被收录成md文件，WorkBuddy 可以直接读取，还可以和后续文件形成知识图谱，实现知识的复利。
 ### 5.7. Skill Scanner
@@ -2473,8 +2473,8 @@ skill-scanner 的价值，不在于让 AI 更强，而在于让你别装错东�
 
 比如，下面是安装 websearch 时给出的审计报告，**先审计，后安装，安全感满满**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_295.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_296.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_295.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_296.png)
 
 ### 5.8. self-improvement
 安装名：self-improvement
@@ -2501,7 +2501,7 @@ self-improvement 正是在补这一块。它让 AI 能把错误、修正、经�
 #### 5.8.2 应用案例
 例如：新开一个对话，说我是湖北人，不爱吃辣，在另外一个对话中，WorkBuddy 依旧记得我的信息。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_297.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_297.png)
 
 ### 5.9. Find Skills
 安装名：find-skills
@@ -2528,7 +2528,7 @@ find-skills 像一个 Skill 商店里的懂行导购。你只需要讲需求，�
 ```
 可以看到 WorkBuddy 成功调用这个 skill ，并且给我推荐了很多我没有安装的 skill
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_298.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_298.png)
 
 ### 5.10. Frontend Design
 安装名：frontend-design
@@ -2555,8 +2555,8 @@ frontend-design 的价值，不是让 AI 会写 HTML，而是让它在做界面�
 使用 Fronted design 帮我做一个 WorkBuddy 产品介绍页，要求首屏有强记忆点，整体风格不要像普通模板站，给我一个可以直接预览的前端页面版本。
 ```
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_299.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_300.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_299.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_300.png)
 
 **直接把这段话贴给 AI**
 ```
@@ -2593,7 +2593,7 @@ frontend-design 的价值，不是让 AI 会写 HTML，而是让它在做界面�
 ### 6.1 下载安装
 #### 6.1.1安装 Mac 版提示安装包已损坏
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_301.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_301.png)
 
 重启电脑再尝试安装，这是苹果电脑的一个共性bug。
 
@@ -2602,15 +2602,15 @@ frontend-design 的价值，不是让 AI 会写 HTML，而是让它在做界面�
 不会。重新安装原数据不会影响，但需要注意卸载方式，有的卸载应用会清除部分配置。
 #### 6.1.3 安装 Mac 版提示无法写入程序用户数据
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_302.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_302.png)
 
 （1）前往 /Users 文件夹修改权限为读写，
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_303.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_303.png)
 
 （2）进行共享与权限配置，将用户名设置为读与写权限。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_304.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_304.png)
 
 （3）如以上方法无效，或有技术背景的同学，也可直接打开电脑终端执行命令，执行后重启 WorkBuddy
 ```
@@ -2625,7 +2625,7 @@ sudo chmod 775 ~/.WorkBuddy
 #### 6.3.1 无新版本提示或点击检查更新报错
 卸载当前版本，前往官网下载最新版本[https://www.codebuddy.cn/work/](https://www.codebuddy.cn/work/)。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_305.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_305.png)
 
 ### 6.4 跨端问题
 #### 6.4.1 配置和会话记录支持跨设备同步吗？
@@ -2637,7 +2637,7 @@ sudo chmod 775 ~/.WorkBuddy
 #### 6.4.4 自定义 Skills 在本地维护后，可以云端调用吗？
 支持，可以直接上传到 WorkBuddy 中
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_306.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_306.png)
 
 #### 6.4.5 支持服务器或容器部署吗？
 暂不支持，仅限本地安装.
@@ -2653,7 +2653,7 @@ sudo chmod 775 ~/.WorkBuddy
 企微连接的是最后一个登录的设备（待确认）。
 #### 6.4.11 移动端报错 Local Agent Error: AGENTINVOKABLE CUSTOM MODEL NOT FOUND
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_307.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_307.png)
 
 建议重试或切换模型。
 #### 6.4.12 WorkBuddy 设置自动化任务后，企业微信并未收到相应的推送通知
@@ -2662,7 +2662,7 @@ bot 暂不支持自动推送，后续会支持。
 #### 6.5.1 如何指定工作空间？
 点击左侧**新建任务**，在对话框右下角**选择文件夹**处点击打开下拉框指定工作空间文件夹。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_308.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_308.png)
 
 #### 6.5.2 工作空间可以修改命名吗？
 暂不支持，但可以修改任务名。
@@ -2672,24 +2672,24 @@ bot 暂不支持自动推送，后续会支持。
 #### 6.6.1 怎么切换颜色主题 ？
 左下角点击头像后在 **浅色主题/深色主题** 处切换。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_309.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_309.png)
 
 #### 6.6.2 怎么切换语言？
 左下角点击头像后在 **语言** 处切换。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_310.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_311.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_310.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_311.png)
 
 ### 6.7 使用问题
 #### 6.7.1 Skills无法在对话框中引用怎么办？
 进入左侧**技能**板块打开对应skill后，无需引用，在对话过程中WorkBuddy会自动读取。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_312.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_312.png)
 
 #### 6.7.2 如何导出日志？
 在上方导航栏点击 **帮助 - 打开日志文件夹 ****可以找到对应日期的日志。**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_313.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_313.png)
 
 #### 6.7.3 连接不上Figma官方的MCP
 Figma官方有限制，可以先试试腾讯设计 Ardot 新品体验 [https://d.qq.com](https://d.qq.com)。
@@ -2697,31 +2697,31 @@ Figma官方有限制，可以先试试腾讯设计 Ardot 新品体验 [https://d
 #### 6.8.1 积分（credits）用量在哪里查看？
 点击头像后再点击 **积分余额**** **进入看板。
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_314.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_314.png)
 
 #### 6.8.2 如何提高积分（ Credits）额度
 **从CodeBuddy 进行采购：点击 ****[https://www.codebuddy.cn/profile/plan](https://www.codebuddy.cn/profile/plan)**** 进行下单采购**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_315.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_315.png)
 
 **接入自有模型 API **
 
 **点击配置自定义模型**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_316.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_316.png)
 
 **按照自己采购的模型供应商进行补充API Key 等信息**
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_317.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_317.png)
 
 #### 6.8.3 WorkBuddy的个人版、企业版有独立的收费逻辑么？还是跟CodeBuddy计费逻辑一样？
 WorkBuddy账户与CodeCuddy是共用的。
 ### 6.9 性能和资源
 #### 6.9.1 报错 invoke model error / Cannot connect to APl / Invalid request parameters
 
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_318.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_319.png)
-![image](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260816125732_320.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_318.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_319.png)
+![image](https://janycode.github.io/img/posts/WorkBuddy万字长文从入门到精通/20260816125732_320.png)
 
 模型资源紧张，建议**重试或切换其他模型**。
 #### 6.9.2 WorkBuddy运行时主要消耗哪些资源？

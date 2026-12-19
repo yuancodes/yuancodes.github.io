@@ -12,7 +12,7 @@ categories:
 
 
 
-![001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/001.png)
+![001](https://janycode.github.io/img/posts/MyBatis-Plus-链式编程-批量操作/001.png)
 
 ### 1. 链式编程
 

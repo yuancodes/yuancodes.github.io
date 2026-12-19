@@ -11,7 +11,7 @@ categories:
 - 05_TypeScript
 ---
 
-![React](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260123164723034.png)
+![React](https://janycode.github.io/img/posts/TS-React/20260123164723034.png)
 
 参考：
 
@@ -48,9 +48,9 @@ create-react-app react-ts --template typescript
 
 解决：飘红的语法报错就没有了！
 
-![image-20260126194329125](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126194615944.png)
+![image-20260126194329125](https://janycode.github.io/img/posts/TS-React/20260126194615944.png)
 
-![image-20260126194401119](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126194618622.png)
+![image-20260126194401119](https://janycode.github.io/img/posts/TS-React/20260126194618622.png)
 
 
 

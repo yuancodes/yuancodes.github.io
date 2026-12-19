@@ -12,7 +12,7 @@ categories:
 #### 1.1 MVC 模式
 
 MVC 设计模式核心概念：
-![MVC设计模式](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316153653.jpg)
+![MVC设计模式](https://janycode.github.io/img/posts/MVC开发模式/20230316153653.jpg)
 ● Model  模型层，数据封装
 ● View  视图层，数据可视
 ● Controller  控制层，请求处理 + 业务处理 + 数据库操作
@@ -23,26 +23,26 @@ MVC 设计模式核心概念：
 ● Service  业务层，只处理业务
 ● Dao  持久层，只处理数据库操作
 
-![MVC 设计模式](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316153717.jpg)
+![MVC 设计模式](https://janycode.github.io/img/posts/MVC开发模式/20230316153717.jpg)
 
 
 
 #### 1.2 Spring 分层体系结构
 
-![image-20200530164500359](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530164500359.png)
+![image-20200530164500359](https://janycode.github.io/img/posts/MVC开发模式/image-20200530164500359.png)
 
 
 
 ### 2. 案例：用户管理实现
 
 **主界面**：
-![JSP+MVC+三层架构设计](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316153727.png)
+![JSP+MVC+三层架构设计](https://janycode.github.io/img/posts/MVC开发模式/20230316153727.png)
 
 **核心功能**：
 JSP + MVC + 三层架构设计实现，用户信息(id/username/password)的注册、删除、修改、查询展示所有、登陆、登出。
 
 **核心流程图**(点击/拖动均可放大)：
-![JSP+MVC+三层架构设计](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316153735.png)
+![JSP+MVC+三层架构设计](https://janycode.github.io/img/posts/MVC开发模式/20230316153735.png)
 User.java
 
 ```java

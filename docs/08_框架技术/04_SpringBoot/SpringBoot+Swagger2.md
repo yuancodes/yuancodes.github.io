@@ -10,13 +10,13 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-Swagger2/20200708160946.png)
 
 参考资料：https://www.springcloud.cc/spring-boot.html
 
 中文文档2：https://felord.cn/_doc/_springboot/2.1.5.RELEASE/_book/index.html
 
-![image-20200824013238704](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200824013240.png)
+![image-20200824013238704](https://janycode.github.io/img/posts/SpringBoot-Swagger2/20200824013240.png)
 
 
 

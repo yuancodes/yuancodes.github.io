@@ -17,9 +17,9 @@ categories:
 
 jar包下载地址：[https://mvnrepository.com/](https://mvnrepository.com/)
 
-![image-20230316141008404](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141009.png)
+![image-20230316141008404](https://janycode.github.io/img/posts/druid连接池/20230316141009.png)
 导入IDEA，位置：project\lib\
-![image-20230316141016791](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141039.png)
+![image-20230316141016791](https://janycode.github.io/img/posts/druid连接池/20230316141039.png)
 
 ### 2. 配置文件
 位置：project\src\database.properties

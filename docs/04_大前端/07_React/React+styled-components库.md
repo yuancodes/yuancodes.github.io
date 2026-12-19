@@ -10,7 +10,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React-styled-components库/20260128100650181.png)
 
 参考：
 
@@ -82,7 +82,7 @@ export default class App extends Component {
 }
 ```
 
-![image-20260127160551278](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260127160552885.png)
+![image-20260127160551278](https://janycode.github.io/img/posts/React-styled-components库/20260127160552885.png)
 
 
 
@@ -117,7 +117,7 @@ export default class App extends Component {
 }
 ```
 
-![image-20260127161327218](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260127161328211.png)
+![image-20260127161327218](https://janycode.github.io/img/posts/React-styled-components库/20260127161328211.png)
 
 
 
@@ -146,7 +146,7 @@ function Child(props) {
 }
 ```
 
-![image-20260127161737462](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260127161738680.png)
+![image-20260127161737462](https://janycode.github.io/img/posts/React-styled-components库/20260127161738680.png)
 
 
 
@@ -179,7 +179,7 @@ export default class App extends Component {
 }
 ```
 
-![image-20260127162109107](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260127162110372.png)
+![image-20260127162109107](https://janycode.github.io/img/posts/React-styled-components库/20260127162110372.png)
 
 
 
@@ -216,7 +216,7 @@ export default class App extends Component {
 }
 ```
 
-![chrome-capture-2026-01-27](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260127163043755.gif)
+![chrome-capture-2026-01-27](https://janycode.github.io/img/posts/React-styled-components库/20260127163043755.gif)
 
 
 

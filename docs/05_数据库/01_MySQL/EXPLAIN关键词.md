@@ -10,9 +10,9 @@ categories:
 - 01_MySQL
 ---
 
-![image-20200812132737977](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200812132738.png)
+![image-20200812132737977](https://janycode.github.io/img/posts/EXPLAIN关键词/20200812132738.png)
 
-![EXPLAIN](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/EXPLAIN.png)
+![EXPLAIN](https://janycode.github.io/img/posts/EXPLAIN关键词/EXPLAIN.png)
 
 ### 1. EXPLAIN简介
 

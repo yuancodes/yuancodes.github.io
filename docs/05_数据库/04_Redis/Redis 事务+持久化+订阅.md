@@ -10,7 +10,7 @@ categories:
 - 04_Redis
 ---
 
-![image-20200815230439632](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815230440.png)
+![image-20200815230439632](https://janycode.github.io/img/posts/Redis-事务-持久化-订阅/20200815230440.png)
 
 官网教程：https://www.redis.net.cn/tutorial/3515.html
 
@@ -27,7 +27,7 @@ Redis中的事务的作用就是`串联多个命令，防止别的命令插队`�
     * 直到输入 exec 命令后，Redis 会将队列中的命令依次执行；
     * 如果输入 discard 命令用来撤销 exec 之前被暂存的命令，并不是回滚。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707195012.png)
+![img](https://janycode.github.io/img/posts/Redis-事务-持久化-订阅/20200707195012.png)
 
  
 
@@ -39,7 +39,7 @@ watch 表示监控，相当于加锁，但在执行完 exec 时就会解锁。
 
 unwacth 取消所有锁。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707195350.png)
+![img](https://janycode.github.io/img/posts/Redis-事务-持久化-订阅/20200707195350.png)
 
 
 
@@ -69,9 +69,9 @@ Redis有两种持久化方式：**`RDB`**和**`AOF`**。
 
 `R`edis `D`ata`B`ase, 将内存中的数据以快照的方式写入磁盘中，在 redis.conf 文件中，可以找到如下配置：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707195633.png)
+![img](https://janycode.github.io/img/posts/Redis-事务-持久化-订阅/20200707195633.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707195646.png)
+![img](https://janycode.github.io/img/posts/Redis-事务-持久化-订阅/20200707195646.png)
 
 ```shell
 save 900 1
@@ -94,11 +94,11 @@ RDB方式存储的数据会在 `dump.rdb` 文件中（在哪个目录启动 redi
 
 AOF，Append Of File。默认是不开启的，需要手动开启，同样是在 redis.conf 文件中开启，如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707195908.png)
+![img](https://janycode.github.io/img/posts/Redis-事务-持久化-订阅/20200707195908.png)
 
 配置文件中的 `appendonly 修改为 yes`，开启AOF持久化。开启后，启动redis服务端，发现多了一个`appendonly.aof` 文件。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707195934.png)
+![img](https://janycode.github.io/img/posts/Redis-事务-持久化-订阅/20200707195934.png)
 
 之后任何的操作都会保存在 appendonly.aof 文件中，可以进行 cat 查看(保存了 redis 客户端执行过的命令)，Redis 启动时会将 appendonly.aof 文件中的内容执行一遍。
 
@@ -132,7 +132,7 @@ AOF appendfsync 有着`多种持久化策略`：
 
 * `no` : **不同步**。
 
-![image-20200707200415023](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707200416.png)
+![image-20200707200415023](https://janycode.github.io/img/posts/Redis-事务-持久化-订阅/20200707200416.png)
 
 AOF 文件是一个只进行追加操作的日志文件，对文件写入不需要进行 seek，即使在追加的过程中，写入了不完整的命令（例如：磁盘已满），可以使用 redis-check-aof 工具可以修复这种问题。
 
@@ -160,5 +160,5 @@ Redis 可以在 AOF 文件变得过大时，会自动地在后台对 AOF 进行�
 
 同时打开两个客户端，一个订阅频道，一个在频道中发布内容，订阅频道的客户端会接收到消息。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707201004.png)
+![img](https://janycode.github.io/img/posts/Redis-事务-持久化-订阅/20200707201004.png)
 

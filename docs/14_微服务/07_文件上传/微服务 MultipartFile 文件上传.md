@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20200729130824878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200729130826.png)
+![image-20200729130824878](https://janycode.github.io/img/posts/微服务-MultipartFile-文件上传/20200729130826.png)
 
 
 

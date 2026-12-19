@@ -19,10 +19,10 @@ Lombok是一个Java库，它会自动插入编辑器和构建工具中，Lombok�
 3. IDEA 打开注解开发：**Settings** >> **Build** >> **Compiler** >> `☑`**Enable annotation processing**
 
 
-![image-20230316133931471](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316133932.png)
+![image-20230316133931471](https://janycode.github.io/img/posts/IDEA-lombok注解开发/20230316133932.png)
 
 ### 2. Lombok 基本用法
-![image-20230316133941838](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316133942.png)
+![image-20230316133941838](https://janycode.github.io/img/posts/IDEA-lombok注解开发/20230316133942.png)
 
 **@Getter / @Setter** 源码
 
@@ -93,7 +93,7 @@ public class User {
 }
 ```
 
-![image-20230316133958878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316133959.png)
+![image-20230316133958878](https://janycode.github.io/img/posts/IDEA-lombok注解开发/20230316133959.png)
 
 自然包含如下注解效果：
 
@@ -166,7 +166,7 @@ public class User {
     public User name(String name) {}
 }
 ```
-![image-20220310224537742](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220310224538.png)
+![image-20220310224537742](https://janycode.github.io/img/posts/IDEA-lombok注解开发/20220310224538.png)
 
 2. chain属性
    chain设置为true，则setter方法返回当前对象。该属性默认为false，(如果当fluent为true时，chain默认则为true).   
@@ -183,7 +183,7 @@ public class User {
     public User setName(String name) {}
 }
 ```
-![image-20220310224555386](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220310224556.png)
+![image-20220310224555386](https://janycode.github.io/img/posts/IDEA-lombok注解开发/20220310224556.png)
 
 3. prefix属性
    prefix可以指定前缀，生成get/set方法时会去掉指定的前缀

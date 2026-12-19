@@ -26,7 +26,7 @@ Apache JMeter是一款纯java编写负载功能测试和性能测试开源工具
 
 1.官网下载地址：http://www.oracle.com/technetwork/java/javase/downloads/index.html 
 2.选择Java SE 8u151/ 8u152，点击JDK下载 
- ![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095400.png)
+ ![img](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095400.png)
 3.安装下载的JDK 
 4.配置系统环境变量
 
@@ -35,13 +35,13 @@ Apache JMeter是一款纯java编写负载功能测试和性能测试开源工具
 官网下载地址：http://jmeter.apache.org/download_jmeter.cgi
 下载最新JMeter 3.3版本：apache-jmeter-3.3.zip 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095425.png)
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095425.png)
 
 下载完成后解压zip包
 启动JMeter 
 双击JMeter解压路径（apache-jmeter-3.3\bin）bin下面的jmeter.bat即可 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095431.png)
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095431.png)
 
 ## 3. 测试实例
 
@@ -69,10 +69,10 @@ wd: 搜索词
 
 右键点击“测试计划” -> “添加” -> “Threads(Users)” -> “线程组” 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095509.png)
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095509.png)
 
 这里可以配置线程组名称，线程数，准备时长（Ramp-Up Period(in seconds)）循环次数，调度器等参数： 
- ![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095513.png)
+ ![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095513.png)
 线程组参数详解： 
 1.**线程数**：虚拟用户数。一个虚拟用户占用一个进程或线程。设置多少虚拟用户数在这里也就是设置多少个线程数。 
 2.**Ramp-Up Period(in seconds)准备时长**：设置的虚拟用户数需要多长时间全部启动。如果线程数为10，准备时长为2，那么需要2秒钟启动10个线程，也就是每秒钟启动5个线程。 
@@ -89,9 +89,9 @@ wd: 搜索词
 #### 4.2 添加HTTP请求
 
 右键点击“线程组” -> “添加” -> “Sampler” -> “HTTP请求” 
- ![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095547.png)
+ ![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095547.png)
 对于我们的接口http://www.baidu.com/s?ie=utf-8&wd=jmeter性能测试，可以参考下图填写： 
- ![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095551.png)
+ ![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095551.png)
 Http请求主要参数详解：
 
 1.Web服务器 
@@ -108,46 +108,46 @@ Content encoding ：编码方式，默认为ISO-8859-1编码，这里配置为ut
 ####  4.3 添加察看结果树
 
 右键点击“线程组” -> “添加” -> “监听器” -> “察看结果树” 
- ![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095610.png)
+ ![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095610.png)
 这时，我们运行Http请求，修改响应数据格式为“HTML Source Formatted”，可以看到本次搜索返回结果页面标题为”jmeter性能测试_百度搜索“。 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095616.png) 
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095616.png) 
 
 #### 4.4 添加用户自定义变量
 
 我们可以添加用户自定义变量用以Http请求参数化，右键点击“线程组” -> “添加” -> “配置元件” -> “用户定义的变量”： 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095633.png)
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095633.png)
 
 新增一个参数wd，存放搜索词： 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095646.png)
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095646.png)
 
 并在Http请求中使用该参数，格式为：${wd} 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095655.png) 
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095655.png) 
 
 #### 4.5 添加断言(可选)
 
  右键点击“HTTP请求” -> “添加”-> “断言” -> “响应断言” 
- ![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095731.png)
+ ![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095731.png)
 我们校验返回的文本中是否包含搜索词，添加参数${wd}到要测试的模式中： 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095742.png) 
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095742.png) 
 
 #### 4.6 添加断言结果(可选)
 
  右键点击“HTTP请求” -> “添加”-> “监听器” -> “断言结果” 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095749.png)
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095749.png)
 这时，我们再运行一次就可以看到断言结果成功或失败了 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095757.png) 
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095757.png) 
 
 #### 4.7 添加聚合报告
 
  右键点击“线程组” -> “添加” -> “监听器” -> “聚合报告”，用以存放性能测试报告 
- ![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095802.png)
+ ![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095802.png)
 
 这样，我们就完成了一个完整Http接口的JMeter性能测试脚本编写。
 
@@ -157,21 +157,21 @@ Content encoding ：编码方式，默认为ISO-8859-1编码，这里配置为ut
 
 点击线程组，配置本次性能测试相关参数：线程数，循环次数，持续时间等，这里我们配置并发用户数为10，持续时间为60s 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095825.png) 
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095825.png) 
 
 #### 5.2 执行测试
 
 
 点击绿色小箭头按钮即可启动测试，测试之前需要点击小扫把按钮清除之前的调试结果。 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095858.png) 
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095858.png) 
 
 ## 6. 分析测试报告
 
 
 待性能测试执行完成后，打开聚合报告可以看到： 
 
-![jmeter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305095855.png)
+![jmeter](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305095855.png)
 聚合报告参数详解： 
 1.**Label**：每个 JMeter 的 element（例如 HTTP Request）都有一个 Name 属性，这里显示的就是 Name 属性的值 
 2.**#Samples**：请求数，表示这次测试中一共发出了多少个请求，进而`QPS = 总请求数(#Samples)/测试总时长(秒)`
@@ -194,11 +194,11 @@ Content encoding ：编码方式，默认为ISO-8859-1编码，这里配置为ut
 
 2.在jmter的bin文件夹中，设置jmeter.properties 中的sampleresult.default.encoding=UTF-8（去掉#）
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305100001.png)
+![img](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305100001.png)
 
  3.线程组-添加-后置处理器-Beanshell PostProcessor 弹出对话框中输入 prev.setDataEncoding(" utf-8")
 
-  ![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305100011.png)
+  ![img](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305100011.png)
 
  
 
@@ -213,4 +213,4 @@ Content encoding ：编码方式，默认为ISO-8859-1编码，这里配置为ut
 
 ## 9. 接口压测表格记录
 
-![image-20250305140523998](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250305140525.png)
+![image-20250305140523998](https://janycode.github.io/img/posts/Jmeter-完整教程/20250305140525.png)

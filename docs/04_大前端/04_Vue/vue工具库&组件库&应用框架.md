@@ -11,7 +11,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/vue工具库-组件库-应用框架/20200723170735.png)
 
 参考资料：
 
@@ -788,7 +788,7 @@ export default {
 </style>
 ```
 
-![image-20251228220036213](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251228220038127.png)
+![image-20251228220036213](https://janycode.github.io/img/posts/vue工具库-组件库-应用框架/20251228220038127.png)
 
 ### 2.2 滑动吸顶
 
@@ -886,7 +886,7 @@ Vue.directive("scroll", {
 </script>
 ```
 
-![image-20251228215933272](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251228215935038.png)
+![image-20251228215933272](https://janycode.github.io/img/posts/vue工具库-组件库-应用框架/20251228215935038.png)
 
 ### 2.3 折叠|展开
 
@@ -931,7 +931,7 @@ export default {
 
 ```
 
-![image-20251228215831651](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251228215835113.png)
+![image-20251228215831651](https://janycode.github.io/img/posts/vue工具库-组件库-应用框架/20251228215835113.png)
 
 
 

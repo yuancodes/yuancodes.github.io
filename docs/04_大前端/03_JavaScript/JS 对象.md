@@ -125,7 +125,7 @@ window.xxx() 访问，也可省略 window.直接调用方法名。
 </body>
 </html>
 ```
-![BOM+DOM](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316143325.png)
+![BOM+DOM](https://janycode.github.io/img/posts/JS-对象/20230316143325.png)
 
 
 
@@ -258,7 +258,7 @@ Screen 对象是由 JavaScript runtime engine 自动创建的，包含有关客�
 参考资料：[https://www.w3school.com.cn/xmldom/xmldom_reference.asp](https://www.w3school.com.cn/xmldom/xmldom_reference.asp)
 
 **树形结构图**
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144034.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/JS-对象/20230316144034.png)
 
 #### 2.1 document 文档对象
 一棵xml文档树的根，访问文档对象最顶层的入口。
@@ -331,7 +331,7 @@ demo(获取子节点类型)：
 ```
 > 注意：从父节点获取子节点的 nodeObjects 时，其中包含了 #text 换行符。
 
-![BOM+DOM 换行符#text](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144051.png)
+![BOM+DOM 换行符#text](https://janycode.github.io/img/posts/JS-对象/20230316144051.png)
 
 
 
@@ -409,7 +409,7 @@ demo(移除父div中首尾子div)：
 XML DOM 的文档访问和操作对象，同样可以访问和操作HTML文档，HTML DOM 定义了访问和操作 HTML 文档的标准方法，HTML DOM 把 HTML 文档呈现为带有元素、属性和文本的树结构(节点树)。
 
 **树形结构图**
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144146.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/JS-对象/20230316144146.png)
 
 #### 3.1 document 文档对象
 **常用方法**
@@ -541,7 +541,7 @@ demo(获取输入框里的内容)：
 
 ### 4. 元素标签CRUD
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144201.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/JS-对象/20230316144201.png)
 
 ### 5. BOM + DOM 使用案例 × 5
 
@@ -597,7 +597,7 @@ demo(获取输入框里的内容)：
 <br> <br>
 <button onclick="addOption()">增加选项</button>
 ```
-![BOM+DOM](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144212.png)
+![BOM+DOM](https://janycode.github.io/img/posts/JS-对象/20230316144212.png)
 
 #### 5.4 全选 & 全不选 & 反选
 ```html
@@ -641,7 +641,7 @@ demo(获取输入框里的内容)：
 <button onclick="fn2()">全不选</button>
 <button onclick="fn3()">反选</button>
 ```
-![BOM+DOM](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144221.png)
+![BOM+DOM](https://janycode.github.io/img/posts/JS-对象/20230316144221.png)
 
 #### 5.5 注册表单的校验
 ```html
@@ -765,4 +765,4 @@ demo(获取输入框里的内容)：
     </table>
 </form>
 ```
-![BOM+DOM](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144231.png)
+![BOM+DOM](https://janycode.github.io/img/posts/JS-对象/20230316144231.png)

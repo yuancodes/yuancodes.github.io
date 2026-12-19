@@ -11,7 +11,7 @@ categories:
 - 06_分布式消息队列
 ---
 
-![image-20220225231712788](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225231718.png)
+![image-20220225231712788](https://janycode.github.io/img/posts/搜狐的MQCloud框架/20220225231718.png)
 
 
 
@@ -357,8 +357,8 @@ public class AnswerJsonConsumer implements ConsumerCallback<String, MessageExt> 
 
 MQ发送成功：
 
-![image-20220403153214989](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220403153216.png)
+![image-20220403153214989](https://janycode.github.io/img/posts/搜狐的MQCloud框架/20220403153216.png)
 
 MQ消费成功：
 
-![image-20220403153233503](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220403153234.png)
+![image-20220403153233503](https://janycode.github.io/img/posts/搜狐的MQCloud框架/20220403153234.png)

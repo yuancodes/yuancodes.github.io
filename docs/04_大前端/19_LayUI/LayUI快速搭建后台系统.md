@@ -10,7 +10,7 @@ categories:
 - 19_LayUI
 ---
 
-![image-20200701125924471](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701125929.png)
+![image-20200701125924471](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200701125929.png)
 
 
 
@@ -36,7 +36,7 @@ categories:
 
 Demo 效果
 
-![image-20200705140926894](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200705140928.png)
+![image-20200705140926894](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200705140928.png)
 
 ### 1. 环境配置
 
@@ -392,9 +392,9 @@ web.xml （demo-web 的 webapp/WEB-INF/ 目录下）
 
 #### 2.1 新增
 
-![image-20200705125254794](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200705125255.png)
+![image-20200705125254794](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200705125255.png)
 
-![image-20200705125311733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200705125312.png)
+![image-20200705125311733](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200705125312.png)
 
 按钮和事件：
 
@@ -467,7 +467,7 @@ web.xml （demo-web 的 webapp/WEB-INF/ 目录下）
 
 #### 2.2 删除+批量删除
 
-![image-20200705141005737](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200705141006.png)
+![image-20200705141005737](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200705141006.png)
 
 按钮和事件：
 
@@ -547,7 +547,7 @@ web.xml （demo-web 的 webapp/WEB-INF/ 目录下）
 
 
 
-![image-20200705141104473](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200705141105.png)
+![image-20200705141104473](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200705141105.png)
 
 按钮和事件：
 
@@ -630,9 +630,9 @@ web.xml （demo-web 的 webapp/WEB-INF/ 目录下）
 
 #### 2.3 修改
 
-![image-20200705144839849](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200705144841.png)
+![image-20200705144839849](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200705144841.png)
 
-![image-20200705154833224](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200705154834.png)
+![image-20200705154833224](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200705154834.png)
 
 按钮和事件：
 
@@ -748,9 +748,9 @@ web.xml （demo-web 的 webapp/WEB-INF/ 目录下）
 
 #### 2.4 查询+重新渲染
 
-![image-20200705155341087](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200705155342.png)
+![image-20200705155341087](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200705155342.png)
 
-![image-20200705161159017](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200705161200.png)
+![image-20200705161159017](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200705161200.png)
 
 按钮和事件：
 
@@ -889,7 +889,7 @@ Mybatis 逆向工程生成：dao 接口、pojo+pojo example实体类、Mapper.xm
 
 （实体类属性名与数据库列名需保持一致）
 
-![image-20200705124816568](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200705124817.png)
+![image-20200705124816568](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200705124817.png)
 
 TbDocument
 
@@ -1517,7 +1517,7 @@ public class TbDocumentController {
 
 * table 携带 HTTP 消息请求头 `headers`：
 
-![image-20200715225508417](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200715225510.png)
+![image-20200715225508417](https://janycode.github.io/img/posts/LayUI快速搭建后台系统/20200715225510.png)
 
 
 

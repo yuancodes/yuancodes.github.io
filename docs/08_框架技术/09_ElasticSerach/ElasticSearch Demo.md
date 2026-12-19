@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20200723190721900](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723190723.png)
+![image-20200723190721900](https://janycode.github.io/img/posts/ElasticSearch-Demo/20200723190723.png)
 
 官网地址：https://www.elastic.co/cn/Elasticsearch/
 
@@ -47,7 +47,7 @@ Elasticsearch 是一个分布式、RESTful 风格的搜索和数据分析引擎�
 
 * 架构图
 
-![image-20200723191658881](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723191700.png)
+![image-20200723191658881](https://janycode.github.io/img/posts/ElasticSearch-Demo/20200723191700.png)
 
 * 特性
     Elasticsearch是基于Lucene开发的分布式搜索框架。
@@ -59,7 +59,7 @@ Elasticsearch 是一个分布式、RESTful 风格的搜索和数据分析引擎�
 
 * 组成
 
-![image-20200723192215923](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723192217.png)
+![image-20200723192215923](https://janycode.github.io/img/posts/ElasticSearch-Demo/20200723192217.png)
 
 1. `集群`
 2. `索引-Index` 类似 数据库-Database
@@ -101,7 +101,7 @@ http://服务器IP:9200/
 
 > Elasticsearch 对内存的要求较高，一般最低 8G 起步。
 
-![image-20200723192607784](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723192608.png)
+![image-20200723192607784](https://janycode.github.io/img/posts/ElasticSearch-Demo/20200723192608.png)
 
 **可视化**：
 
@@ -139,7 +139,7 @@ crx 后缀名改为zip，再解压，删除内部文件夹：_metadata
 >
 > 参考资料：https://www.cnblogs.com/powerbear/p/11298135.html
 >
-> ![image-20200809133149181](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200809133151.png)
+> ![image-20200809133149181](https://janycode.github.io/img/posts/ElasticSearch-Demo/20200809133151.png)
 
 
 
@@ -386,8 +386,8 @@ spring:
         	uris: ES服务器IP:9200
 ```
 
-![image-20200723201032364](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723201033.png)
+![image-20200723201032364](https://janycode.github.io/img/posts/ElasticSearch-Demo/20200723201033.png)
 
 * 测试
 
-![image-20200723202022980](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723202023.png)
+![image-20200723202022980](https://janycode.github.io/img/posts/ElasticSearch-Demo/20200723202023.png)

@@ -9,7 +9,7 @@ categories:
 - 99_JSP
 ---
 
-![商品列表信息](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142923.png)
+![商品列表信息](https://janycode.github.io/img/posts/JSP-商品列表/20230316142923.png)
 
 #### 1. productList.jsp 页面
 ```html

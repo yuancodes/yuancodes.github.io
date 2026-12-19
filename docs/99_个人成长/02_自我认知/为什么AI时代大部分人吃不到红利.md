@@ -2,7 +2,7 @@
 order: 2
 title: 为什么AI时代大部分人吃不到红利
 date: 2026-06-28 20:17:27
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260628202439049.png
+index_img: https://janycode.github.io/img/posts/为什么AI时代大部分人吃不到红利/20260628202439049.png
 tags:
   - Java
   - ai
@@ -13,7 +13,7 @@ categories:
 sticky: "100"
 ---
 
-![image-20260628202437605](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260628202439049.png)
+![image-20260628202437605](https://janycode.github.io/img/posts/为什么AI时代大部分人吃不到红利/20260628202439049.png)
 
 ## 看了个段子深有感触
 

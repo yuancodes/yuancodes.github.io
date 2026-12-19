@@ -2,7 +2,7 @@
 order: 2
 title: 02 Logstash详解
 date: 2020-05-30 22:36:51
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222044.png
+index_img: https://janycode.github.io/img/posts/Logstash详解/20220612222044.png
 tags:
 - 架构
 - 分布式
@@ -13,7 +13,7 @@ categories:
 - 07_分布式日志
 ---
 
-![image-20230527095118017](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527095119.png)
+![image-20230527095118017](https://janycode.github.io/img/posts/Logstash详解/20230527095119.png)
 
 > ELK是一套针对日志数据做解决方案的框架，分别代表了三款产品：
 >
@@ -23,7 +23,7 @@ categories:
 
 Logstash是一个开源数据收集引擎，具有实时管道功能。Logstash可以动态地将来自不同数据源的数据统一起来，并将数据标准化到你所选择的目的地。
 
-![image-20220612222043491](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222044.png)
+![image-20220612222043491](https://janycode.github.io/img/posts/Logstash详解/20220612222044.png)
 
  
 
@@ -35,7 +35,7 @@ Logstash是一个开源数据收集引擎，具有实时管道功能。Logstash�
 
 数据往往以各种各样的形式，或分散或集中地存在于很多系统中。Logstash 支持各种输入选择 ，可以在同一时间从众多常用来源捕捉事件。能够以连续的流式传输方式，轻松地从您的日志、指标、Web 应用、数据存储以及各种 AWS 服务采集数据。
 
-![image-20220612222055771](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222056.png)
+![image-20220612222055771](https://janycode.github.io/img/posts/Logstash详解/20220612222056.png)
 
 **过滤器：实时解析和转换数据**
 
@@ -48,7 +48,7 @@ Logstash 能够动态地转换和解析数据，不受格式或复杂度的影�
 - 将 PII 数据匿名化，完全排除敏感字段
 - 整体处理不受数据源、格式或架构的影响
 
-![image-20220612222107923](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222108.png)
+![image-20220612222107923](https://janycode.github.io/img/posts/Logstash详解/20220612222108.png)
 
 **输出：选择你的存储，导出你的数据**
 
@@ -56,19 +56,19 @@ Logstash 能够动态地转换和解析数据，不受格式或复杂度的影�
 
 Logstash 提供众多输出选择，您可以将数据发送到您要指定的地方，并且能够灵活地解锁众多下游用例。
 
-![image-20220612222119174](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222120.png)
+![image-20220612222119174](https://janycode.github.io/img/posts/Logstash详解/20220612222120.png)
 
  
 
 **安装Logstash**
 
-![image-20220612222130175](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222131.png)
+![image-20220612222130175](https://janycode.github.io/img/posts/Logstash详解/20220612222131.png)
 
 首先，让我们通过最基本的Logstash管道来测试一下刚才安装的Logstash
 
 Logstash管道有两个必需的元素，输入和输出，以及一个可选元素过滤器。输入插件从数据源那里消费数据，过滤器插件根据你的期望修改数据，输出插件将数据写入目的地。
 
-![image-20220612222142523](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222143.png)
+![image-20220612222142523](https://janycode.github.io/img/posts/Logstash详解/20220612222143.png)
 
 接下来，允许Logstash最基本的管道，例如：
 
@@ -80,7 +80,7 @@ bin/logstash -e 'input { stdin {} } output { stdout {} }'
 
 启动以后，下面我们在命令行下输入"hello world"
 
-![image-20220612222154450](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222155.png)
+![image-20220612222154450](https://janycode.github.io/img/posts/Logstash详解/20220612222155.png)
 
  
 
@@ -100,7 +100,7 @@ bin/logstash -e 'input { stdin {} } output { stdout {} }'
 
 （画外音：注意，在一个典型的用例中，Filebeat和Logstash实例是分开的，它们分别运行在不同的机器上。在本教程中，Logstash和Filebeat在同一台机器上运行。）
 
-![image-20220612222216643](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222217.png)
+![image-20220612222216643](https://janycode.github.io/img/posts/Logstash详解/20220612222217.png)
 
 ### 第1步：配置filebeat.yml
 
@@ -118,7 +118,7 @@ output.logstash:
 
 ### 第2步：在logstash安装目录下新建一个文件first-pipeline.conf
 
-![image-20220612222231494](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222232.png)
+![image-20220612222231494](https://janycode.github.io/img/posts/Logstash详解/20220612222232.png)
 
 （画外音：刚才说过了通常Logstash管理有三部分（输入、过滤器、输出），这里input下面beats { port => "5044" }的意思是用Beats输入插件，而stdout { codec => rubydebug }的意思是输出到控制台）
 
@@ -144,7 +144,7 @@ bin/logstash -f first-pipeline.conf --config.reload.automatic
 
 如果一切正常，你将会在Logstash控制台下看到类似这样的输出：
 
-![image-20220612222245897](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222246.png)
+![image-20220612222245897](https://janycode.github.io/img/posts/Logstash详解/20220612222246.png)
 
  
 
@@ -160,13 +160,13 @@ grok 过滤器插件允许你将非结构化日志数据解析为结构化和可
 
 为了解析数据，你可以用 %{COMBINEDAPACHELOG} grok pattern ，这种模式（或者说格式）的schema如下：
 
-![image-20220612222255046](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222255.png)
+![image-20220612222255046](https://janycode.github.io/img/posts/Logstash详解/20220612222255.png)
 
  
 
 接下来，编辑first-pipeline.conf文件，加入grok filter，在你修改完以后这个文件看起来应该是这样的：
 
-![image-20220612222307480](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222308.png)
+![image-20220612222307480](https://janycode.github.io/img/posts/Logstash详解/20220612222308.png)
 
 在你保存完以后，因为你已经启动了自动加载配置，所以你不需要重启Logstash来应用你的修改。但是，你确实需要强制Filebeat从头读取日志文件。为了这样做，你需要在终端先按下Ctrl+C停掉Filebeat，然后删除Filebeat注册文件。例如：
 
@@ -174,7 +174,7 @@ grok 过滤器插件允许你将非结构化日志数据解析为结构化和可
 rm data/registr
 ```
 
-![image-20220612222319945](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222320.png)
+![image-20220612222319945](https://janycode.github.io/img/posts/Logstash详解/20220612222320.png)
 
 然后重启Filebeat
 
@@ -184,13 +184,13 @@ rm data/registr
 
 此时，再看Logstash控制台，输出可能是这样的：
 
-![image-20220612222330351](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222331.png)
+![image-20220612222330351](https://janycode.github.io/img/posts/Logstash详解/20220612222331.png)
 
  
 
 **用 Geoip 过滤器插件增强你的数据**
 
-![image-20220612222341121](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222341.png)
+![image-20220612222341121](https://janycode.github.io/img/posts/Logstash详解/20220612222341.png)
 
 然后，同样地，重启Filebeat
 
@@ -204,7 +204,7 @@ rm data/registry
 
 再次查看Logstash控制台，我们会发现多了地理位置信息：
 
-![image-20220612222356706](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222357.png)
+![image-20220612222356706](https://janycode.github.io/img/posts/Logstash详解/20220612222357.png)
 
  
 
@@ -226,7 +226,7 @@ output {
 
 现在，first-pipeline.conf文件是这样的：
 
-![image-20220612222408040](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222408.png)
+![image-20220612222408040](https://janycode.github.io/img/posts/Logstash详解/20220612222408.png)
 
 同样，保存改变以后，重启Filebeat
 
@@ -234,7 +234,7 @@ output {
 
 好了，接下来启动Elasticsearch
 
-![image-20220612222425850](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222426.png)
+![image-20220612222425850](https://janycode.github.io/img/posts/Logstash详解/20220612222426.png)
 
 （画外音：查看Elasticsearch索引，如果没有看到logstash的索引，那么重启Filebeat和Logstash，重启之后应该就可以看到了）
 

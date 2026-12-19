@@ -2,7 +2,7 @@
 order: 2
 title: MongoDB简介&命令&索引
 date: 2022-08-13 21:42:32
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813214425.png
+index_img: https://janycode.github.io/img/posts/MongoDB简介-命令-索引/20220813214425.png
 tags:
 - 数据库
 - NoSQL
@@ -12,7 +12,7 @@ categories:
 - 05_MongoDB
 ---
 
-![image-20220813214346098](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813214347.png)
+![image-20220813214346098](https://janycode.github.io/img/posts/MongoDB简介-命令-索引/20220813214347.png)
 
 
 
@@ -77,9 +77,9 @@ categories:
 
 **“最像关系型数据库的 NoSQL 数据库”**. MongoDB 中的记录是一个文档, 是一个 key-value pair. 字段的数据类型是字符型, 值除了使用基本的一些类型以外, 还包括其它文档, 普通数组以及文档数组
 
-![image-20220813220153628](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813220154.png)
+![image-20220813220153628](https://janycode.github.io/img/posts/MongoDB简介-命令-索引/20220813220154.png)
 
-![image-20220813221254347](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813221255.png)
+![image-20220813221254347](https://janycode.github.io/img/posts/MongoDB简介-命令-索引/20220813221255.png)
 
 MongoDB 数据模型是面向文档的, 所谓文档就是一种类似于 JSON 的结构, 简单理解 MongoDB 这个数据库中存在的是各种各样的 JSON（BSON）
 
@@ -111,7 +111,7 @@ MongoDB 数据模型是面向文档的, 所谓文档就是一种类似于 JSON �
 
 ### 1.3. 数据模型
 
-![image-20220813221409849](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813221411.png)
+![image-20220813221409849](https://janycode.github.io/img/posts/MongoDB简介-命令-索引/20220813221411.png)
 
 ### 1.4 MongoDB 的特点
 

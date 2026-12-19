@@ -13,7 +13,7 @@ categories:
 
 
 
-![LOGO](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200617144911.png)
+![LOGO](https://janycode.github.io/img/posts/Spring-AOP/20200617144911.png)
 
 
 
@@ -247,9 +247,9 @@ public class SpringDemo2 {
 > * **如果类实现了接口，就使用 JDK 的动态代理生成代理对象**；
 > * **如果这个类没有实现任何接口，使用 CGLib 生成代理对象**。
 
-![image-20200618165834904](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200618165835.png)
+![image-20200618165834904](https://janycode.github.io/img/posts/Spring-AOP/20200618165835.png)
 
-![image-20200618165909739](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200618165911.png)
+![image-20200618165909739](https://janycode.github.io/img/posts/Spring-AOP/20200618165911.png)
 
 
 
@@ -264,7 +264,7 @@ public class SpringDemo2 {
 - **Proxy**(`代理`) : 一个类被 AOP 织入增强后，就产生一个结果代理类
 - **Aspect**(`切面`) : 是切入点和通知（引介）的结合
 
-![image-20200618170028865](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200618170030.png)
+![image-20200618170028865](https://janycode.github.io/img/posts/Spring-AOP/20200618170030.png)
 
 
 

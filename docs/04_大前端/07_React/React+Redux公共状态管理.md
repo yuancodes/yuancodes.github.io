@@ -11,7 +11,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260128100650181.png)
 
 参考：
 
@@ -47,11 +47,11 @@ categories:
 
 ### Redux 工作流(原理)
 
-![image-20260124115555540](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260124115556842.png)
+![image-20260124115555540](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260124115556842.png)
 
-![image-20260125102047946](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260125102049435.png)
+![image-20260125102047946](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260125102049435.png)
 
-![Redux data flow diagram](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260124115446450.gif)
+![Redux data flow diagram](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260124115446450.gif)
 
 
 
@@ -450,7 +450,7 @@ export default App
 
 效果：
 
-![chrome-capture-2026-01-24](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260124135939363.gif)
+![chrome-capture-2026-01-24](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260124135939363.gif)
 
 ## 3. Redux 异步中间件
 
@@ -712,11 +712,11 @@ async function getCinemaListAction() {
 
 需要重启浏览器才能看到 Redux 菜单：
 
-![image-20260124191315642](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260124191317156.png)
+![image-20260124191315642](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260124191317156.png)
 
 代码中配置：
 
-![image-20260124190727230](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260124190728505.png)
+![image-20260124190727230](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260124190728505.png)
 
 redux/store.js
 
@@ -743,9 +743,9 @@ const store = createStore(reducer, composeEnhancers(applyMiddleware(reduxThunk, 
 
 浏览器查看 redux 的 store 中数据效果：
 
-![image-20260124191228491](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260124191234390.png)
+![image-20260124191228491](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260124191234390.png)
 
-![image-20260124191450875](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260124191454835.png)
+![image-20260124191450875](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260124191454835.png)
 
 
 
@@ -770,7 +770,7 @@ const store = createStore(reducer, composeEnhancers(applyMiddleware(reduxThunk, 
 * 带有内部状态
 * 使用 Redux 的 API
 
-![image-20260124193649309](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260124193651107.png)
+![image-20260124193649309](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260124193651107.png)
 
 
 
@@ -970,7 +970,7 @@ export default jerryconnect(() => {
 })(NotFound)
 ```
 
-![image-20260125135957566](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260125135959040.png)
+![image-20260125135957566](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260125135959040.png)
 
 
 
@@ -1048,7 +1048,7 @@ root.render(
 );
 ```
 
-![image-20260125141919253](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260125141920851.png)
+![image-20260125141919253](https://janycode.github.io/img/posts/React-Redux公共状态管理/20260125141920851.png)
 
 
 

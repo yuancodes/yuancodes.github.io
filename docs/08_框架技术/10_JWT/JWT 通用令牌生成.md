@@ -8,7 +8,7 @@ categories:
 - 10_JWT
 ---
 
-![image-20200801152515482](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200801152516.png)
+![image-20200801152515482](https://janycode.github.io/img/posts/JWT-通用令牌生成/20200801152516.png)
 
 官网：https://jwt.io/
 
@@ -31,7 +31,7 @@ JWT:Json Web Tokens 通用令牌生成算法。JSON Web令牌是一种开放的�
 >
 > `header的json字符串的Base64URL字符串`.`PayLoad的json字符串的Base64URL字符串`.`签名`
 
-![image-20200801152404580](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200801152405.png)
+![image-20200801152404580](https://janycode.github.io/img/posts/JWT-通用令牌生成/20200801152405.png)
 
 
 
@@ -107,4 +107,4 @@ public class JwtUtil {
 
 运行 main 测试：
 
-![image-20201107233634072](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201107233635.png)
+![image-20201107233634072](https://janycode.github.io/img/posts/JWT-通用令牌生成/20201107233635.png)

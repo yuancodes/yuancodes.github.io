@@ -10,7 +10,7 @@ categories:
 - 14_RocketMQ
 ---
 
-![image-20220225231712788](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225231718.png)
+![image-20220225231712788](https://janycode.github.io/img/posts/RocketMQ-延迟消息/20220225231718.png)
 
 
 

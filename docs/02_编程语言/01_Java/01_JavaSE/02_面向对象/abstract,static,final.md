@@ -357,7 +357,7 @@ class Sub extends Super {
 * 静态方法中不允许使用this或super关键字（构造方法可以）；
 * 静态方法可以继承，不能重写(覆盖)、没有多态；
 
-![image-20200618143805542](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200618143808.png)
+![image-20200618143805542](https://janycode.github.io/img/posts/abstract-static-final/20200618143808.png)
 
 
 

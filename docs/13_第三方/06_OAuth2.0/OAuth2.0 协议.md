@@ -10,7 +10,7 @@ categories:
 - 06_OAuth2.0
 ---
 
-![auth2.0协议-logo](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815143434.png)
+![auth2.0协议-logo](https://janycode.github.io/img/posts/OAuth2.0-协议/20200815143434.png)
 
 官方网址：https://oauth.net/2/
 
@@ -45,7 +45,7 @@ OAuth（开放授权）是一个开放标准，允许用户授权第三方网站
 
 **授权码模式** Authorization-code：
 
-![image-20200815145758397](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815145800.png)
+![image-20200815145758397](https://janycode.github.io/img/posts/OAuth2.0-协议/20200815145800.png)
 
 涉及到三种角色：
 
@@ -253,7 +253,7 @@ public class OauthConfig extends AuthorizationServerConfigurerAdapter {
     请求接口：
     
     http://localhost:8011/oauth/authorize?response_type=code&client_id=user-client&state=123432
-    ![image-20200815153042000](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815153042.png)
+    ![image-20200815153042000](https://janycode.github.io/img/posts/OAuth2.0-协议/20200815153042.png)
 
 
 
@@ -464,7 +464,7 @@ spring:
     
     调用登录页面，输入账号信息，成功之后，将授权码回调到指定的页面
 
-![image-20200815163506482](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815163508.png)
+![image-20200815163506482](https://janycode.github.io/img/posts/OAuth2.0-协议/20200815163508.png)
 
 取到对应的授权码：code=u8cCJ0  
 
@@ -475,7 +475,7 @@ spring:
     
     请求示例：http://localhost:8011/oauth/token?client_id=app001&client_secret=123456&code=u8cCJ0&grant_type=authorization_code 
 
-![image-20200815163611887](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815163613.png)
+![image-20200815163611887](https://janycode.github.io/img/posts/OAuth2.0-协议/20200815163613.png)
 
 3.校验令牌是否有效
 http://localhost:8011/oauth/check_token

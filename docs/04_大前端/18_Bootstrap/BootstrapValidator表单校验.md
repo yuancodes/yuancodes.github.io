@@ -26,7 +26,7 @@ Bootstrap Validator 数据校验，就是表单验证，友好的错误提示可
 ### 2. 环境配置
 1. **导入组件库**
 目录结构：
-![Bootstrap Validator](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144940.jpg)
+![Bootstrap Validator](https://janycode.github.io/img/posts/BootstrapValidator表单校验/20230316144940.jpg)
 
 
 2. **代码中引入**
@@ -261,4 +261,4 @@ Bootstrap Validator 数据校验，就是表单验证，友好的错误提示可
 </html>
 ```
 
-![Bootstrap Validator](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144951.png)
+![Bootstrap Validator](https://janycode.github.io/img/posts/BootstrapValidator表单校验/20230316144951.png)

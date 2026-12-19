@@ -2,7 +2,7 @@
 order: 2
 title: Java21虚拟线程与事务管理
 date: 2026-05-03 08:36:51
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260328142921455.png
+index_img: https://janycode.github.io/img/posts/Java21虚拟线程与事务管理/20260328142921455.png
 tags:
 - Java21
 - 虚拟线程
@@ -13,7 +13,7 @@ categories:
 - 06_Java21
 ---
 
-![java21](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260328142921455.png)
+![java21](https://janycode.github.io/img/posts/Java21虚拟线程与事务管理/20260328142921455.png)
 
 ## 前言
 

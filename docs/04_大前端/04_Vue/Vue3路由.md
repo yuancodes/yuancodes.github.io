@@ -12,7 +12,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/Vue3路由/20200723170735.png)
 
 参考资料：
 
@@ -282,7 +282,7 @@ ul {
 
 效果：
 
-![chrome-capture-2026-01-05](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260105124632161.gif)
+![chrome-capture-2026-01-05](https://janycode.github.io/img/posts/Vue3路由/20260105124632161.gif)
 
 ### 1.7 router.push() 编程式导航
 

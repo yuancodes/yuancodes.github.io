@@ -11,13 +11,13 @@ categories:
 - 10_支付服务
 ---
 
-![image-20200830120530611](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200830120531.png)
+![image-20200830120530611](https://janycode.github.io/img/posts/聚合支付Demo/20200830120531.png)
 
 
 
 ### 1. 页面 demo
 
-![image-20200830120630324](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200830120631.png)
+![image-20200830120630324](https://janycode.github.io/img/posts/聚合支付Demo/20200830120631.png)
 
 ```html
 <!DOCTYPE html>

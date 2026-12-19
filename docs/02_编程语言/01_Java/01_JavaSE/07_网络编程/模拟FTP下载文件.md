@@ -96,4 +96,4 @@ try {
 ```
 
 ### 运行结果示例
-![image-20230316140703409](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140704.png)
+![image-20230316140703409](https://janycode.github.io/img/posts/模拟FTP下载文件/20230316140704.png)

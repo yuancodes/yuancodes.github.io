@@ -22,7 +22,7 @@ categories:
   * 为软件系统建立构件。 
   * 为软件系统建立文档。
 
-![image-20201213152655891](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20201213152657.png)
+![image-20201213152655891](https://janycode.github.io/img/posts/UML类图设计/20201213152657.png)
 
 
 

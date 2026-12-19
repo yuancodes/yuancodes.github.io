@@ -2,7 +2,7 @@
 order: 6
 title: Linux服务器应急排查实战指南
 date: 2025-05-02 15:00:58
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241024154332.png
+index_img: https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20241024154332.png
 tags: 
 - 服务器
 - Linux
@@ -107,7 +107,7 @@ awk -F: '($3==0){print $1}' /etc/passwd    #检查是否有多个 root 账户（
 cat /etc/shadow                    #如果shadow有,但passwd没有，可能是隐藏账户
 ```
 
-![image-20250425153500867](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250425153509.png)
+![image-20250425153500867](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250425153509.png)
 
 ##### 权限相关
 
@@ -121,7 +121,7 @@ grep "su" /var/log/auth.log  # Debian/Ubuntu，日志审查
 grep "sudo" /var/log/secure  # CentOS，日志审查
 ```
 
-![image-20250425153608560](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250425153609.png)
+![image-20250425153608560](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250425153609.png)
 
 ##### 登录相关
 
@@ -221,7 +221,7 @@ find /etc/cron* -type f -mtime -3      #查找 3 天内修改的 cron 任务
 grep -r "/tmp/" /etc/cron*             #查找任务是否调用 /tmp 目录的可疑脚本
 ```
 
-![image-20250425153849774](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250425153851.png)
+![image-20250425153849774](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250425153851.png)
 
 ### 4.4 自启动排查
 
@@ -235,7 +235,7 @@ systemctl list-unit-files --type=service   #列出所有启动服务
 
 enabled：开机自启动，disabled：不开机启动，static：被其他服务依赖启动；
 
-![image-20250425153922981](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250425153924.png)
+![image-20250425153922981](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250425153924.png)
 
 可疑点：
 
@@ -343,7 +343,7 @@ alias
 
 在进行文件排查时，关键是识别系统中的异常文件、可能被篡改的文件、隐藏文件及新生成的文件。
 
-![image-20250425154032486](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250425154033.png)
+![image-20250425154032486](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250425154033.png)
 
 
 
@@ -401,7 +401,7 @@ diff -c -a -r cms1 cms2
 
 补充：如果文件被删除且该文件正在被使用的情况下，通过lsof从/proc目录下恢复该文件的内容
 
-![image-20250425154013979](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250428142136.png)
+![image-20250425154013979](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250428142136.png)
 
 ### 4.6 日志分析
 
@@ -470,7 +470,7 @@ grep 'sudo' /var/log/secure | awk '{print $1, $2, $3, $9, $11, $NF}' | sort | un
 grep 'su' /var/log/secure | awk '{print $1, $2, $3, $9, $11}' | sort | uniq -c | sort -nr
 ```
 
-![image-20250425154131102](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250425154132.png)
+![image-20250425154131102](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250425154132.png)
 
 ## 5. 隐藏后门以及排查方法
 
@@ -494,7 +494,7 @@ cat /usr/sbin/sshd
 
 排查方法：通过端口扫描检查是否有端口复用，通过ss或者netstat无法检查出，发现端口复用后排查iptables以及相关服务配置是否被更改；
 
-![image-20250425154201774](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250425154203.png)
+![image-20250425154201774](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250425154203.png)
 
 ### 进程隐藏
 
@@ -502,19 +502,19 @@ cat /usr/sbin/sshd
 
 cpu 使用率高,但是却找不到任何占用cpu高的程序
 
-![image-20250425154221270](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250425154222.png)
+![image-20250425154221270](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250425154222.png)
 
 排查方法：
 
 `unhide`是一个小巧的网络取证工具，能够发现那些借助rootkit，LKM及其它技术隐藏的进程和TCP / UDP端口。
 
-![image-20250425154237904](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250425154239.png)
+![image-20250425154237904](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250425154239.png)
 
 ### SUID Shell
 
 Suid shell是一种可用于以拥有者权限运行的shell，使用普通用户登录就可以获取root权限。
 
-![image-20250425154255002](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250425154256.png)
+![image-20250425154255002](https://janycode.github.io/img/posts/Linux服务器应急排查实战指南/20250425154256.png)
 
 排查方法：
 

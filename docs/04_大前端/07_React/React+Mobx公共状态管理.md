@@ -10,7 +10,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React-Mobx公共状态管理/20260128100650181.png)
 
 参考：
 
@@ -30,9 +30,9 @@ categories:
 
 （vue 类似）
 
-![image-20260126174019715](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126174020834.png)
+![image-20260126174019715](https://janycode.github.io/img/posts/React-Mobx公共状态管理/20260126174020834.png)
 
-![image-20260126173759327](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126173800679.png)
+![image-20260126173759327](https://janycode.github.io/img/posts/React-Mobx公共状态管理/20260126173800679.png)
 
 
 
@@ -352,7 +352,7 @@ module.exports = override(addDecoratorsLegacy(), customize())
 
 ⑥修改 vscode 配置：`Implicit Project Config: Experimental Decorators`
 
-![image-20260126184452995](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260126184454205.png)
+![image-20260126184452995](https://janycode.github.io/img/posts/React-Mobx公共状态管理/20260126184454205.png)
 
 
 

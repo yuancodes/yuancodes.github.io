@@ -11,7 +11,7 @@ categories:
 - 05_TypeScript
 ---
 
-![image-20260107112930310](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260107112931807.png)
+![image-20260107112930310](https://janycode.github.io/img/posts/TS基础入门/20260107112931807.png)
 
 参考资料：
 

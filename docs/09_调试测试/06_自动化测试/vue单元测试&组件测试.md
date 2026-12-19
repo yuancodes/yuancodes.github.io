@@ -143,7 +143,7 @@ describe('测试 increment 方法', () => {           //固定格式用法
 
 保存直接自动测试，PASS没有报错，测试完成。
 
-![image-20260107101942030](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260107101943513.png)
+![image-20260107101942030](https://janycode.github.io/img/posts/vue单元测试-组件测试/20260107101943513.png)
 
 
 

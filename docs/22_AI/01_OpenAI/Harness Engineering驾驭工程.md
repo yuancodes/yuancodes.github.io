@@ -2,7 +2,7 @@
 order: 14
 title: Harness Engineering驾驭工程
 date: 2026-02-28 21:32:13
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412093600700.png
+index_img: https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412093600700.png
 tags:
   - ai
   - 大模型
@@ -12,7 +12,7 @@ categories:
   - 01_OpenAI
 ---
 
-![image-20260412093559429](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412093600700.png)
+![image-20260412093559429](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412093600700.png)
 
 参考资料：
 
@@ -30,7 +30,7 @@ categories:
 
 全网资料参差不齐，如有差异，以本文为准。
 
-![image-20260412092913760](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412092915348.png)
+![image-20260412092913760](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412092915348.png)
 
 ## 一、Prompt Engineering（提示词工程）
 
@@ -58,7 +58,7 @@ categories:
 
 这些约束共同构成了**提示词（Prompt）**。
 
-![image-20260412093804806](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412093806437.png)
+![image-20260412093804806](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412093806437.png)
 
 **提示词工程**：
 
@@ -68,7 +68,7 @@ categories:
 
 提示词写得越长、越细，模型知道的信息越多，回答越准；反之亦然。于是大家自然会不断往模型里塞各种资料。
 
-![image-20260412093928101](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412093929268.png)
+![image-20260412093928101](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412093929268.png)
 
 **所有一起发给大模型的信息，统称为上下文（Context）**。
 
@@ -80,7 +80,7 @@ categories:
 
 表现就是：模型记不住、前后矛盾、理解跑偏。
 
-![image-20260412094033332](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412094034571.png)
+![image-20260412094033332](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412094034571.png)
 
 上下文窗口就这么大，问题就变成：**如何在合适时机，把合适内容塞进有限上下文**。
 
@@ -92,7 +92,7 @@ categories:
 
 ### 1. 召回（Retrieval）
 
-![image-20260412094248692](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412094249858.png)
+![image-20260412094248692](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412094249858.png)
 
 从各类数据源找出最相关信息：
 
@@ -106,7 +106,7 @@ categories:
 
 ### 2. 压缩（Compression）
 
-![image-20260412094343728](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412094344855.png)
+![image-20260412094343728](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412094344855.png)
 
 信息多、窗口小，必须精简：
 
@@ -116,7 +116,7 @@ categories:
 
 ### 3. 组装（Assembly）
 
-![image-20260412094425124](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412094426399.png)
+![image-20260412094425124](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412094426399.png)
 
 信息位置与顺序会显著影响模型理解（越靠后越容易被关注）。
 
@@ -150,7 +150,7 @@ categories:
 
 能通过聊天帮你执行任务的程序，就是 **AI Agent**。
 
-![image-20260412094606841](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412094607869.png)
+![image-20260412094606841](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412094607869.png)
 
 Agent 本质就是一个 `for` 循环。
 
@@ -179,7 +179,7 @@ Agent 本质就是一个 `for` 循环。
 
 这类文件暂时没有统一命名，本文统称为：**规则文件**。调用模型时，它会作为`系统提示词`自动注入上下文。
 
-![image-20260412094758022](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412094800945.png)
+![image-20260412094758022](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412094800945.png)
 
 规则文件多了也会膨胀，于是可以：
 
@@ -203,7 +203,7 @@ Agent 本质就是一个 `for` 循环。
 - 把报错、测试结果回传上下文
 - 驱动下一轮自动修复
 
-![image-20260412095155827](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412095156776.png)
+![image-20260412095155827](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412095156776.png)
 
 这套“校验结果 → 回传错误 → 自动修复”的能力，就是**反馈层**。
 
@@ -213,7 +213,7 @@ Agent 本质就是一个 `for` 循环。
 
 如果 Agent 缺乏全局规划，很容易跑偏甚至死循环。
 
-![image-20260412095117153](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412095118467.png)
+![image-20260412095117153](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412095118467.png)
 
 因此需要：
 
@@ -232,7 +232,7 @@ Agent 本质就是一个 `for` 循环。
 * `反馈层`：校验结果 + 回传错误（回传给记忆层） + 自动修复
 * `记忆层`：即上下文工程（提示词工程（角色设定+背景信息+历史对话+参考文档+输出格式限制+约束条件））
 
-![image-20260412095257496](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412095258701.png)
+![image-20260412095257496](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412095258701.png)
 
 这就是：**Harness Engineering（驾驭工程）**。
 
@@ -247,7 +247,7 @@ Agent 本质就是一个 `for` 循环。
 
 以 Claude Code 为例：软件本身已原生支持 Harness 四层能力。
 
-![image-20260412101159158](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412101200463.png)
+![image-20260412101159158](https://janycode.github.io/img/posts/Harness-Engineering驾驭工程/20260412101200463.png)
 
 ### 最轻量落地方式
 

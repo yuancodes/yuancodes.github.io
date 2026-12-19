@@ -11,7 +11,7 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot动态数据源实现/20200708160946.png)
 
 
 
@@ -45,7 +45,7 @@ categories:
 
 多套数据源，顾名思义每一个数据库有一套独立的操作。从下往上，数据库、会话工厂、DAO操作，服务层都是独立的一套，如下所示：
 
-![image-20230307093431137](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230307093432.png)
+![image-20230307093431137](https://janycode.github.io/img/posts/SpringBoot动态数据源实现/20230307093432.png)
 
 sql 示例：
 
@@ -348,7 +348,7 @@ public class TestUserController {
 
 Spring Boot 的动态数据源，本质上是把多个数据源存储在一个 Map 中，当需要使用某个数据源时，从 Map 中获取此数据源进行处理。而在 Spring 中，已提供了抽象类 `AbstractRoutingDataSource` 来实现此功能。因此，在实现动态数据源的，只需要继承它，实现自己的获取数据源逻辑即可。动态数据源流程如下所示：
 
-![image-20230307094438025](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230307094438.png)
+![image-20230307094438025](https://janycode.github.io/img/posts/SpringBoot动态数据源实现/20230307094438.png)
 
 用户访问应用，在需要访问不同的数据源时，根据自己的数据源路由逻辑，访问不同的数据源，实现对应数据源的操作。本示例中的两数据库的分别有一个表 `test_user`，表结构一致，为便于说明，两个表中的数据是不一样的。两个表结构:
 
@@ -745,7 +745,7 @@ public Object listAll() {
 
 无论是多套源还是动态数据源，相对来说还是固定的数据源（如一主一从，一主多从等），即在编码时已经确定的数据库数量，只是在具体使用哪一个时进行动态处理。如果数据源本身并不确定，或者说需要根据用户输入来连接数据库，这时，如何处理呢？可以想象现在有一个需求，需要对数据库进行连接管理，用户可以输入对应的数据库连接信息，然后可以查看数据库有哪些表。这就跟平时使用的数据库管理软件有点类似了，如 MySQL Workbench、Navicat、SQLyog，下图是SQLyog截图：
 
-![image-20230307103209018](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230307103210.png)
+![image-20230307103209018](https://janycode.github.io/img/posts/SpringBoot动态数据源实现/20230307103210.png)
 
 ```java
 #tables-master.sql

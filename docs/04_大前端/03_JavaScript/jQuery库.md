@@ -9,7 +9,7 @@ categories:
 - 03_JavaScript
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/jQuery库/20251128131801.png)
 
 参考资料：
 
@@ -38,7 +38,7 @@ categories:
 
 方法二：从百度上`偷`一个稳定版本 [手动狗头]
 
-![image-20251215171850650](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251215171851.png)
+![image-20251215171850650](https://janycode.github.io/img/posts/jQuery库/20251215171851.png)
 
 ```js
 https://pss.bdstatic.com/static/superman/js/lib/jquery-1-edb203c114.10.2.js
@@ -420,7 +420,7 @@ $("ul li").off("click")  //解绑事件
 
 效果一样：
 
-![chrome-capture-2025-12-09 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209153227.gif)
+![chrome-capture-2025-12-09 (1)](https://janycode.github.io/img/posts/jQuery库/20251209153227.gif)
 
 ### 案例：鼠标跟随jquery改造
 
@@ -686,7 +686,7 @@ $("#myShow").click(function() {
 
 效果：
 
-![chrome-capture-2025-12-16](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216102523.gif)
+![chrome-capture-2025-12-16](https://janycode.github.io/img/posts/jQuery库/20251216102523.gif)
 
 ### 案例：手风琴效果jquery实现
 
@@ -760,7 +760,7 @@ $("#myShow").click(function() {
 
 效果：
 
-![chrome-capture-2025-12-16 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216104016.gif)
+![chrome-capture-2025-12-16 (1)](https://janycode.github.io/img/posts/jQuery库/20251216104016.gif)
 
 ### 案例：滑动选项卡jquery实现
 
@@ -836,7 +836,7 @@ $("#myShow").click(function() {
 
 效果：
 
-![chrome-capture-2025-12-16 (2)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216105404.gif)
+![chrome-capture-2025-12-16 (2)](https://janycode.github.io/img/posts/jQuery库/20251216105404.gif)
 
 
 
@@ -953,7 +953,7 @@ $.ajax({
 
 如百度的搜索联想词api改造：
 
-![image-20251216121523843](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216121525.png)
+![image-20251216121523843](https://janycode.github.io/img/posts/jQuery库/20251216121525.png)
 
 
 
@@ -1100,7 +1100,7 @@ $(window).ajaxStop(function() {
 
 效果：
 
-![chrome-capture-2025-12-16 (3)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216125726.gif)
+![chrome-capture-2025-12-16 (3)](https://janycode.github.io/img/posts/jQuery库/20251216125726.gif)
 
 
 
@@ -1428,7 +1428,7 @@ tabs.html
 </html>
 ```
 
-![image-20251216163627471](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216163628.png)
+![image-20251216163627471](https://janycode.github.io/img/posts/jQuery库/20251216163628.png)
 
 
 
@@ -1436,7 +1436,7 @@ tabs.html
 
 如 http://owlcarousel2.github.io/OwlCarousel2/docs/started-welcome.html
 
-![image-20251216170548126](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216170549.png)
+![image-20251216170548126](https://janycode.github.io/img/posts/jQuery库/20251216170549.png)
 
 
 
@@ -1482,7 +1482,7 @@ carousel.html
 
 效果：
 
-![chrome-capture-2025-12-16 (4)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251216170649.gif)
+![chrome-capture-2025-12-16 (4)](https://janycode.github.io/img/posts/jQuery库/20251216170649.gif)
 
 
 

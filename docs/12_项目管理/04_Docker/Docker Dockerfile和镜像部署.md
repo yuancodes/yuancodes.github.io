@@ -10,7 +10,7 @@ categories:
 - 04_Docker
 ---
 
-![docker](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200711093637.jpg)
+![docker](https://janycode.github.io/img/posts/Docker-Dockerfile和镜像部署/20200711093637.jpg)
 
 参考资料：http://c.biancheng.net/docker/
 
@@ -54,9 +54,9 @@ docker run hello-docker
 #可以将镜像上传到 dockerhub 上，任何人都可以 docker pull
 ```
 
-![image-20260221112026685](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260221112028118.png)
+![image-20260221112026685](https://janycode.github.io/img/posts/Docker-Dockerfile和镜像部署/20260221112028118.png)
 
-![image-20260221112045821](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260221112047058.png)
+![image-20260221112045821](https://janycode.github.io/img/posts/Docker-Dockerfile和镜像部署/20260221112047058.png)
 
 
 
@@ -341,4 +341,4 @@ http://云服务器ip:9090
 #根据提示配置，然后创建组织中的成员&帐密&部门，创建项目，项目中创建任务，指派任务
 ```
 
-![image-20200819002428127](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200819002430.png)
+![image-20200819002428127](https://janycode.github.io/img/posts/Docker-Dockerfile和镜像部署/20200819002430.png)

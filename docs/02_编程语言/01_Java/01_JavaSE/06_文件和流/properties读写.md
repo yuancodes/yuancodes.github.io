@@ -14,7 +14,7 @@ categories:
 
 ### 1. ".properties"配置文件介绍
 
-![image-20230316140420688](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140421.png)
+![image-20230316140420688](https://janycode.github.io/img/posts/properties读写/20230316140421.png)
 后缀名为.properties是一种属性配置文件。
 这种文件以key=value格式存储内容，Java中可以使用Properties类来读取这个文件
 String value=p.getProperty(key);
@@ -29,9 +29,9 @@ String value=p.getProperty(key);
 
 ### 2. Eclipse中怎么创建properties文件
 通用【新建】快捷键：Ctrl + N
-![image-20230316140429767](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140430.png)
-![image-20230316140441641](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140442.png)
-![image-20230316140452903](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140453.png)
+![image-20230316140429767](https://janycode.github.io/img/posts/properties读写/20230316140430.png)
+![image-20230316140441641](https://janycode.github.io/img/posts/properties读写/20230316140442.png)
+![image-20230316140452903](https://janycode.github.io/img/posts/properties读写/20230316140453.png)
 写它，写它，写它，OMG！！！
 
 ### 3. Properties 类的特点
@@ -139,4 +139,4 @@ public class TestProperties {
 }
 ```
 运行结果：
-![image-20230316140509300](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140510.png)
+![image-20230316140509300](https://janycode.github.io/img/posts/properties读写/20230316140510.png)

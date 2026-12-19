@@ -15,7 +15,7 @@ categories:
 
 
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-异常-日志/20200708160946.png)
 
 参考资料：https://www.springcloud.cc/spring-boot.html
 
@@ -109,11 +109,11 @@ public class MyExceptionHandler {
 
 访问测试：http://localhost:8081/ex/ex1
 
-![image-20200708221952070](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708221953.png)
+![image-20200708221952070](https://janycode.github.io/img/posts/SpringBoot-异常-日志/20200708221953.png)
 
 访问测试：http://localhost:8081/ex/my
 
-![image-20200708222040166](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708222041.png)
+![image-20200708222040166](https://janycode.github.io/img/posts/SpringBoot-异常-日志/20200708222041.png)
 
 
 

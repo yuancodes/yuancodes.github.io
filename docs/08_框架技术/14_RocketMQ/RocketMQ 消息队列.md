@@ -10,7 +10,7 @@ categories:
 - 14_RocketMQ
 ---
 
-![image-20220225231712788](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225231718.png)
+![image-20220225231712788](https://janycode.github.io/img/posts/RocketMQ-消息队列/20220225231718.png)
 
 
 
@@ -54,7 +54,7 @@ RocketMQ作为一款纯java、分布式、队列模型的开源消息中间件�
 
 RocketMQ主要有四大核心组成部分：**NameServer**、**Broker**、**Producer**以及**Consumer**四部分。
 
-![image-20220225232802457](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225232803.png)
+![image-20220225232802457](https://janycode.github.io/img/posts/RocketMQ-消息队列/20220225232803.png)
 
 #### 2.1 NameServer-名称服务器
 
@@ -150,7 +150,7 @@ Producer每隔30s（由ClientConfig中heartbeatBrokerInterval决定）向所有�
 
 RocketMQ中的消息有个特点，同一条消息，只能被某一消费组其中的一台机器消费，但是可以同时被不同的消费组消费。
 
-![image-20220225232911455](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225232912.png)
+![image-20220225232911455](https://janycode.github.io/img/posts/RocketMQ-消息队列/20220225232912.png)
 
 > 例如图中的消息就只能被A中的某一台机器消费，但是同时也可以被B中的某一台机器消费。
 
@@ -168,7 +168,7 @@ Consumer每隔30s（由ClientConfig中heartbeatBrokerInterval决定）向所有�
 
 上面介绍了RocketMQ的各个角色及其作用, 下面我们看一下各角色之间完整的交互过程。
 
-![image-20220225232949255](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225232950.png)
+![image-20220225232949255](https://janycode.github.io/img/posts/RocketMQ-消息队列/20220225232950.png)
 
 1. NameServer 先启动
 2. Broker 启动时向 NameServer 注册
@@ -193,7 +193,7 @@ Consumer每隔30s（由ClientConfig中heartbeatBrokerInterval决定）向所有�
 * **消息队列**
   消息队列（Message Queue），主题被划分为一个或多个子主题，即消息队列。一个 Topic 下可以设置多个消息队列，发送消息时执行该消息的 Topic ，RocketMQ 会轮询该 Topic 下的所有队列将消息发出去。下图 Broker 内部消息情况：
 
-  ![image-20220225233058400](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225233059.png)
+  ![image-20220225233058400](https://janycode.github.io/img/posts/RocketMQ-消息队列/20220225233059.png)
   其实Topic只是一个逻辑上的概念，下面的消息队列才是真正的实体。
 
 * **消息消费模式**
@@ -228,7 +228,7 @@ RocketMQ追求消息发送的高吞吐量，RocketMQ消息存储文件设计成�
 
 RocketMQ 架构图中展示了四个集群：
 
-![image-20220225233331901](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220225233332.png)
+![image-20220225233331901](https://janycode.github.io/img/posts/RocketMQ-消息队列/20220225233332.png)
 
 #### 4.1 NameServer 集群
 
@@ -330,7 +330,7 @@ RocketMQ通过消息消费确认机制（ACK）来确保消息至少被消费一
 
 ### 刷盘机制原理
 
-![image-20230607214418567](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230607214419.png)
+![image-20230607214418567](https://janycode.github.io/img/posts/RocketMQ-消息队列/20230607214419.png)
 
 #### 1、同步刷盘
 
@@ -358,4 +358,4 @@ RocketMQ通过消息消费确认机制（ACK）来确保消息至少被消费一
 
 #### 5、主流MQ刷盘机制对比
 
-![image-20230607221726455](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230607221727.png)
+![image-20230607221726455](https://janycode.github.io/img/posts/RocketMQ-消息队列/20230607221727.png)

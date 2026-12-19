@@ -2,7 +2,7 @@
 order: 1
 title: 企业微信第三方应用接入全流程java版
 date: 2024-9-21 19:54:51
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241026114427.png
+index_img: https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20241026114427.png
 tags:
 - 第三方
 - 企业微信
@@ -13,7 +13,7 @@ categories:
 - 03_WeChat
 ---
 
-![image-20240920174732600](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920174733.png)
+![image-20240920174732600](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240920174733.png)
 
 
 
@@ -27,7 +27,7 @@ categories:
 
 * 应用分类
 
-![image-20240920175551452](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920175552.png)
+![image-20240920175551452](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240920175552.png)
 
 #### 1、企业内部应用
 
@@ -41,17 +41,17 @@ categories:
 
 由服务商的开发者开发，但部署在企业内部。一般是线下签约采购方式，因此权限几乎与自建应用无异，企业管理员只需要配置不对服务商开放的敏感权限，相当于黑名单控制。
 
-![image-20240920175657978](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920175659.png)
+![image-20240920175657978](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240920175659.png)
 
 * 服务商后台 与 企业管理后台
 
 服务商后台地址：[企业微信服务商官网](https://open.work.weixin.qq.com/)
 
-![image-20240920175840806](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920175842.png)
+![image-20240920175840806](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240920175842.png)
 
 企业管理后台地址：[企业微信管理后台](https://work.weixin.qq.com/wework_admin/frame#/index)
 
-![image-20240920175859303](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920175900.png)
+![image-20240920175859303](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240920175900.png)
 
 服务商，可以理解为 SAAS 中的运营端。
 
@@ -73,7 +73,7 @@ https://doc.weixin.qq.com/flowchart-addon
 
 "接入" 即开发和处理下方 数据流程 内容。
 
-![image-20240920175945675](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920175946.png)
+![image-20240920175945675](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240920175946.png)
 
 
 
@@ -81,7 +81,7 @@ https://doc.weixin.qq.com/flowchart-addon
 
 参考如下图。
 
-![image-20240920180434133](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920180435.png)
+![image-20240920180434133](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240920180435.png)
 
 > 回调配置：
 >
@@ -91,7 +91,7 @@ https://doc.weixin.qq.com/flowchart-addon
 
 参考文档：[企业微信应用接入指引 - 接口文档 - 企业微信开发者中心](https://developer.work.weixin.qq.com/document/path/90568)
 
-![image-20240920181111270](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920181112.png)
+![image-20240920181111270](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240920181112.png)
 
 > Start
 >
@@ -133,7 +133,7 @@ https://doc.weixin.qq.com/flowchart-addon
 
 从第三方应用整个项目周期的接入流程来看，主要分成两个阶段：2.1.1 & 2.1.2
 
-![image-20240920182119904](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920182121.png)
+![image-20240920182119904](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240920182121.png)
 
 ### 2.1.1 应用开发阶段
 
@@ -157,7 +157,7 @@ https://doc.weixin.qq.com/flowchart-addon
 
 官方流程图参考：
 
-![image-20240920182153054](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240920182154.png)
+![image-20240920182153054](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240920182154.png)
 
 整体为四个阶段：
 
@@ -221,11 +221,11 @@ https://doc.weixin.qq.com/flowchart-addon
 
 ### 一、在企业微信中开发第三方应用，需要填写一些基础配置
 
-![image-20240921091253833](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921091254.png)
+![image-20240921091253833](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921091254.png)
 
 ### 二、这些配置需要登录到企业微信服务商后台进行配置
 
-![image-20240921091307108](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921091308.png)
+![image-20240921091307108](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921091308.png)
 
 以上数据配置填写完后，点击“创建应用” 会得到下面3的信息
 
@@ -259,11 +259,11 @@ Token：**点击按钮"随机获取"**
 
 EncodingAESKey：**点击按钮"随机获取"**
 
-![image-20240921091551269](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921091552.png)
+![image-20240921091551269](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921091552.png)
 
 
 
-![image-20240921091613408](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921091614.png)
+![image-20240921091613408](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921091614.png)
 
 ### 四、进入服务商后台->应用管理->通用开发参数
 
@@ -277,7 +277,7 @@ EncodingAESKey：**点击按钮"随机获取"**
 
 4）EncodingAESKey：**点击按钮"随机获取"**
 
-![image-20240921091655671](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921091656.png)
+![image-20240921091655671](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921091656.png)
 
 ### 五、进入服务商后台->应用管理->登录授权
 
@@ -287,11 +287,11 @@ EncodingAESKey：**点击按钮"随机获取"**
 
 2)  授权完成回调域名（www.baidu.com）
 
-![image-20240921091754552](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921091755.png)
+![image-20240921091754552](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921091755.png)
 
 ### 六、以上根据提示信息，把配置信息填写好，就可以创建第三方应用
 
-![image-20240921091818593](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921091819.png)
+![image-20240921091818593](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921091819.png)
 
 
 
@@ -303,7 +303,7 @@ EncodingAESKey：**点击按钮"随机获取"**
 
 服务商后台-应用管理-应用详情-刷新ticket
 
-![image-20240921091903593](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921091904.png)
+![image-20240921091903593](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921091904.png)
 
 > 企业微信每`10分钟`会自动刷新一次ticket，调用指令回调配置的接口；也可手动触发。
 
@@ -413,7 +413,7 @@ https://developer.work.weixin.qq.com/document/path/90600
 
 如下图红色部分
 
-![image-20240921092327377](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921092328.png)
+![image-20240921092327377](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921092328.png)
 
 
 
@@ -433,7 +433,7 @@ https://developer.work.weixin.qq.com/document/path/90600
 
 目录结构如下：
 
-![image-20240921092423250](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921092424.png)
+![image-20240921092423250](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921092424.png)
 
 结构描述：
 
@@ -1060,9 +1060,9 @@ logback.xml
 
 ①：echostr验证
 
-![image-20240921093148718](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921093149.png)
+![image-20240921093148718](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921093149.png)
 
-![image-20240921093210826](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921093211.png)
+![image-20240921093210826](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921093211.png)
 
 返回结果：返回 echostr，并显示已验证
 
@@ -1073,33 +1073,33 @@ logback.xml
 
 ②：刷新Ticket：获取Ticket有两种方式，一是点击**按钮**获取，二是企业微信**每15分钟**会调用回调接口获取一次
 
-![image-20240921093254675](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921093255.png)
+![image-20240921093254675](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921093255.png)
 
 点击“刷新Ticket” 会弹出如下图，然后点击确定
 
-![image-20240921093308047](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921093309.png)
+![image-20240921093308047](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921093309.png)
 
 Ticket 有效期为30分钟；**建议把Ticket放到数据库或者redis中**
 
-![image-20240921093339447](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921093340.png)
+![image-20240921093339447](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921093340.png)
 
 ③：获取auth_code
 
 安装第三方应用的时候，会获取auth_code
 
-![image-20240921093408654](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921093409.png)
+![image-20240921093408654](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921093409.png)
 
 ④：安装测试流程
 
-![image-20240921093426043](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921093426.png)
+![image-20240921093426043](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921093426.png)
 
-![image-20240921093437427](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921093438.png)
+![image-20240921093437427](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921093438.png)
 
 通过企业微信扫码进行安装:
 
-![image-20240921093454935](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921093456.png)
+![image-20240921093454935](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921093456.png)
 
-![image-20240921093504898](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921093505.png)
+![image-20240921093504898](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921093505.png)
 
 上面就是验证通过，及获取Ticket和auth_code.
 
@@ -1135,7 +1135,7 @@ Ticket 有效期为30分钟；**建议把Ticket放到数据库或者redis中**
 
 ### 获取TOKEN
 
-![image-20240921094003402](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094004.png)
+![image-20240921094003402](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094004.png)
 
 上面图是获取三种token所需要的参数
 
@@ -1369,15 +1369,15 @@ public class WeChatThirdTokenServiceImpl implements IWeChatThirdTokenService {
 
 getSuiteToken：
 
-![image-20240921094157949](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094159.png)
+![image-20240921094157949](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094159.png)
 
 getProviderToken：
 
-![image-20240921094216342](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094217.png)
+![image-20240921094216342](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094217.png)
 
 getCorpToken：
 
-![image-20240921094236214](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094237.png)
+![image-20240921094236214](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094237.png)
 
 总结
 
@@ -1399,7 +1399,7 @@ getCorpToken：
 
 2、需要用到的参数
 
-![image-20240921094404949](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094405.png)
+![image-20240921094404949](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094405.png)
 
 3、用户进入登录授权页后，需要确认并同意将自己的企业微信和登录账号信息授权给企业或服务商，完成授权流程
 
@@ -1413,7 +1413,7 @@ getCorpToken：
 
 2、所需要用到的参数
 
-![image-20240921094610538](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094611.png)
+![image-20240921094610538](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094611.png)
 
 3、获取访问用户身份
 
@@ -1873,19 +1873,19 @@ public class WeChatLoginUrl {
 
 1、扫码方式
 
-![image-20240921094849270](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094850.png)
+![image-20240921094849270](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094850.png)
 
-![image-20240921094901784](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094902.png)
+![image-20240921094901784](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094902.png)
 
 用企业微信扫码登录成功后，会回调用户信息接口，如下图：
 
-![image-20240921094921007](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094921.png)
+![image-20240921094921007](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094921.png)
 
 2、网页方式
 
-![image-20240921094941634](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094942.png)
+![image-20240921094941634](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094942.png)
 
-![image-20240921094952889](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921094953.png)
+![image-20240921094952889](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921094953.png)
 
 **总结**
 
@@ -1917,7 +1917,7 @@ Gitee源码地址：https://gitee.com/allenxiao/third-wechat
 
 企业微信官网描述
 
-![image-20240921095244860](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921095245.png)
+![image-20240921095244860](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921095245.png)
 
 ### 一、安装测试
 
@@ -1925,19 +1925,19 @@ Gitee源码地址：https://gitee.com/allenxiao/third-wechat
 
 2、开发的时候，需要对第三方应用进行安装测试，根据提示一步一步操作即可安装成功，如下图
 
-![image-20240921095542820](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921095543.png)
+![image-20240921095542820](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921095543.png)
 
-![image-20240921095555606](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921095556.png)
+![image-20240921095555606](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921095556.png)
 
 安装成功后，会在列表中展示当前你所给某个企业安装的应用信息
 
 3、安装成功后，在**“测试企业配置”**，添加刚刚所添加的测试企业
 
-![image-20240921095614711](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921095615.png)
+![image-20240921095614711](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921095615.png)
 
 
 
-![image-20240921095627241](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921095628.png)
+![image-20240921095627241](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921095628.png)
 
 4、以上配置操作完成后，就可以对这个企业进行开发测试
 
@@ -1945,19 +1945,19 @@ Gitee源码地址：https://gitee.com/allenxiao/third-wechat
 
 1、购买接口许可
 
-![image-20240921095913137](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921095914.png)
+![image-20240921095913137](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921095914.png)
 
 2、购买
 
-![image-20240921095931148](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921095932.png)
+![image-20240921095931148](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921095932.png)
 
 3、测试企业开通“基础账号”，“互通账号”是不收费的，只有上线的时候，开通才会收费
 
 4、点击“提交订单”，会得到购买的接口调用许可账号，点击“导出账号”，即可得到“帐号激活码”，入下图
 
-![image-20240921095953783](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921095954.png)
+![image-20240921095953783](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921095954.png)
 
-![image-20240921100009758](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921100010.png)
+![image-20240921100009758](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921100010.png)
 
 ### 三、激活帐号
 
@@ -1986,19 +1986,19 @@ API:https://qyapi.weixin.qq.com/cgi-bin/license/active_account?provider_access_t
 
 postman测试结果：
 
-![image-20240921100136465](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921100137.png)
+![image-20240921100136465](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921100137.png)
 
 ### 四、测试登录
 
 账号激活成功后，就可以在企业微信登录第三方应用了，入下图
 
-![image-20240921100205256](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921100206.png)
+![image-20240921100205256](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921100206.png)
 
 
 
 ### 五、接口调用许可官方收费说明
 
-![image-20240921100334848](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921100336.png)
+![image-20240921100334848](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921100336.png)
 
 
 
@@ -2008,11 +2008,11 @@ postman测试结果：
 
 根据需要配置所需要的权限：
 
-![image-20240921100643093](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921100644.png)
+![image-20240921100643093](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921100644.png)
 
 ### 二、白名单配置
 
-![image-20240921100832176](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240921100833.png)
+![image-20240921100832176](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240921100833.png)
 
 
 
@@ -2020,7 +2020,7 @@ postman测试结果：
 
 #             附1： 验证第三方应用api接入调用流程
 
-![企微第三方应用接口设计与数据流程思维导图](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240927103158.png)
+![企微第三方应用接口设计与数据流程思维导图](https://janycode.github.io/img/posts/企业微信第三方应用接入全流程java版/20240927103158.png)
 
 ```json
 ①刷新ticket凭证： 服务商管理后台应用中【刷新ticket】（手动，线上10分钟自动）

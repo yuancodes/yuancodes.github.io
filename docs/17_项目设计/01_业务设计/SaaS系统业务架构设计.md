@@ -2,7 +2,7 @@
 order: 7
 title: Saas系统业务架构设计
 date: 2025-01-09 18:52:55
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141011.png
+index_img: https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109141011.png
 tags:
 - 架构设计
 - 系统设计
@@ -11,7 +11,7 @@ categories:
 - 01_业务设计
 ---
 
-![image-20250109141010203](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109141011.png)
+![image-20250109141010203](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109141011.png)
 
 > SaaS业务架构的系统性框架，探讨业务架构分析的核心要素，帮助SaaS企业深入剖析目标客户的业务模式，全面理解SaaS业务架构。
 
@@ -35,7 +35,7 @@ SaaS业务架构需要区分两种视角：SaaS企业自身的业务架构、Saa
 
 本章主要参考BIZBOK的业务架构体系，主要因为它概念清晰、逻辑简洁，易于理解和应用。业务架构的核心要素包括：价值流、业务能力、业务流程、业务对象、组织架构。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135625.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135625.jpg)
 
 我们将通过以下步骤展开业务架构的分析：
 
@@ -119,7 +119,7 @@ SaaS业务架构需要区分两种视角：SaaS企业自身的业务架构、Saa
 
 以下以一家蛋糕商家为例，展示了几条常见的价值流，并阐明了利益相关者、价值主张和价值流之间的关系。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135652.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135652.jpg)
 
 ### 2.3 价值流阶段如何识别？
 
@@ -144,7 +144,7 @@ SaaS业务架构需要区分两种视角：SaaS企业自身的业务架构、Saa
 - 场景营销：此时客户已筛选出几个可能的品牌，正在做出最终购买决定。通过针对特定客户场景（如生日、婚礼、周年纪念等）的个性化营销，增加产品吸引力并促使客户做出购买决策。
 - 触达转化：在客户购买前，通过流量渠道、企业微信、短信等渠道发放福利、多次提醒，激励客户最终完成交易。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135645.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135645.jpg)
 
 ## 3.业务流程
 
@@ -166,7 +166,7 @@ SaaS业务架构需要区分两种视角：SaaS企业自身的业务架构、Saa
 
 这两种流程相辅相成，共同构建了企业的完整业务体系。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135706.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135706.jpg)
 
 ### 3.2 端到端流程
 
@@ -182,7 +182,7 @@ SaaS业务架构需要区分两种视角：SaaS企业自身的业务架构、Saa
 
 它们之间的关系如图所示。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135713.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135713.jpg)
 
 从价值流到端到端流程，就是把企业价值创造的过程进行细化。端到端流程的作用包括：
 
@@ -235,7 +235,7 @@ SaaS业务架构需要区分两种视角：SaaS企业自身的业务架构、Saa
 
 从整体来看，我们可以清晰地观察到各个职能部门如何协同工作，共同完成从接收订单到最终交付的全过程。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135735.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135735.jpg)
 
 ## 4.业务能力
 
@@ -278,7 +278,7 @@ SaaS业务架构需要区分两种视角：SaaS企业自身的业务架构、Saa
 
 如图所示，以订单派单的业务流程为例，接收订单、派单环节依赖订单履约能力，确认蛋糕订单细节环节依赖客户服务能力。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135755.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135755.jpg)
 
 ### 4.4 业务能力如何识别？
 
@@ -322,7 +322,7 @@ SaaS业务架构需要区分两种视角：SaaS企业自身的业务架构、Saa
 
 其次是企业运营支持能力。这部分能力虽然不直接面向客户，但为企业的日常运营提供了重要支撑。包括财务管理、IT部署和管理以及员工管理等。这些能力确保了企业内部运作的效率和稳定性。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135801.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135801.jpg)
 
 ## 5.业务对象
 
@@ -420,7 +420,7 @@ SaaS业务架构需要区分两种视角：SaaS企业自身的业务架构、Saa
 
 下图所示为一个中小连锁企业的组织架构图。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135842.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135842.jpg)
 
 > 本文已收录于，我的技术网站：[tangshiye.cn](https://tangshiye.cn/) 里面有，算法Leetcode详解，面试八股文、BAT面试真题、简历模版、架构设计，等经验分享。
 
@@ -440,7 +440,7 @@ SaaS业务架构需要区分两种视角：SaaS企业自身的业务架构、Saa
 
 而SaaS模式，是将软件服务部署到云端环境，可以面向不同的客户提供相同的软件服务。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109140158.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109140158.jpg)
 
 ## 2.SaaS多租户隔离模式
 
@@ -456,7 +456,7 @@ SaaS资源隔离包含几个层次：
 
 ### 2.1 竖井隔离模式
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109140201.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109140201.jpg)
 
 有些SaaS服务商会选择竖井隔离模式，即每个租户都运行在隔离的一套资源中。有人会说，这不就是传统软件模式吗，为什么会是SaaS模式呢？但如果这些竖井式的资源，拥有标准化的租户身份识别、入驻流程、计费体系、部署流程、运营流程，那边它依然是SaaS模式，只不过每个客户都有一套端到端的基础设施。
 
@@ -475,7 +475,7 @@ SaaS资源隔离包含几个层次：
 
 ### 2.2 共享模式
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109140204.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109140204.jpg)
 
 相信很多SaaS服务商会优先选择共享模式，即多租户共享一套基础设施资源，这样能让SaaS软件服务更加高效、敏捷、低成本。
 
@@ -491,7 +491,7 @@ SaaS资源隔离包含几个层次：
 
 ### 2.3 分域隔离模式
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109140308.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109140308.jpg)
 
 传统大企业更喜欢私有化部署、个性化交付的传统模式，因为他们需要更强的管控和更高的安全性。然而，中小企业付费能力有限，需求往往也更加标准化，所以更喜欢价格更低的、订购更简单的SaaS产品。
 
@@ -529,7 +529,7 @@ SaaS资源隔离包含几个层次：
 
 ### 概念模型设计
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109140357.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109140357.jpg)
 
 - SaaS平台可以创建与管理多个平台用户、多个租户、多个资源域。
 - 单个平台用户可以关联到多个租户下，例如，平台用户张三，可以是租户A的用户，也可以是租户B的用户。单个租户下可以拥有多个用户。
@@ -542,7 +542,7 @@ SaaS资源隔离包含几个层次：
 
 对SaaS产品来说，租户是最顶层的概念，租户内部拥有组织、用户、产品能力、云资源等模型，租户就像租了一套大房子，其他模型都是房子内部的家具或设施。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109140507.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109140507.jpg)
 
 ### 租户身份识别
 
@@ -550,7 +550,7 @@ SaaS资源隔离包含几个层次：
 
 租户上下文信息会被附加在每一次系统交互中，贯穿整个系统调用链路，让上游调用方知道路由到哪些下游资源。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109140511.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109140511.jpg)
 
 ### 租户计费计量管理
 
@@ -560,7 +560,7 @@ SaaS资源隔离包含几个层次：
 
 ### 多租户系统应用架构
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109140519.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109140519.jpg)
 
 
 
@@ -570,7 +570,7 @@ SaaS资源隔离包含几个层次：
 
 应用架构就像整个SaaS系统的骨架，决定了系统的整体结构和各个组件之间的关系。接下来，我们会深入探讨应用架构的三个核心要素：应用服务、应用结构和应用交互。这些要素共同构成了一个体系化的SaaS系统架构。如图所示。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135328.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135328.jpg)
 
 通常，应用架构设计包括以下几个步骤：
 
@@ -606,7 +606,7 @@ SaaS资源隔离包含几个层次：
 
 如果一个应用服务支撑了过多的业务能力，需要评估其内部是否关联了过多的业务对象。在这种情况下，可以考虑将多个业务对象进行分组，从而将该应用服务拆分为多个更小、更专注的服务。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135333.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135333.jpg)
 
 **2、围绕业务对象，提供具体的业务功能，避免包含不相关的功能。**
 
@@ -628,7 +628,7 @@ SaaS资源隔离包含几个层次：
 
 ### 示例：订单履约应用服务划分
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135344.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135344.jpg)
 
 如图所示，订单履约能力是零售企业业务能力地图中的 L2 级别业务能力。
 
@@ -653,7 +653,7 @@ SaaS资源隔离包含几个层次：
 - **模块级：**对应用内部进行更细致的划分，涉及代码的模块化设计、数据和状态的管理等。通过合理的模块划分，可以提高代码的可维护性和可重用性，减少重复工作。
 - **代码级：**关注代码本身的结构和实现方式，这一层的设计直接影响到代码的质量和实现细节。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135348.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135348.jpg)
 
 抽象层次的存在，是为了帮我们更有效地管理系统的复杂性。
 
@@ -685,7 +685,7 @@ SaaS资源隔离包含几个层次：
 
 其实，应用服务是通过一系列的应用结构来实现的。如图所示。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135352.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135352.jpg)
 
 基于应用服务的划分，我们可以进一步细化应用结构，更好地组织和管理系统功能。这个过程涉及到多个层次的设计方法：
 
@@ -726,7 +726,7 @@ SaaS资源隔离包含几个层次：
 
 ### 示例：订单履约系统的应用结构划分
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135356.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135356.jpg)
 
 如图所示，是订单履约系统的应用结构划分。
 
@@ -773,7 +773,7 @@ SaaS资源隔离包含几个层次：
 - 支付服务：处理支付事务，支持多种支付方式，管理支付状态。
 - 履约服务：处理订单的履约，包括拣货、包装、发货等，管理物流信息和配送状态。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250109135400.jpg)
+![img](https://janycode.github.io/img/posts/SaaS系统业务架构设计/20250109135400.jpg)
 
 如图所示，我们可以看出各个服务的上下游关系。
 

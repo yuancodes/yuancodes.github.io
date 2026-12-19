@@ -911,7 +911,7 @@ pipeline {
 
 * 汉化：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250411085338.png)
+![img](https://janycode.github.io/img/posts/CentOS7开发-运维环境/20250411085338.png)
 
 手动去下载汉化插件包:
 
@@ -1294,7 +1294,7 @@ firewall-cmd --list-ports
 
 5.Apache测试（在浏览器输入ip访问即可）
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250506152217.png)
+![img](https://janycode.github.io/img/posts/CentOS7开发-运维环境/20250506152217.png)
 
 ### 三、搭建Mysql
 
@@ -1334,7 +1334,7 @@ mysql -u root -p
 alter user 'root'@'localhost' identified with mysql_native_password by '123456';
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250506152317.png)
+![img](https://janycode.github.io/img/posts/CentOS7开发-运维环境/20250506152317.png)
 
 ### 四、搭建Php
 
@@ -1367,7 +1367,7 @@ phpinfo();
 
 2.使用浏览器访问ip，出现以下界面表示成功。
 
-![image-20250506152406379](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250506152407.png)
+![image-20250506152406379](https://janycode.github.io/img/posts/CentOS7开发-运维环境/20250506152407.png)
 
 注：
 
@@ -1381,7 +1381,7 @@ chomd -R 777 ./					//修改文件夹权限
 
 php版本升级到7.3版本：https://www.oryoy.com/news/centos-xi-tong-xia-sheng-ji-php-zhi-te-ding-ban-ben-hao-de-xiang-xi-bu-zhou-yu-zhu-yi-shi-xiang.html
 
-![image-20250508112545232](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250508112555.png)
+![image-20250508112545232](https://janycode.github.io/img/posts/CentOS7开发-运维环境/20250508112555.png)
 
 ```
 mysql 创建新用户并给授权指定的数据库权限
@@ -1421,7 +1421,7 @@ vi /usr/local/nginx/conf/nginx.conf
 
 ## 【附录】解决 node -v 报错,缺少GLIBC_2.27...
 
-![image-20260602222928150](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260602222930073.png)
+![image-20260602222928150](https://janycode.github.io/img/posts/CentOS7开发-运维环境/20260602222930073.png)
 
 
 #### 1、确认相关的版本

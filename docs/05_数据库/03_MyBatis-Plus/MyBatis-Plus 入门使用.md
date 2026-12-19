@@ -11,7 +11,7 @@ categories:
 - 03_MyBatis-Plus
 ---
 
-![image-20200723144358925](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723144400.png)
+![image-20200723144358925](https://janycode.github.io/img/posts/MyBatis-Plus-入门使用/20200723144400.png)
 
 中文官网：https://mp.baomidou.com/
 
@@ -32,7 +32,7 @@ MyBatis-Plus为简化开发而生,（简称 MP）是一个 MyBatis的增强工�
 
 MyBatis-Plus 框架结构
 
-![image-20200723144952300](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723144953.png)
+![image-20200723144952300](https://janycode.github.io/img/posts/MyBatis-Plus-入门使用/20200723144953.png)
 
 ### 2. 入门 Demo
 
@@ -342,7 +342,7 @@ public class WebmagicApplication {
 }
 ```
 
-![image-20200722213243836](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200722213245.png)
+![image-20200722213243836](https://janycode.github.io/img/posts/MyBatis-Plus-入门使用/20200722213245.png)
 
 
 

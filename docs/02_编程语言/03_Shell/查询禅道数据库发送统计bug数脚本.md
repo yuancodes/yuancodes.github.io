@@ -2,7 +2,7 @@
 order: 4
 title: 查询禅道数据库发送统计bug数脚本
 date: 2024-8-14 12:34:13
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241024151751.png
+index_img: https://janycode.github.io/img/posts/查询禅道数据库发送统计bug数脚本/20241024151751.png
 tags:
 - shell
 - 语法
@@ -133,4 +133,4 @@ $ crontab -e
 
 
 效果展示：
-![image-20240814100143795](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240814100146.png)
+![image-20240814100143795](https://janycode.github.io/img/posts/查询禅道数据库发送统计bug数脚本/20240814100146.png)

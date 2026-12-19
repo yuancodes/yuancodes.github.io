@@ -2,7 +2,7 @@
 order: 7
 title: 百度文心一言接入流程java版
 date: 2024-07-29 12:51:49
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241026114200.png
+index_img: https://janycode.github.io/img/posts/百度文心一言接入流程java版/20241026114200.png
 tags:
   - 第三方
   - OpenAI
@@ -13,7 +13,7 @@ categories:
   - 01_OpenAI
 ---
 
-![image-20240729115444178](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240729115539.png)
+![image-20240729115444178](https://janycode.github.io/img/posts/百度文心一言接入流程java版/20240729115539.png)
 
 参考资料：
 
@@ -31,10 +31,10 @@ categories:
 1. 进入百度智能云
 
 2. 登陆账号中的【安全认证】中创建 AK 和 SK
-   ![image-20240729155255355](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240729155256.png)
+   ![image-20240729155255355](https://janycode.github.io/img/posts/百度文心一言接入流程java版/20240729155256.png)
 
    PS：【千帆大模型平台】中【模型广场】中有很多`免费`的模型，可以根据情况使用。如：
-   ![image-20240729141001744](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240729141003.png)
+   ![image-20240729141001744](https://janycode.github.io/img/posts/百度文心一言接入流程java版/20240729141003.png)
 
 3. 进行接口调用。
 

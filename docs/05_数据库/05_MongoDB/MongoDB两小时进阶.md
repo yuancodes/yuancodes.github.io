@@ -2,7 +2,7 @@
 order: 0
 title: MongoDB两小时进阶
 date: 2022-08-13 19:14:35
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813214425.png
+index_img: https://janycode.github.io/img/posts/MongoDB两小时进阶/20220813214425.png
 tags:
 - 数据库
 - NoSQL
@@ -12,7 +12,7 @@ categories:
 - 05_MongoDB
 ---
 
-![image-20220813214346098](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813214347.png)
+![image-20220813214346098](https://janycode.github.io/img/posts/MongoDB两小时进阶/20220813214347.png)
 
 
 

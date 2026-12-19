@@ -10,7 +10,7 @@ categories:
 - 02_MyBatis
 ---
 
-![001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/001.png)
+![001](https://janycode.github.io/img/posts/MyBatis-环境与使用/001.png)
 
 
 
@@ -70,7 +70,7 @@ MyBatis可以使用简单的XML或Annotation来配置执行SQL，并`自动完�
 
 |                使用IDEA打开已创建的文件夹目录                |
 | :----------------------------------------------------------: |
-| ![002](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/002.png) |
+| ![002](https://janycode.github.io/img/posts/MyBatis-环境与使用/002.png) |
 
 
 
@@ -78,7 +78,7 @@ MyBatis可以使用简单的XML或Annotation来配置执行SQL，并`自动完�
 
 |                        选择Maven项目                         |
 | :----------------------------------------------------------: |
-| ![003](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/007.png) |
+| ![003](https://janycode.github.io/img/posts/MyBatis-环境与使用/007.png) |
 
 
 
@@ -86,7 +86,7 @@ MyBatis可以使用简单的XML或Annotation来配置执行SQL，并`自动完�
 
 |                           GAV坐标                            |
 | :----------------------------------------------------------: |
-| ![image-20191230174727813](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/003.png) |
+| ![image-20191230174727813](https://janycode.github.io/img/posts/MyBatis-环境与使用/003.png) |
 
 
 
@@ -429,7 +429,7 @@ jdbc.password=123456
 >
 > 如果使用 mysql 5.x 的版本是时，则可以不需要该时区参数。
 >
-> ![image-20200615160307849](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200615160307849.png)
+> ![image-20200615160307849](https://janycode.github.io/img/posts/MyBatis-环境与使用/image-20200615160307849.png)
 
 修改 mybatis-config.xml。
 
@@ -487,7 +487,7 @@ jdbc.password=123456
 </configuration>
 ```
 
-![image-20200612100517763](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200612100517763.png)
+![image-20200612100517763](https://janycode.github.io/img/posts/MyBatis-环境与使用/image-20200612100517763.png)
 
 > 注意：书写顺序有严格要求。
 
@@ -576,4 +576,4 @@ log4j.appender.E.layout.ConversionPattern=%-d{yyyy-MM-dd HH:mm:ss}  [ %t:%r ] - 
 
 
 
-![image-20200612151139179](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200612151139179.png)
+![image-20200612151139179](https://janycode.github.io/img/posts/MyBatis-环境与使用/image-20200612151139179.png)

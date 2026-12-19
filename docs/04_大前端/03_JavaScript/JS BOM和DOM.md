@@ -12,7 +12,7 @@ categories:
 - 03_JavaScript
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/JS-BOM和DOM/20251128131801.png)
 
 
 
@@ -348,7 +348,7 @@ sessionStorage.setItem('key', 'value')
 
 效果：
 
-![image-20251208173352166](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251208173353.png)
+![image-20251208173352166](https://janycode.github.io/img/posts/JS-BOM和DOM/20251208173353.png)
 
 
 
@@ -504,7 +504,7 @@ sessionStorage.setItem('key', 'value')
 
 效果：
 
-![chrome-capture-2025-12-08](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251208182432.gif)
+![chrome-capture-2025-12-08](https://janycode.github.io/img/posts/JS-BOM和DOM/20251208182432.gif)
 
 
 
@@ -554,7 +554,7 @@ sessionStorage.setItem('key', 'value')
 
 效果：
 
-![chrome-capture-2025-12-08 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251208183805.gif)
+![chrome-capture-2025-12-08 (1)](https://janycode.github.io/img/posts/JS-BOM和DOM/20251208183805.gif)
 
 ### 2.4 操作元素的文本
 
@@ -676,7 +676,7 @@ sessionStorage.setItem('key', 'value')
 
 效果：
 
-![image-20251208191540501](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251208191541.png)
+![image-20251208191540501](https://janycode.github.io/img/posts/JS-BOM和DOM/20251208191541.png)
 
 
 
@@ -833,7 +833,7 @@ sessionStorage.setItem('key', 'value')
 
 效果：
 
-![chrome-capture-2025-12-09](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209124304.gif)
+![chrome-capture-2025-12-09](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209124304.gif)
 
 #### 案例：选项卡
 
@@ -945,7 +945,7 @@ sessionStorage.setItem('key', 'value')
 
 效果：
 
-![chrome-capture-2025-12-09 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209153227.gif)
+![chrome-capture-2025-12-09 (1)](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209153227.gif)
 
 
 
@@ -958,17 +958,17 @@ DOM常用三大类`元素节点`、 `文本节点`、`属性节点`。
 * 标签上的属性，就是属性节点，通过 `innerText 获取到的就是元素的文本节点`
 * DOM树：
   * **document**
-    ![image-20251209155348159](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209155456.png)
+    ![image-20251209155348159](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209155456.png)
   * **html**
-    ![image-20251209155629936](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209155630.png)
+    ![image-20251209155629936](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209155630.png)
   * **元素节点**
-    ![image-20251209155553494](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209155554.png)
+    ![image-20251209155553494](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209155554.png)
   * **文本内容**
-    ![image-20251209155723329](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209155724.png)
+    ![image-20251209155723329](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209155724.png)
   * **属性节点**
-    ![image-20251209155812918](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209155813.png)
+    ![image-20251209155812918](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209155813.png)
   * **注释节点**
-    ![image-20251209155842779](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209155843.png)
+    ![image-20251209155842779](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209155843.png)
 
 
 
@@ -1113,13 +1113,13 @@ DOM常用三大类`元素节点`、 `文本节点`、`属性节点`。
 
 效果：
 
-![chrome-capture-2025-12-09 (2)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209174916.gif)
+![chrome-capture-2025-12-09 (2)](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209174916.gif)
 
 ### 2.9 获取节点类型
 
 * `e.nodeType`  节点类型：1-元素节点，2-属性节点，3-文本节点
 
-![image-20251209175404969](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209175405.png)
+![image-20251209175404969](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209175405.png)
 
 ```html
     <div class="box">
@@ -1212,7 +1212,7 @@ DOM常用三大类`元素节点`、 `文本节点`、`属性节点`。
 - 参考点是`定位父级`（最近一层的定位父级）
 - 如果父级没有定位，则参考点相对于`body`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209183631.png)
+![img](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209183631.png)
 
 ### 2.12 获取可视窗口尺寸
 
@@ -1371,7 +1371,7 @@ DOM常用三大类`元素节点`、 `文本节点`、`属性节点`。
 
 效果（右侧滚动条会额外加载，[效果参考](https://m.maizuo.com/v5/#/films/nowPlaying)）:
 
-![chrome-capture-2025-12-09 (3)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209194824.gif)
+![chrome-capture-2025-12-09 (3)](https://janycode.github.io/img/posts/JS-BOM和DOM/20251209194824.gif)
 
 
 

@@ -15,7 +15,7 @@ categories:
 
 
 
-![Linux系统性能分析命令图谱](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200822132126.png)
+![Linux系统性能分析命令图谱](https://janycode.github.io/img/posts/Linux系统性能分析命令-图/20200822132126.png)
 
 
 

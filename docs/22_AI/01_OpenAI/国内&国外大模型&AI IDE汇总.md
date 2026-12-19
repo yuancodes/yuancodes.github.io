@@ -11,7 +11,7 @@ categories:
   - 01_OpenAI
 ---
 
-![image-20230420144823328](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420144824.png)
+![image-20230420144823328](https://janycode.github.io/img/posts/国内-国外大模型-AI-IDE汇总/20230420144824.png)
 
 参考资料: [LLMs-In-China](https://github.com/wgwang/LLMs-In-China)
 
@@ -189,4 +189,4 @@ Cursor自动编码: https://www.cursor.so/
 
 > 截止 2026-06 月，已知的主流 AI IDE。
 
-![image-20260614234335080](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260614234337111.png)
+![image-20260614234335080](https://janycode.github.io/img/posts/国内-国外大模型-AI-IDE汇总/20260614234337111.png)

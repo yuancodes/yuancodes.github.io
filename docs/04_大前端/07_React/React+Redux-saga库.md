@@ -10,7 +10,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React-Redux-saga库/20260128100650181.png)
 
 参考：
 
@@ -20,7 +20,7 @@ categories:
 
 ## 1. 介绍
 
-![image-20260127174702284](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260127174704246.png)
+![image-20260127174702284](https://janycode.github.io/img/posts/React-Redux-saga库/20260127174704246.png)
 
 在*saga*中，全局监听器和接收器使用*Generator*函数和*saga*自身的一些辅助函数实现对整个流程的管控。
 
@@ -250,7 +250,7 @@ export default reducer
 
 效果：点击按钮先触发 action1，即 get-list，然后触发 Promise 2s后拿到数据 change-list 中获取到值，后面再点击就走缓存。
 
-![image-20260127184247970](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260127184248994.png)
+![image-20260127184247970](https://janycode.github.io/img/posts/React-Redux-saga库/20260127184248994.png)
 
 
 
@@ -270,7 +270,7 @@ export default reducer
 
 效果（2.3 & 2.4）：
 
-![image-20260127190348272](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260127190351633.png)
+![image-20260127190348272](https://janycode.github.io/img/posts/React-Redux-saga库/20260127190351633.png)
 
 
 

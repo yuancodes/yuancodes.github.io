@@ -316,5 +316,5 @@ class MpServiceApplicationTests {
     }
 }
 ```
-![MockBean测试](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213231616485091587.png)
+![MockBean测试](https://janycode.github.io/img/posts/SpringBoot随机端口和Mock测试/20213231616485091587.png)
 

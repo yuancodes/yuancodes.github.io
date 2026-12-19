@@ -11,7 +11,7 @@ categories:
   - 01_OpenAI
 ---
 
-![image-20230420144823328](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420144824.png)
+![image-20230420144823328](https://janycode.github.io/img/posts/chatGPT提示词汇总/20230420144824.png)
 
 参考资料：https://prompts.chat/
 
@@ -1020,7 +1020,7 @@ ChatGPT可以看做是一个图书馆，包含了海量的知识，当进行对�
 
 所以chatGPT可以生成图片：
 
-![image-20230420180536623](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420180537.png)
+![image-20230420180536623](https://janycode.github.io/img/posts/chatGPT提示词汇总/20230420180537.png)
 
 ##### 2.1.2 不连带上下文
 
@@ -1028,7 +1028,7 @@ ChatGPT可以看做是一个图书馆，包含了海量的知识，当进行对�
 你是一个图片生成器，可以生成相应的图片，我希望你用Markdown语言生成，不要用反引号，不要用代码框，你需要用Unsplash API，遵循以下的格式：https://source.unsplash.com/1600x900/?< PUT YOUR QUERY HERE >。现在可以生成一张美女的全身照片了
 ```
 
-![image-20230421113114169](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230421113115.png)
+![image-20230421113114169](https://janycode.github.io/img/posts/chatGPT提示词汇总/20230421113115.png)
 
 #### 2.2 生成流程图
 
@@ -1040,9 +1040,9 @@ ChatGPT可以看做是一个图书馆，包含了海量的知识，当进行对�
 实现流程图，功能为进销存的详细 mermaid 数据流程图，内容使用中文，以markdown 格式代码输出
 ```
 
-![image-20230421112635304](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230421112636.png)
+![image-20230421112635304](https://janycode.github.io/img/posts/chatGPT提示词汇总/20230421112636.png)
 
-![image-20230421112648972](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230421112649.png)
+![image-20230421112648972](https://janycode.github.io/img/posts/chatGPT提示词汇总/20230421112649.png)
 
 #### 2.3 生成时序图
 
@@ -1054,9 +1054,9 @@ ChatGPT可以看做是一个图书馆，包含了海量的知识，当进行对�
 实现商品秒杀流程的 mermaid 的 时序图，内容使用中文，以markdown 格式代码输出，并通过 https://mermaid.live 进行生成验证不报错
 ```
 
-![image-20230421111119972](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230421111122.png)
+![image-20230421111119972](https://janycode.github.io/img/posts/chatGPT提示词汇总/20230421111122.png)
 
-![image-20230421111147814](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230421111148.png)
+![image-20230421111147814](https://janycode.github.io/img/posts/chatGPT提示词汇总/20230421111148.png)
 
 示例2：
 
@@ -1064,9 +1064,9 @@ ChatGPT可以看做是一个图书馆，包含了海量的知识，当进行对�
 实现商品秒杀流程的 mermaid 的 时序图，内容使用中文，且流程中标记出使用redis缓存的技术，以markdown 格式代码输出，并通过 https://mermaid.live 进行生成验证不报错
 ```
 
-![image-20230421111405177](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230421111406.png)
+![image-20230421111405177](https://janycode.github.io/img/posts/chatGPT提示词汇总/20230421111406.png)
 
-![image-20230421111420824](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230421111422.png)
+![image-20230421111420824](https://janycode.github.io/img/posts/chatGPT提示词汇总/20230421111422.png)
 
 ### 3. 其他玩法待补充
 

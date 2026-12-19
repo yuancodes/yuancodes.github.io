@@ -10,7 +10,7 @@ categories:
 - 03_JavaScript
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/ES6特点/20251128131801.png)
 
 > ES，即ECMAScript，js语法，如ES5或ES6都是js语法发展过程中发布的版本。
 >
@@ -186,7 +186,7 @@ categories:
 
 效果一样：
 
-![chrome-capture-2025-12-09 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251209153227.gif)
+![chrome-capture-2025-12-09 (1)](https://janycode.github.io/img/posts/ES6特点/20251209153227.gif)
 
 
 
@@ -496,7 +496,7 @@ categories:
 
 对象合并效果：
 
-![chrome-capture-2025-12-11](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251211132240.gif)
+![chrome-capture-2025-12-11](https://janycode.github.io/img/posts/ES6特点/20251211132240.gif)
 
 
 
@@ -786,7 +786,7 @@ obj.render()
 
 效果：
 
-![image-20251211163533035](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251211163534.png)
+![image-20251211163533035](https://janycode.github.io/img/posts/ES6特点/20251211163534.png)
 
 
 
@@ -967,7 +967,7 @@ export default Tabs
 
 效果：
 
-![chrome-capture-2025-12-11 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251211171803.gif)
+![chrome-capture-2025-12-11 (1)](https://janycode.github.io/img/posts/ES6特点/20251211171803.gif)
 
 
 
@@ -1207,7 +1207,7 @@ Student.prototype.say2 = function() {
 
 效果：
 
-![image-20251211181942700](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251211181944.png)
+![image-20251211181942700](https://janycode.github.io/img/posts/ES6特点/20251211181944.png)
 
 
 

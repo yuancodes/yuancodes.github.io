@@ -27,9 +27,9 @@ Linux是由Linus Torvalds（林纳斯·托瓦兹）起初开发的，由于源�
 
  
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200704200025.png)
+![img](https://janycode.github.io/img/posts/Linux常用命令/20200704200025.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200704200029.png)
+![img](https://janycode.github.io/img/posts/Linux常用命令/20200704200029.png)
 
  
 
@@ -63,7 +63,7 @@ Linux根据原生程度，又分为两种
 
 Linux发行版本不同，又可以分为n多种：
 
- 	  ![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200704200047.png)
+ 	  ![img](https://janycode.github.io/img/posts/Linux常用命令/20200704200047.png)
 
  
 
@@ -71,7 +71,7 @@ Linux发行版本不同，又可以分为n多种：
 
 ### Linux与Windows
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200706192608.png)
+![img](https://janycode.github.io/img/posts/Linux常用命令/20200706192608.png)
 
  
 
@@ -85,7 +85,7 @@ Linux发行版本不同，又可以分为n多种：
 
  
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200706192624.png)
+![img](https://janycode.github.io/img/posts/Linux常用命令/20200706192624.png)
 
  
 
@@ -121,7 +121,7 @@ FileZilla（文件传输工具） 和 Xshell（远程命令工具）
 
 ### **Linux目录结构**
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200704200147.png)
+![img](https://janycode.github.io/img/posts/Linux常用命令/20200704200147.png)
 
 / 根目录
 
@@ -277,7 +277,7 @@ o  光标移至下一行编辑
 
 :wq  保存并退出
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200704200251.png)
+![img](https://janycode.github.io/img/posts/Linux常用命令/20200704200251.png)
 
 ### 常用命令
 
@@ -392,7 +392,7 @@ o  光标移至下一行编辑
 
 例如：在vm上的虚拟机桌面上右键打开终端，然后在Xshell上找到 bash 对应的进程pid 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200706193113.png)
+![img](https://janycode.github.io/img/posts/Linux常用命令/20200706193113.png)
 
 使用 kill 3577 和 kill -9 3577 进行测试
 
@@ -460,7 +460,7 @@ vim /etc/group  可以查看系统中的所有用户组
 
  
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200704200501.png)
+![img](https://janycode.github.io/img/posts/Linux常用命令/20200704200501.png)
 
  
 

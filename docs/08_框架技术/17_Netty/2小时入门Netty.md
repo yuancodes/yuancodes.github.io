@@ -10,7 +10,7 @@ categories:
 - 17_Netty
 ---
 
-![image-20230523162102169](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523162103.png)
+![image-20230523162102169](https://janycode.github.io/img/posts/2小时入门Netty/20230523162103.png)
 
 参考资料: https://netty.io/4.1/api/index.html
 
@@ -48,7 +48,7 @@ NIO的主要问题是：
 
 ### 三、架构图
 
-![image-20230523163042839](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523163043.png)
+![image-20230523163042839](https://janycode.github.io/img/posts/2小时入门Netty/20230523163043.png)
 
 上面这张图就是在官网首页的架构图。
 
@@ -64,7 +64,7 @@ NIO的主要问题是：
 
 首先搭建一个HelloWord工程：
 
-![image-20230523163152475](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523163153.png)
+![image-20230523163152475](https://janycode.github.io/img/posts/2小时入门Netty/20230523163153.png)
 
 #### 4.1 引入Maven依赖
 
@@ -252,11 +252,11 @@ public class MyClientHandler extends ChannelInboundHandlerAdapter {
 
 MyServer打印结果:
 
-![image-20230523163405027](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523163405.png)
+![image-20230523163405027](https://janycode.github.io/img/posts/2小时入门Netty/20230523163405.png)
 
 MyClient打印结果：
 
-![image-20230523163415001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523163416.png)
+![image-20230523163415001](https://janycode.github.io/img/posts/2小时入门Netty/20230523163416.png)
 
 ### 五、Netty的特性与重要组件
 
@@ -288,7 +288,7 @@ public class MyServerHandler extends ChannelInboundHandlerAdapter {
 
 打一个debug调试，是可以看到添加进去的taskQueue有一个任务。
 
-![image-20230523163449521](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523163450.png)
+![image-20230523163449521](https://janycode.github.io/img/posts/2小时入门Netty/20230523163450.png)
 
 #### 5.2 scheduleTaskQueue延时任务队列
 
@@ -311,7 +311,7 @@ ctx.channel().eventLoop().schedule(new Runnable() {
 
 依然打开debug进行调试查看，可以有一个scheduleTaskQueue任务待执行中
 
-![image-20230523163534048](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523163534.png)
+![image-20230523163534048](https://janycode.github.io/img/posts/2小时入门Netty/20230523163534.png)
 
 #### 5.3 Future异步机制
 
@@ -346,13 +346,13 @@ channelFuture.addListener(new ChannelFutureListener() {
 
 Bootstrap和ServerBootStrap是Netty提供的一个创建客户端和服务端启动器的工厂类，使用这个工厂类非常便利地创建启动类，根据上面的一些例子，其实也看得出来能大大地减少了开发的难度。首先看一个类图：
 
-![image-20230523163754636](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523163755.png)
+![image-20230523163754636](https://janycode.github.io/img/posts/2小时入门Netty/20230523163755.png)
 
 可以看出都是继承于AbstractBootStrap抽象类，所以大致上的配置方法都相同。
 
 一般来说，使用Bootstrap创建启动器的步骤可分为以下几步：
 
-![image-20230523163820175](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523163821.png)
+![image-20230523163820175](https://janycode.github.io/img/posts/2小时入门Netty/20230523163821.png)
 
 ##### 5.4.1 group()
 
@@ -403,11 +403,11 @@ EventLoopGroup workerGroup = new NioEventLoopGroup(16);
 
 这个方法用于设置通道类型，当建立连接后，会根据这个设置创建对应的Channel实例。
 
-![image-20230523164010716](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523164011.png)
+![image-20230523164010716](https://janycode.github.io/img/posts/2小时入门Netty/20230523164011.png)
 
 使用debug模式可以看到
 
-![image-20230523164915329](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523164916.png)
+![image-20230523164915329](https://janycode.github.io/img/posts/2小时入门Netty/20230523164916.png)
 
 通道类型有以下：
 
@@ -631,7 +631,7 @@ pipeline.addLast(new MyServerHandler());
 
 在NioEventLoop中，有一个成员变量selector，这是nio包的Selector，Netty中的Selector也和NIO的Selector是一样的，就是用于监听事件，管理注册到Selector中的channel，实现多路复用器。
 
-![image-20230523164352377](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523164353.png)
+![image-20230523164352377](https://janycode.github.io/img/posts/2小时入门Netty/20230523164353.png)
 
 #### 5.7 PiPeline与ChannelPipeline
 
@@ -639,7 +639,7 @@ pipeline.addLast(new MyServerHandler());
 
 于是pipeline就出现了，pipeline相当于处理器的容器。初始化channel时，把channelHandler按顺序装在pipeline中，就可以实现按序执行channelHandler了。
 
-![image-20230523164433541](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523164434.png)
+![image-20230523164433541](https://janycode.github.io/img/posts/2小时入门Netty/20230523164434.png)
 
 在一个Channel中，只有一个ChannelPipeline。该pipeline在Channel被创建的时候创建。ChannelPipeline包含了一个ChannelHander形成的列表，且所有ChannelHandler都会注册到ChannelPipeline中。
 
@@ -649,7 +649,7 @@ pipeline.addLast(new MyServerHandler());
 
 于是Netty设计了这个ChannelHandlerContext上下文对象，就可以拿到channel、pipeline等对象，就可以进行读写等操作。
 
-![image-20230523164626897](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523164627.png)
+![image-20230523164626897](https://janycode.github.io/img/posts/2小时入门Netty/20230523164627.png)
 
 通过类图，ChannelHandlerContext是一个接口，下面有三个实现类。
 
@@ -672,13 +672,13 @@ protected DefaultChannelPipeline(Channel channel) {
 
 下面用一张图来表示，会更加清晰一点：
 
-![image-20230523164654498](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523164655.png)
+![image-20230523164654498](https://janycode.github.io/img/posts/2小时入门Netty/20230523164655.png)
 
 #### 5.9 EventLoopGroup
 
 先看一下EventLoopGroup的类图：
 
-![image-20230523164711332](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523164712.png)
+![image-20230523164711332](https://janycode.github.io/img/posts/2小时入门Netty/20230523164712.png)
 
 其中包括了常用的实现类NioEventLoopGroup。OioEventLoopGroup在前面的例子中也有使用过。
 
@@ -703,7 +703,7 @@ public EventExecutor next() {
 
 这段代码可以确定执行的方式是轮询机制，接下来debug调试一下：
 
-![image-20230523164802444](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230523164803.png)
+![image-20230523164802444](https://janycode.github.io/img/posts/2小时入门Netty/20230523164803.png)
 
 它这里还有一个判断，如果线程数不是2的N次方，则采用取模算法实现。
 

@@ -14,7 +14,7 @@ categories:
 
 
 
-![image-20200620175456961](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200620175458.png)
+![image-20200620175456961](https://janycode.github.io/img/posts/SpringMVC-JSON/20200620175458.png)
 
 参考资料：https://spring-mvc.linesh.tw/
 

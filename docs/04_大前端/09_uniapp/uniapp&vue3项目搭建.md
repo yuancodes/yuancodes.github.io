@@ -12,7 +12,7 @@ categories:
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260204182332703.png)
+![img](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260204182332703.png)
 
 参考：
 
@@ -255,7 +255,7 @@ onLoad(() => {
 </style>
 ```
 
-![image-20260206171631701](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206171632667.png)
+![image-20260206171631701](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260206171632667.png)
 
 ### 1.2 扩展组件 uni-ui
 
@@ -263,13 +263,13 @@ onLoad(() => {
 
 [uni-load-more](https://uniapp.dcloud.net.cn/component/uniui/uni-load-more.html) 用于列表中，做滚动加载使用，展示 loading 的各种状态。
 
-![image-20260206165418564](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206165419831.png)
+![image-20260206165418564](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260206165419831.png)
 
 
 
 [uni-segmented-control](https://uniapp.dcloud.net.cn/component/uniui/uni-segmented-control.html) 分段器，即页面内部选项卡。
 
-![image-20260206171900098](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206171901246.png)
+![image-20260206171900098](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260206171901246.png)
 
 更多扩展组件参考：https://uniapp.dcloud.net.cn/component/uniui/uni-ui.html
 
@@ -355,7 +355,7 @@ swiper {
 
 
 
-![image-20260206202408839](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206202410109.png)
+![image-20260206202408839](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260206202410109.png)
 
 ### 2.3 自定义组件
 
@@ -392,9 +392,9 @@ scroll-view {
 }
 ```
 
-![image-20260206202559893](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206202601237.png)
+![image-20260206202559893](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260206202601237.png)
 
-![image-20260206202628504](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206202629680.png)
+![image-20260206202628504](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260206202629680.png)
 
 [首页专题精选：磨砂背景、定位布局、缩放最小字体](https://github.com/janycode/uniapp-vue3-wallpaper-demo/commit/ca5f131d6b2202d3992ff433645382c9d4e457e5)
 
@@ -417,7 +417,7 @@ scroll-view {
       transform-origin: left top; //以左上角为基准缩小
 ```
 
-![image-20260206202659870](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206202700865.png)
+![image-20260206202659870](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260206202700865.png)
 
 
 
@@ -425,11 +425,11 @@ scroll-view {
 
 [底部选项卡 tabBar:创建页面、设置 tabBar 路由和图标和高亮](https://github.com/janycode/uniapp-vue3-wallpaper-demo/commit/dfae8dfc8fc2bc67ee01b914124ee6a48387673c)
 
-![image-20260206202812257](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206202813401.png)
+![image-20260206202812257](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260206202813401.png)
 
 [我的：页面布局](https://github.com/janycode/uniapp-vue3-wallpaper-demo/commit/164d9e7d74543f9d1c72cc48a3df396e6e1b9808)
 
-![image-20260206202905458](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260206202906629.png)
+![image-20260206202905458](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260206202906629.png)
 
 ### 2.5 条件编译(★)
 
@@ -480,7 +480,7 @@ button 组件中 `open-type="concat"` 就可以支持打开客服，以微信小
 
 ④ 登陆客服系统进行收发消息
 
-![image-20260207102206849](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260207102208190.png)
+![image-20260207102206849](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260207102208190.png)
 
 
 
@@ -526,7 +526,7 @@ const clickContact = () => {
   ...
 ```
 
-![image-20260207202623633](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260207202624890.png)
+![image-20260207202623633](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260207202624890.png)
 
 #### 全局主题色
 
@@ -601,7 +601,7 @@ padding: 2rpx 12rpx; //给元素多增加点内边距，可以增加手指点击
     align-items: center;
 ```
 
-![image-20260207203458794](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260207203500896.png)
+![image-20260207203458794](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260207203500896.png)
 
 
 
@@ -614,7 +614,7 @@ padding: 2rpx 12rpx; //给元素多增加点内边距，可以增加手指点击
     }
 ```
 
-![image-20260207203651949](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260207203653244.png)
+![image-20260207203651949](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260207203653244.png)
 
 #### 标签样式
 
@@ -640,7 +640,7 @@ padding: 2rpx 12rpx; //给元素多增加点内边距，可以增加手指点击
     }
 ```
 
-![image-20260207204220234](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260207204221629.png)
+![image-20260207204220234](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260207204221629.png)
 
 #### 父级圆角子级图像
 
@@ -1083,7 +1083,7 @@ onUnload(()=>{
 1. **安全域名**配置：微信小程序后台 - 开发管理 - 服务器域名 - downloadFile 域名添加。
 2. **隐私协议**配置：微信小程序后台 - 设置 - 服务内容声明 - 用户隐私协议设置 - 按要求填写、选择所需要的权限即可保存。
 
-![image-20260208105016604](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260208105017660.png)
+![image-20260208105016604](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260208105017660.png)
 
 ```js
   //点击下载：H5与小程序的兼容条件编译
@@ -1165,7 +1165,7 @@ onUnload(()=>{
   }
 ```
 
-![image-20260208105034457](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260208105035414.png)
+![image-20260208105034457](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260208105035414.png)
 
 
 
@@ -1197,7 +1197,7 @@ onShareTimeline(()=>{
 })
 ```
 
-![image-20260208104910711](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260208104912320.png)
+![image-20260208104910711](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260208104912320.png)
 
 #### 页面需要参数-分享
 
@@ -1322,7 +1322,7 @@ const getNoticeDetail = ()=>{
 </style>
 ```
 
-![image-20260208113452205](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260208113453749.png)
+![image-20260208113452205](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260208113453749.png)
 
 
 
@@ -1545,7 +1545,7 @@ pages/search/search.vue
 </style>
 ```
 
-![image-20260208115019772](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260208115020956.png)
+![image-20260208115019772](https://janycode.github.io/img/posts/uniapp-vue3项目搭建/20260208115020956.png)
 
 
 

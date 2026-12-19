@@ -14,7 +14,7 @@ categories:
 - 04_Redis
 ---
 
-![image-20200815230439632](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815230440.png)
+![image-20200815230439632](https://janycode.github.io/img/posts/Redis-穿透-击穿-雪崩-倾斜-淘汰-删除/20200815230440.png)
 
 ### 1. 缓存穿透
 
@@ -22,13 +22,13 @@ categories:
 
 当用户去查询数据的时候，发现 redis 内存数据库中没有，于是向持久层数据库查询，发现也没有，于是查询失败，当用户过多时，缓存都没有查到，于是都去查持久层数据库，这会给持久层数据库造成很大的压力，此时相当于出现了缓存穿透。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708130243.png)
+![img](https://janycode.github.io/img/posts/Redis-穿透-击穿-雪崩-倾斜-淘汰-删除/20200708130243.png)
 
 * **解决方案 × 2**
 
 1. `布隆过滤器`(★)：是一种数据结构，将所有可能存在的数据哈希到一个足够大的 bitmap 中，一个一定不存在的数据会被这个 bitmap 拦截掉，从而避免了对底层存储系统的查询压力。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708130401.png)
+![img](https://janycode.github.io/img/posts/Redis-穿透-击穿-雪崩-倾斜-淘汰-删除/20200708130401.png)
 
 > **5TB的硬盘上放满了数据，请写一个算法将这些数据进行排重。如果这些数据是一些32bit大小的数据该如何解决？如果是64bit的呢？**
 > 对于空间的利用到达了一种极致，那就是Bitmap和布隆过滤器(Bloom Filter)。
@@ -76,7 +76,7 @@ categories:
 
 2. `缓存空对象`：当存储层查不到时，即使返回的空对象也将其缓存起来，同时设置一个过期时间，之后再访问这个数据将会从缓存中获取，保护后端数据。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708130430.png)
+![img](https://janycode.github.io/img/posts/Redis-穿透-击穿-雪崩-倾斜-淘汰-删除/20200708130430.png)
 
 但会有两个问题：
 
@@ -94,7 +94,7 @@ categories:
 
 其实就是：当某个 key 在过期的瞬间，有大量的请求并发访问，这类数据一段是热点数据，由于缓存过期，会同时访问数据库来查询最新数据，并回写缓存，导致数据库瞬间压力过大。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708131019.png)
+![img](https://janycode.github.io/img/posts/Redis-穿透-击穿-雪崩-倾斜-淘汰-删除/20200708131019.png)
 
 * **解决方案 × 2**
 
@@ -110,9 +110,9 @@ categories:
 
 指在某一个时间段，缓存集中过期失效或 Redis 宕机导致的，例如双十一抢购热门商品，这些商品都会放在缓存中，假设缓存时间为一个小时，一个小时之后，这些商品的缓存都过期了，访问压力瞬间都来到了数据库上，此时数据库会产生周期性的压力波峰，所有的请求都会到达存储层，存储层的调用量暴增，造成存储层挂掉的情况。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708131759.png)
+![img](https://janycode.github.io/img/posts/Redis-穿透-击穿-雪崩-倾斜-淘汰-删除/20200708131759.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708131804.png)
+![img](https://janycode.github.io/img/posts/Redis-穿透-击穿-雪崩-倾斜-淘汰-删除/20200708131804.png)
 
 其实比较致命的缓存雪崩，是缓存服务器某个节点宕机或断网，因为自然形成的缓存雪崩，一定是在某个时间段集中创建缓存，此时的数据库还是可以顶住压力的，而缓存服务节点的宕机，对数据库服务器造成的压力是不可预知的，有可能瞬间就把服务器压垮。
 
@@ -146,7 +146,7 @@ categories:
 
 指某一台 redis 服务器压力过大而导致该服务器宕机。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708131955.png)
+![img](https://janycode.github.io/img/posts/Redis-穿透-击穿-雪崩-倾斜-淘汰-删除/20200708131955.png)
 
 * **解决方案**
 1. `配置 Redis 高可用`：其实就是`搭建集群`环境，有更多的备用机。

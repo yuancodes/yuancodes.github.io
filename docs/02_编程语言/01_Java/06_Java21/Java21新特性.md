@@ -2,7 +2,7 @@
 order: 0
 title: Java21新特性
 date: 2026-03-28 09:46:15
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260328142921455.png
+index_img: https://janycode.github.io/img/posts/Java21新特性/20260328142921455.png
 tags:
 - Java21
 - 虚拟线程
@@ -12,7 +12,7 @@ categories:
 - 06_Java21
 ---
 
-![java21](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260328142921455.png)
+![java21](https://janycode.github.io/img/posts/Java21新特性/20260328142921455.png)
 
 从 JDK  8（2014年3月发布）到 JDK 21（2023年9月发布）的9年时间里，Java经历了巨大的变革。以下是主要的新特性对比：
 
@@ -358,7 +358,7 @@ Instant instant = Instant.now();
 
 ## 七、重要版本里程碑
 
-![image-20260328100131792](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260328100133337.png)
+![image-20260328100131792](https://janycode.github.io/img/posts/Java21新特性/20260328100133337.png)
 
 ## 八、迁移建议
 

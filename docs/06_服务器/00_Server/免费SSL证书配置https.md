@@ -2,7 +2,7 @@
 order: 5
 title: 免费SSL证书配置https自动续期
 date: 2024-5-28 19:57:23
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241024153859.png
+index_img: https://janycode.github.io/img/posts/免费SSL证书配置https/20241024153859.png
 tags: 
 - 服务器
 - ssl
@@ -70,7 +70,7 @@ _acme-challenge.example.com  IN  TXT  "certbot给出的随机字符串"
 
 前往你的域名 DNS 管理页面，添加该记录后，返回命令行按下 `Enter`。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250415112607.png)
+![img](https://janycode.github.io/img/posts/免费SSL证书配置https/20250415112607.png)
 
 ```bash
 #真实案例：

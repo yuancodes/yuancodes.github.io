@@ -158,7 +158,7 @@ public class ResourcesConfig implements WebMvcConfigurer {
 
 ### 4. logback改造
 
-![image-20240819161753666](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240819161754.png)
+![image-20240819161753666](https://janycode.github.io/img/posts/MDC机制生成日志traceId/20240819161754.png)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>

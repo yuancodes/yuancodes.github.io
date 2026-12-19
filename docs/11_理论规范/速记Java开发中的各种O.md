@@ -22,4 +22,4 @@ categories:
 
 下面将通过一张图来理解上述几种O之间相互转换的关系:
 
-![image-20241106172525402](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241106172526.png)
+![image-20241106172525402](https://janycode.github.io/img/posts/速记Java开发中的各种O/20241106172526.png)

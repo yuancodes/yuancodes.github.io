@@ -11,7 +11,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/ElementUI-ElementPlus/20200723170735.png)
 
 
 
@@ -254,7 +254,7 @@ html,body{
 
 效果：
 
-![image-20251226105300321](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226105303798.png)
+![image-20251226105300321](https://janycode.github.io/img/posts/ElementUI-ElementPlus/20251226105303798.png)
 
 
 
@@ -430,7 +430,7 @@ const route = useRoute()  // 用于侧边栏动态绑定和高亮显示 :default
 
 效果：
 
-![image-20260106195643227](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260106195644945.png)
+![image-20260106195643227](https://janycode.github.io/img/posts/ElementUI-ElementPlus/20260106195644945.png)
 
 #### Home.vue
 
@@ -539,7 +539,7 @@ const onSubmit = () => {
 
 效果：
 
-![image-20260106195726977](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260106195727979.png)
+![image-20260106195726977](https://janycode.github.io/img/posts/ElementUI-ElementPlus/20260106195727979.png)
 
 #### NewsList.vue
 
@@ -583,7 +583,7 @@ const handleDelete = (index, row) => {
 
 效果：
 
-![image-20260106195758695](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260106195759574.png)
+![image-20260106195758695](https://janycode.github.io/img/posts/ElementUI-ElementPlus/20260106195759574.png)
 
 #### store/newsStore.js
 

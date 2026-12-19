@@ -10,7 +10,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/Vue2组件-指令-动画/20200723170735.png)
 
 参考资料：
 
@@ -25,7 +25,7 @@ categories:
 
 组件，扩展HTML元素，封装可重用的代码（让组件可以和html标签一样去使用）。`vue最强大的功能之一`
 
-![image-20251218180540448](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251218180541.png)
+![image-20251218180540448](https://janycode.github.io/img/posts/Vue2组件-指令-动画/20251218180541.png)
 
 ### 1.1 创建组件
 
@@ -152,7 +152,7 @@ categories:
 
 效果：
 
-![image-20251218193312941](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251218193313.png)
+![image-20251218193312941](https://janycode.github.io/img/posts/Vue2组件-指令-动画/20251218193313.png)
 
 #### 1.2.2 子传父
 
@@ -213,7 +213,7 @@ categories:
 
 效果：类似抽屉效果
 
-![chrome-capture-2025-12-18](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251218193405.gif)
+![chrome-capture-2025-12-18](https://janycode.github.io/img/posts/Vue2组件-指令-动画/20251218193405.gif)
 
 
 
@@ -330,7 +330,7 @@ categories:
 
 效果：
 
-![chrome-capture-2025-12-19](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251219135744.gif)
+![chrome-capture-2025-12-19](https://janycode.github.io/img/posts/Vue2组件-指令-动画/20251219135744.gif)
 
 
 
@@ -765,7 +765,7 @@ const AsyncComp = defineAsyncComponent({
 - `beforeUnmount`: 当指令与在绑定元素父组件卸载之前时，只调用一次。
 - `unmounted`: 当指令与元素解除绑定且父组件已卸载时，只调用一次。
 
-![Vue 实例生命周期](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251219180925.png)
+![Vue 实例生命周期](https://janycode.github.io/img/posts/Vue2组件-指令-动画/20251219180925.png)
 
 
 
@@ -1305,7 +1305,7 @@ vue3写法：
 
 效果：
 
-![chrome-capture-2025-12-19 (1)](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251219161604.gif)
+![chrome-capture-2025-12-19 (1)](https://janycode.github.io/img/posts/Vue2组件-指令-动画/20251219161604.gif)
 
 
 

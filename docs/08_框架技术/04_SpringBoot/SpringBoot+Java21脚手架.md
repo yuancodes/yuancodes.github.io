@@ -2,7 +2,7 @@
 order: 22
 title: SpringBoot+Java21脚手架
 date: 2025-11-24 22:11:01
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241024154522.png
+index_img: https://janycode.github.io/img/posts/SpringBoot-Java21脚手架/20241024154522.png
 tags:
 - SpringBoot
 - Java21
@@ -12,7 +12,7 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-Java21脚手架/20200708160946.png)
 
 参考资料：
 
@@ -55,11 +55,11 @@ SpringBoot 4 已经正式发布，基于 **Spring Framework 7** 和 **Java 21+**
 
 ### 3.1 整体架构图
 
-![图片](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412110404891.webp)
+![图片](https://janycode.github.io/img/posts/SpringBoot-Java21脚手架/20260412110404891.webp)
 
 ###  3.2 认证授权流程
 
-![图片](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412110424978.webp)
+![图片](https://janycode.github.io/img/posts/SpringBoot-Java21脚手架/20260412110424978.webp)
 
 > **经验之谈**：千万别把所有东西都揉在一个包里。按业务模块分包（`modules`），而不是按技术层分包（controller/service/mapper 各放一堆），这样当你删掉一个业务模块时，直接干掉一个文件夹就行，而不是在三个文件夹里翻找。
 
@@ -738,7 +738,7 @@ RBAC, Role Base Access Control（基于角色的权限控制）。
 
 ### 6.1 ER 关系图
 
-![图片](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412111129416.webp)
+![图片](https://janycode.github.io/img/posts/SpringBoot-Java21脚手架/20260412111129416.webp)
 
  
 
@@ -1165,7 +1165,7 @@ export function setupPermissionDirective(app: App) {
 
 ## 八、跨域处理
 
-![图片](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412111446985.webp)
+![图片](https://janycode.github.io/img/posts/SpringBoot-Java21脚手架/20260412111446985.webp)
 
 ### 开发环境：Vite Proxy
 
@@ -1256,7 +1256,7 @@ server {
 
 ## 九、部署架构
 
-![图片](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412111625077.webp)
+![图片](https://janycode.github.io/img/posts/SpringBoot-Java21脚手架/20260412111625077.webp)
 
 ### Docker Compose 一键部署
 
@@ -1337,7 +1337,7 @@ networks:
 
 ### 10.1 安全篇
 
-![图片](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412111708016.webp)
+![图片](https://janycode.github.io/img/posts/SpringBoot-Java21脚手架/20260412111708016.webp)
 
 ### 10.2 前后端协作的 10 条军规
 
@@ -1446,7 +1446,7 @@ public CorsFilter corsFilter() { ... }
 
 ## 十二、总结与全链路数据流
 
-![图片](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260412112120353.webp)
+![图片](https://janycode.github.io/img/posts/SpringBoot-Java21脚手架/20260412112120353.webp)
 
 用一张图总结整个请求的生命旅程：
 

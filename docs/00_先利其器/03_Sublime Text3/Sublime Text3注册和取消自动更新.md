@@ -36,9 +36,9 @@ F913BE58 42FEA319 F954EFDD AE881E0B
 
 ### 3. 示例jsp自动补全插件安装
 ① 先安装 Package Control：
-![image-20230316134307092](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134308.png)
+![image-20230316134307092](https://janycode.github.io/img/posts/Sublime-Text3注册和取消自动更新/20230316134308.png)
 ② Ctrl+Shift+P 打开pacakges列表界面，搜索packages:install packages
-![image-20230316134233919](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134234.png)
+![image-20230316134233919](https://janycode.github.io/img/posts/Sublime-Text3注册和取消自动更新/20230316134234.png)
 
 > Ctrl+`,打开控制台console，可以看到安装过程信息。
 

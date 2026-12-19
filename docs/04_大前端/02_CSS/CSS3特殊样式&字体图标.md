@@ -12,7 +12,7 @@ categories:
 - 02_CSS
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251128131801.png)
 
 ## 1. 阴影
 
@@ -51,7 +51,7 @@ categories:
 
 效果：
 
-![image-20251201105316032](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201105324.png)
+![image-20251201105316032](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201105324.png)
 
 
 
@@ -99,7 +99,7 @@ box-shadow: 10px 10px 5px #888888;
 
 注意：也支持多阴影参数设置，英文逗号分隔。
 
-![image-20251201110100482](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201110101.png)
+![image-20251201110100482](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201110101.png)
 
 ## 2. 圆角
 
@@ -162,11 +162,11 @@ box-shadow: 10px 10px 5px #888888;
 </html>
 ```
 
-![image-20251201111359564](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201111400.png)
+![image-20251201111359564](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201111400.png)
 
 * v1/v2 水平方向便宜v1，垂直方向便宜v2，形成的弧度圆角，仅支持 border-radius
 
-![image-20251201111440985](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201111441.png)
+![image-20251201111440985](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201111441.png)
 
 * 正圆，盒子宽高一致，圆角的值为`盒子宽高的一半`（如果有内边距或外边距或边框，都需要加上）。
 
@@ -218,7 +218,7 @@ div{
 
 ### 案例：搜索框
 
-![image-20251201120534831](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201120535.png)
+![image-20251201120534831](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201120535.png)
 
 ```html
 <!DOCTYPE html>
@@ -329,7 +329,7 @@ div{
 
 效果：
 
-![image-20251201121749643](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201121750.png)
+![image-20251201121749643](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201121750.png)
 
 
 
@@ -349,23 +349,23 @@ div{
 
 1. 找到自己想用的图标后，`加入购物车`。
 
-![image-20251201180308705](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201180310.png)
+![image-20251201180308705](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201180310.png)
 
 2. 从购物车中`添加至项目`，如果没有项目就随便建一个即可
 
-![image-20251201180410781](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201180412.png)
+![image-20251201180410781](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201180412.png)
 
 3. 在【我发起的项目】中，将需要下载的项目里的图标，点击`下载至本地`，即 download.zip
 
-![image-20251201180540536](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201180541.png)
+![image-20251201180540536](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201180541.png)
 
 
 
 4. 将download.zip压缩包，`解压`出来，内容`拷贝`至自己的项目下
 
-![image-20251201180642685](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201180643.png)
+![image-20251201180642685](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201180643.png)
 
-![image-20251201180850624](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201180851.png)
+![image-20251201180850624](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201180851.png)
 
 
 
@@ -394,6 +394,6 @@ div{
 
 效果：
 
-![image-20251201181217714](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201181218.png)
+![image-20251201181217714](https://janycode.github.io/img/posts/CSS3特殊样式-字体图标/20251201181218.png)
 
 

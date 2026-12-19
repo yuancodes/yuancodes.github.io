@@ -54,7 +54,7 @@ group by name;
 
 执行结果：
 
-![image-20230227173156905](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227173157.png)
+![image-20230227173156905](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227173157.png)
 
 使用group_concat函数，可以轻松的把分组后，name相同的数据拼接到一起，组成一个字符串，用逗号分隔。
 
@@ -75,7 +75,7 @@ order by char_length(name) asc limit 5;
 
 执行效果如图所示：
 
-![image-20230227173412329](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227173413.png)
+![image-20230227173412329](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227173413.png)
 
 name字段使用关键字模糊查询之后，再使用char_length函数获取name字段的字符长度，然后按长度升序。
 
@@ -94,7 +94,7 @@ order by char_length(name) asc, locate('苏三',name) asc limit 5,5;
 
 执行结果：
 
-![image-20230227173932617](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227173933.png)
+![image-20230227173932617](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227173933.png)
 
 
 
@@ -138,7 +138,7 @@ select now() from brand limit 1;
 
 返回结果为下面这样的：
 
-![image-20230227215945819](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227215947.png)
+![image-20230227215945819](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227215947.png)
 
 它会包含年月日时分秒。
 
@@ -150,7 +150,7 @@ select now(3) from brand limit 1;
 
 返回结果为下面这样的：
 
-![image-20230227220049872](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227220051.png)
+![image-20230227220049872](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227220051.png)
 
 
 
@@ -197,7 +197,7 @@ VALUES (123, '108', '苏三', now(3));
 
 执行之后直接报错了：
 
-![image-20230227220623784](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227220624.png)
+![image-20230227220623784](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227220624.png)
 
 这就需要在插入之前加一下判断。
 
@@ -285,7 +285,7 @@ desc `order`;
 
 结果如图所示：
 
-![image-20230227221245722](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227221246.png)
+![image-20230227221245722](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227221246.png)
 
 确实能够看到order表中的字段名称、字段类型、字段长度、是否允许为空，是否主键、默认值等信息。
 
@@ -301,7 +301,7 @@ show index from `order`;
 
 也能查出该表所有的索引：
 
-![image-20230227221353335](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227221354.png)
+![image-20230227221353335](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227221354.png)
 
 但查看字段和索引数据呈现方式，总觉得有点怪怪的，有没有一种更直观的方式？
 
@@ -315,7 +315,7 @@ show create table `order`;
 
 执行结果如图所示：
 
-![image-20230227221435394](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227221436.png)
+![image-20230227221435394](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227221436.png)
 
 其中Table表示表名，Create Table就是我们需要看的建表信息，将数据展开：图片我们能够看到非常完整的建表语句，表名、字段名、字段类型、字段长度、字符集、主键、索引、执行引擎等都能看到。
 
@@ -374,17 +374,17 @@ explain select * from `order` where code='002';
 
 结果：
 
-![image-20230227221635103](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227221636.png)
+![image-20230227221635103](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227221636.png)
 
 通过这几列可以判断索引使用情况，执行计划包含列的含义如下图所示：
 
-![image-20230227221658073](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227221659.png)
+![image-20230227221658073](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227221659.png)
 
 说实话，sql语句没有走索引，排除没有建索引之外，最大的可能性是索引失效了。
 
 下面说说索引失效的常见原因：
 
-![image-20230227221714872](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227221715.png)
+![image-20230227221714872](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227221715.png)
 
 如果不是上面的这些原因，则需要再进一步排查一下其他原因。
 
@@ -398,7 +398,7 @@ explain select * from `order` where code='002';
 
 如图所示：
 
-![image-20230227221741821](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227221742.png)
+![image-20230227221741821](https://janycode.github.io/img/posts/MySQL必备神器14个/20230227221742.png)
 
 从执行结果中，我们可以查看当前的连接状态，帮助识别出有问题的查询语句。
 

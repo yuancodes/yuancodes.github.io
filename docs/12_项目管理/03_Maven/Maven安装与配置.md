@@ -13,7 +13,7 @@ categories:
 
 
 
-![maven](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/maven.jpg)
+![maven](https://janycode.github.io/img/posts/Maven安装与配置/maven.jpg)
 
 参考资料：
 
@@ -54,7 +54,7 @@ Maven是一个基于项目对象模型（POM）的概念的纯java开发的开�
 
 | Maven 下载地址：http://maven.apache.org/download.cgi         |
 | ------------------------------------------------------------ |
-| ![image-20200610161324196](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200610161324196.png) |
+| ![image-20200610161324196](https://janycode.github.io/img/posts/Maven安装与配置/image-20200610161324196.png) |
 
 #### 3.2 Maven安装
 
@@ -171,7 +171,7 @@ maven的conf目录中有 `settings.xml` ，是maven的配置文件，找到 loca
 
 |                           仓库分类                           |
 | :----------------------------------------------------------: |
-| ![仓库分类](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/仓库分类.jpg) |
+| ![仓库分类](https://janycode.github.io/img/posts/Maven安装与配置/仓库分类.jpg) |
 
 当需要依赖时，会从仓库中取查找，优先顺序为：
 

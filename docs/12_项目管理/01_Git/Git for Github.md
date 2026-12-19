@@ -9,7 +9,7 @@ categories:
 - 01_Git
 ---
 
-![image-20200616223337238](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200616223339.png)
+![image-20200616223337238](https://janycode.github.io/img/posts/Git-for-Github/20200616223339.png)
 
 ### 1. Git介绍
 
@@ -23,7 +23,7 @@ Git是一个开源的分布式版本控制系统，是 Linus Torvalds 为了帮�
 
 安装完成后，在任意的文件目录下，右键都可以开打Git的命令行窗口。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image74.jpg)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image74.jpg)
 
 
 
@@ -41,7 +41,7 @@ $ `git config --global user.name "yourName"`
 $ `git config --global user.email "yourEmail"`
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image75.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image75.png)
 
 
 此时在 `C:\Users\你的用户名\.gitconfig`文件可以查看到我们的配置信息。
@@ -75,7 +75,7 @@ git的工作流程：
 2.在项目文件夹内右键打开git bash窗口，输入命令:  `git init`
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image76.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image76.png)
 
 
 此时git_repository目录下会生成一个隐藏的 .git 目录。
@@ -87,23 +87,23 @@ git的工作流程：
 
 5.输入命令：`git status`，查看暂存区状态
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image77.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image77.png)
 
 6.如需删除，可以输入命令：`git rm --cached 文件名`，此时是从暂存区中删除了，工作目录中还会存在该文件，删除之后再次查看，该文件名颜色已经发生变化
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image78.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image78.png)
 
 7.提交文件到本地库：`git commit –m "注释内容"`, 直接带注释提交
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image7c.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image7c.png)
 
 8.输入命令：`git log` 查看所有历史记录，输入命令：`git log 文件名`，查看该文件的历史记录
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image7d.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image7d.png)
 
 9.输入命令：`git log --pretty=oneline` 查看所有文件历史记录简易信息，输入命令：`git log --pretty=oneline 文件名` 查看该文件历史记录简易信息
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image7e.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image7e.png)
 
 
 10. 输入命令：`git reset --hard HEAD^` ，回退到上一次提交
@@ -112,17 +112,17 @@ git的工作流程：
 
 输入命令：`git reset 文件名`，撤销文件缓存区的状态
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image7f.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image7f.png)
 
 11.输入命令：`git reflog [文件名]`，查看历史记录的版本号
 
 输入命令：`git reset --hard 版本号`
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image80.png)
+![](https://janycode.github.io/img/posts/Git-for-Github/image80.png)
 
 12.手动删除工作目录中的文件，然后输入命令：`git checkout 文件名`，可以恢复工作目录中已经删除的文件
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image81.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image81.png)
 
 13.手动删除工作目录中的文件，然后输入命令：`git add 文件名` （此时该命令表示提交当前删除文件的操作）
 
@@ -130,14 +130,14 @@ git的工作流程：
 
 然后输入命令：`git commit -m "删除文件"` （此时才是真正删除了该文件，但是此次删除只是这一次操作的版本号没有了，其他的都可以恢复）
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image4.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image4.png)
 
 
 
 
 恢复文件某个版本
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image1.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image1.png)
 
 
 ### 5. 分支相关操作
@@ -148,7 +148,7 @@ git的工作流程：
 
 查看分支：`git branch –v`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image84.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image84.png)
 
 
 
@@ -156,17 +156,17 @@ git的工作流程：
 
 切换分支：`git checkout <分支名>`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image85.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image85.png)
 
 切换到分支后，在分支下的操作，master（主线）不会有任何变化
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image86.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image86.png)
 
 
 
 此时在工作目录中可以查看到c.txt文件，但是当切换到master时，再去查看工作目录已经没有c.txt文件了
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image6.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image6.png)
 
 
 
@@ -174,7 +174,7 @@ git的工作流程：
 
 将创建分支并切换分支一起完成
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image88.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image88.png)
 
 #### 5.3 合并分支
 
@@ -182,7 +182,7 @@ git的工作流程：
 
 合并分支：`git merge <分支名>`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image89.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image89.png)
 
 
 
@@ -202,7 +202,7 @@ GitHub是一个基于Git的面向`开源`及`私有软件`项目的托管平台�
 
 登录官网 --> 注册 --> 邮箱确认 --> 创建仓库
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image8a.jpg)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image8a.jpg)
 
 
 
@@ -229,14 +229,14 @@ GitHub是一个基于Git的面向`开源`及`私有软件`项目的托管平台�
 
 例：`git push origin master`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image8b.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image8b.png)
 
 
 
 
 提交完成之后，刷新浏览器，会显示工作目录提交的数据
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image8c.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image8c.png)
 
 
 
@@ -255,7 +255,7 @@ GitHub是一个基于Git的面向`开源`及`私有软件`项目的托管平台�
 
 > 注意：在磁盘下创建任意目录，然后右键打开git bash，再输入克隆命令。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image8d.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image8d.png)
 
 
 
@@ -266,23 +266,23 @@ GitHub是一个基于Git的面向`开源`及`私有软件`项目的托管平台�
 >
 > （例如：yangl2819想要对yangl7299的GitHub上的项目进行修改，需要yangl7299授权才行）
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image8e.jpg)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image8e.jpg)
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image92.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image92.png)
 
 当前用户邀请其他用户成为伙伴时，需要其他伙伴同意，此时会发送一封邮件，需要其他用户登录网站进行同意，登录之后，拷贝邀请链接，用浏览器打开，同意该邀请。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image8f.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image8f.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image90.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image90.png)
 
 
 成为合作伙伴之后就可以更新仓库中的项目文件了
 
 git config 用于配置当前提交文件的用户信息，可以配置用户名以及邮箱
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image91.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image91.png)
 
 
 合作伙伴修改完文件之后，推送到GitHub中的仓库中，此时仓库中的文件内容已经发生变化，当前用户如果需要和GitHub中的已经更新的文件内容保持一致，则需要更新项目
@@ -301,7 +301,7 @@ git config 用于配置当前提交文件的用户信息，可以配置用户名
 
 打开当前用户的 git bash 窗口，进行更新：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image7.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image7.png)
 
 
 
@@ -309,19 +309,19 @@ git config 用于配置当前提交文件的用户信息，可以配置用户名
 
 1. 再创建一个新用户，然后登录，拷贝仓库地址（https://github.com/xxxxxxx.git），在浏览器执行，然后点击 **`Fork`** ，表示`拷贝之前的仓库到该用户`下
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image8.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image8.png)
 
 
 
 拷贝成功后如下：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image94.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image94.png)
 
 
 
 此时，相当于在GitHub中有了两个相同的仓库，`一个为 master，一个为 Fork`，然后在磁盘再创建一个目录，在目录下右键git bash 打开新窗口，进行如下操作：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image95.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image95.png)
 
 
 
@@ -331,48 +331,48 @@ git config 用于配置当前提交文件的用户信息，可以配置用户名
 
 C**发送请求**：（首先刷新C当前浏览器页面，点击**`New pull requst`**）
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image96.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image96.png)
 
 
 
 **确认发送请求**
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image9.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image9.png)
 
 
 
 **再次确认发送请求**
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image98.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image98.png)
 
 此时请求已经发送，A登录后查看请求，若已登录可直接刷新当前浏览器页面
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image99.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image99.png)
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image97.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image97.png)
 
 **点击查看请求后，同意合并请求**
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image9a.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image9a.png)
 
 **再次确认合并**
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image9b.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image9b.png)
 
 **查看状态**
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image9c.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image9c.png)
 
 
 
 ### 7. IDEA中使用Git
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image9d.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image9d.png)
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image9e.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image9e.png)
 
 
 
@@ -380,52 +380,52 @@ C**发送请求**：（首先刷新C当前浏览器页面，点击**`New pull re
 
 第一种情况：如果需要在GitHub创建新的仓库，进行如下操作
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image9f.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/image9f.png)
 
 
 
 第二种情况：GitHub上已经有仓库了，只是把代码推到库上，进行如下操作
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagea0.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagea0.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagea1.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagea1.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagea2.png)
-
-
-
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagea3.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagea2.png)
 
 
 
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagea3.png)
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagea4.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagea5.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagea6.png)
+
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagea4.png)
+
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagea5.png)
+
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagea6.png)
 
 
 
 #### 7.2 从GitHub上下载项目
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagea7.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagea7.png)
 
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagea8.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagea8.png)
 
 #### 7.3 从GitHub上更新项目
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagea9.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagea9.png)
 
 
 
 #### 7.4 Git分支操作
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imageaa.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/imageaa.png)
 
 
 
@@ -433,7 +433,7 @@ C**发送请求**：（首先刷新C当前浏览器页面，点击**`New pull re
 创建分支，切换分支，切换主线
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imageab.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/imageab.png)
 
 
 测试时，先切换到分支，然后添加代码，提交，然后再切换到主线，分支下添加的代码就不显示了
@@ -441,15 +441,15 @@ C**发送请求**：（首先刷新C当前浏览器页面，点击**`New pull re
 **合并分支**
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imageac.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/imageac.png)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/imagead.png)
+![img](https://janycode.github.io/img/posts/Git-for-Github/imagead.png)
 
 
 
 #### 7.5 .gitignore文件
 
-![image-20200616224229306](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200616224230.png)
+![image-20200616224229306](https://janycode.github.io/img/posts/Git-for-Github/20200616224230.png)
 
 
 
@@ -457,7 +457,7 @@ C**发送请求**：（首先刷新C当前浏览器页面，点击**`New pull re
 
 第一次提交时创建仓库：
 
-![image-20200629085125936](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200629085130.png)
+![image-20200629085125936](https://janycode.github.io/img/posts/Git-for-Github/20200629085130.png)
 
 日常修改代码进行更新推库（三步走）：
 
@@ -473,7 +473,7 @@ C**发送请求**：（首先刷新C当前浏览器页面，点击**`New pull re
 
 解决idea提交git代码过慢的问题，修改这两个文件名，让idea找不到这两个文件就可以了。
 
-![image-20210228120333266](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210228120335.png)
+![image-20210228120333266](https://janycode.github.io/img/posts/Git-for-Github/20210228120335.png)
 
 
 
@@ -496,7 +496,7 @@ fatal: unable to access 'https://github.com/userA/repo.git/': The requested URL 
 
 - 打开 **控制面板**–>**用户账户**–>**凭据管理器**–>**管理Windows凭据**
 
-![image-20200616223846172](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200616223848.png)
+![image-20200616223846172](https://janycode.github.io/img/posts/Git-for-Github/20200616223848.png)
 
 找到github的凭据，进行删除。
 

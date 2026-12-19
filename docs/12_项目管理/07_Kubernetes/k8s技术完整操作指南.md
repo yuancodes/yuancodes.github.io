@@ -2,7 +2,7 @@
 order: 1
 title: k8s技术完整操作指南
 date: 2025-08-09 22:33:12
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250715161022.png
+index_img: https://janycode.github.io/img/posts/k8s技术完整操作指南/20250715161022.png
 tags:
 - Kubernetes
 - k8s
@@ -12,7 +12,7 @@ categories:
 - 07_Kubernetes
 ---
 
-![Kubernetes 介绍 - Session的专栏 - TNBLOG](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250715161022.png)
+![Kubernetes 介绍 - Session的专栏 - TNBLOG](https://janycode.github.io/img/posts/k8s技术完整操作指南/20250715161022.png)
 
 参考资料：https://kubernetes.io/zh-cn/
 

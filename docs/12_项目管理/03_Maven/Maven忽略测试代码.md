@@ -11,7 +11,7 @@ categories:
 
 
 
-![maven](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/maven.jpg)
+![maven](https://janycode.github.io/img/posts/Maven忽略测试代码/maven.jpg)
 
 
 

@@ -2,7 +2,7 @@
 order: 19
 title: SpringBoot+Prometheus打造高效监控系统
 date: 2024-05-27 14:53:26
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20241024154522.png
+index_img: https://janycode.github.io/img/posts/SpringBoot-Prometheus打造高效监控系统/20241024154522.png
 tags:
 - SpringBoot
 - Prometheus
@@ -11,7 +11,7 @@ categories:
 - 04_SpringBoot
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/SpringBoot-Prometheus打造高效监控系统/20200708160946.png)
 
 
 ## 引言
@@ -116,7 +116,7 @@ docker run -d --name prometheus -p 9090:9090 -v D:\developsoft\docker\DockerDesk
 
 3.浏览器访问 http://localhost:9090
 
-![image-20240927114025501](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240927114026.png)
+![image-20240927114025501](https://janycode.github.io/img/posts/SpringBoot-Prometheus打造高效监控系统/20240927114026.png)
 
 ### 3.4 配置 Prometheus
 
@@ -168,19 +168,19 @@ docker  run -d --name=grafana  -p 3000:3000  grafana/grafana
 
 默认用户名/密码：`admin/admin`
 
-![image-20240927114148857](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240927114150.png)
+![image-20240927114148857](https://janycode.github.io/img/posts/SpringBoot-Prometheus打造高效监控系统/20240927114150.png)
 
 ### 4.2 配置数据源
 
 在 Grafana 中配置 `Prometheus` 作为数据源，指向 `Prometheus Server` 的地址。
 
-![image-20240927115656388](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240927115657.png)
+![image-20240927115656388](https://janycode.github.io/img/posts/SpringBoot-Prometheus打造高效监控系统/20240927115657.png)
 
 ### 4.3 创建仪表板
 
 创建新的仪表板，并添加面板来展示关心的监控指标。
 
-![image-20240927115714291](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20240927115715.png)
+![image-20240927115714291](https://janycode.github.io/img/posts/SpringBoot-Prometheus打造高效监控系统/20240927115715.png)
 
 - 点击左侧边栏的图标，选择 “`Dashboard`”，创建一个新的仪表盘。
 - 在仪表盘中添加一个全新的面板。在这里，选择要显示的指标，决定可视化类型（图表、仪表、表格等），并自定义面板的外观。

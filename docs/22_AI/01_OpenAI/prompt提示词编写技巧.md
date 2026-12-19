@@ -12,7 +12,7 @@ categories:
   - 01_OpenAI
 ---
 
-![image-20230420144823328](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230420144824.png)
+![image-20230420144823328](https://janycode.github.io/img/posts/prompt提示词编写技巧/20230420144824.png)
 
 参考资料：
 
@@ -48,7 +48,7 @@ categories:
 
 NLP的发展可以概括为特征工程、结构工程和目标工程，当前进入prompt工程阶段。
 
-![image-20230719212519332](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230719212520.png)
+![image-20230719212519332](https://janycode.github.io/img/posts/prompt提示词编写技巧/20230719212520.png)
 
 在本地生活场景下，需要LLM承担不同的功能，问答场景答案更加有“本地味”，经过调试，可以在通用的LLM上使其具有一定的本地特色，当然也存在失效的情况，prompt输出结果稳定性也需要进一步探索。
 
@@ -197,7 +197,7 @@ Negative
 
 ## 三、构建方法&技巧
 
-![image-20230719212747748](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230719212748.png)
+![image-20230719212747748](https://janycode.github.io/img/posts/prompt提示词编写技巧/20230719212748.png)
 
 我们很难在初次尝试中就设计出最佳的提示，因此需要根据LLM的反馈进行分析，分析输出具体在哪里不符合期望，然后不断思考和优化提示。如果有条件的话，最好是利用批量的样本来改善提示，这样可以对你的优化结果有一个较为直观的体现。
 
@@ -215,7 +215,7 @@ Negative
 
 使用分隔符的意义在于避免用户输入的文本可能存在一些误导性的话语对应用功能造成干扰，下面是一个提示注入的例子：
 
-![image-20230719212829652](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230719212830.png)
+![image-20230719212829652](https://janycode.github.io/img/posts/prompt提示词编写技巧/20230719212830.png)
 
 分隔符是以下任意一个: 
 
@@ -633,7 +633,7 @@ When we won the game, we all started to farduddle in celebration.
 
 #### 思维连(CoT)提示
 
-![image-20230719213256365](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230719213257.png)
+![image-20230719213256365](https://janycode.github.io/img/posts/prompt提示词编写技巧/20230719213257.png)
 
 思想链 (CoT) 提示通过中间推理步骤启用复杂的推理能力。您可以将它与少量提示结合使用，以便在响应前需要推理的更复杂任务中获得更好的结果。
 
@@ -676,7 +676,7 @@ Adding all the odd numbers (15, 5, 13, 7, 1) gives 41. The answer is False.
 
 ##### **零次COT提示**
 
-![image-20230719213347185](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230719213348.png)
+![image-20230719213347185](https://janycode.github.io/img/posts/prompt提示词编写技巧/20230719213348.png)
 
 最近出现的一个想法是零样本 CoT，这基本上涉及在原始提示中添加“让我们一步一步地思考”。我们这里尝试一个简单的问题，看看模型的表现如何：
 
@@ -720,7 +720,7 @@ Finally, you ate 1 apple, so you would remain with 10 apples.
 
 #### PAL (Program-Aided Language Models)
 
-![image-20230719213428371](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230719213429.png)
+![image-20230719213428371](https://janycode.github.io/img/posts/prompt提示词编写技巧/20230719213429.png)
 
 Program-Aided Language Models(程序辅助语言模型)使用 LLM 阅读自然语言问题，并生成程序作为中间推理步骤的方法。(PAL) 与思维链提示的不同之处在于，它不是使用自由格式的文本来获得解决方案，而是将解决方案步骤变为编程代码运行，提高了结果的准确性。该方法的缺点是需要较长的提示样例，通常也是一些程序代码，这样才能让 LLM 也用代码回答。
 
@@ -777,7 +777,7 @@ f = """`{question}` 是 ['人物', '书籍', '电视剧', '电影', '城市', '�
 
 chatgpt测试结果如下:
 
-![image-20230719213519123](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230719213520.png)
+![image-20230719213519123](https://janycode.github.io/img/posts/prompt提示词编写技巧/20230719213520.png)
 
 体感上效果是没问题的，结果范式“【实体】是属于【类别】类别”，结果稳定可解析。
 
@@ -803,7 +803,7 @@ f = """英语:hello
 中文:"""
 ```
 
-![image-20230719213632643](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230719213633.png)
+![image-20230719213632643](https://janycode.github.io/img/posts/prompt提示词编写技巧/20230719213633.png)
 
 
 
@@ -1005,7 +1005,7 @@ LLM的应用能力主要有两种，任务规划能力和内容生成能力，�
 
 prompt质量的评测方法和维度较多，参考百度公开课，可以从以下三个维度来衡量。
 
-![image-20230719213754473](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230719213755.png)
+![image-20230719213754473](https://janycode.github.io/img/posts/prompt提示词编写技巧/20230719213755.png)
 
 ## 六、总结&展望
 

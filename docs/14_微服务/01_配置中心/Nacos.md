@@ -12,7 +12,7 @@ categories:
 
 
 
-![image-20200729130824878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200729130826.png)
+![image-20200729130824878](https://janycode.github.io/img/posts/Nacos/20200729130826.png)
 
 官网地址：https://nacos.io/zh-cn/index.html
 
@@ -49,7 +49,7 @@ Nacos : 一个更易于构建云原生应用的动态**服务发现**、**配置
 
 #### 1.2 Nacos注册中心原理
 
-![image-20230606222904014](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230606222906.png)
+![image-20230606222904014](https://janycode.github.io/img/posts/Nacos/20230606222906.png)
 
 
 
@@ -81,9 +81,9 @@ http://IP地址:8848/nacos/index.html
 默认密码: nacos
 ```
 
-![image-20200730142432405](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200730142434.png)
+![image-20200730142432405](https://janycode.github.io/img/posts/Nacos/20200730142434.png)
 
-![image-20200730135838516](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200730135840.png)
+![image-20200730135838516](https://janycode.github.io/img/posts/Nacos/20200730135840.png)
 
 
 
@@ -96,7 +96,7 @@ Nacos的第一个核心作用就是用来作为注册中心使用，可以实现
 默认账号: `nacos`
 默认密码: `nacos`
 
-![image-20200801094953021](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200801094955.png)
+![image-20200801094953021](https://janycode.github.io/img/posts/Nacos/20200801094955.png)
 
 <center>demo启了1个服务提供者，1个服务消费者，1个网关中心</center>
 
@@ -118,7 +118,7 @@ Nacos的第一个核心作用就是用来作为注册中心使用，可以实现
 
 2. nacos 配置管理中创建配置
 
-![image-20200801104714166](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200801104715.png)
+![image-20200801104714166](https://janycode.github.io/img/posts/Nacos/20200801104715.png)
 
 > 对应DataId要求：
 > `dataId` 的完整格式如下：
@@ -187,7 +187,7 @@ public class ServerConfig {
 
 访问测试：http://localhost:8081/api/config/version
 
-![image-20200801110135250](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200801110136.png)
+![image-20200801110135250](https://janycode.github.io/img/posts/Nacos/20200801110136.png)
 
 
 
@@ -266,7 +266,7 @@ public class UserServiceImpl implements UserService {
 
 > 测试时启动打印信息：
 >
-> ![image-20200814134654670](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200814134655.png)
+> ![image-20200814134654670](https://janycode.github.io/img/posts/Nacos/20200814134655.png)
 
 * 消费者使用配置文件 bootstrap.yml `优先比 application.yml 加载`
 
@@ -298,7 +298,7 @@ spring.redis.port=6379
 spring.redis.password=Redis密码
 ```
 
-![image-20200806170405473](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200806170406.png)
+![image-20200806170405473](https://janycode.github.io/img/posts/Nacos/20200806170406.png)
 
 
 
@@ -306,4 +306,4 @@ spring.redis.password=Redis密码
 
 基于 阿里云 服务器。
 
-![20200814191027-阿里云配置微服务多机分布方式](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200822131901.jpg)
+![20200814191027-阿里云配置微服务多机分布方式](https://janycode.github.io/img/posts/Nacos/20200822131901.jpg)

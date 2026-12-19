@@ -62,7 +62,7 @@ Java 和 Java 类型补全建议 + 26字母`异常强大`的补全提示：
 
 * **默认新建 JSP file 时消除 HTML 5 中废弃标签的警告**
 
-![image-20200528160244871](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200528160244871.png)
+![image-20200528160244871](https://janycode.github.io/img/posts/Eclipse常用设置/image-20200528160244871.png)
 
 模板如下：
 

@@ -9,7 +9,7 @@ categories:
 - 11_Dubbo
 ---
 
-![image-20200817090726235](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200817090727.png)
+![image-20200817090726235](https://janycode.github.io/img/posts/4H搞定Dubbo/20200817090727.png)
 
 官网地址：http://dubbo.apache.org/zh-cn/
 
@@ -41,7 +41,7 @@ Apache Dubbo |ˈdʌbəʊ| 是一款高性能、轻量级的开源Java RPC框架�
 
 Dubbo 架构：
 
-![image-20200817091247999](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200817091249.png)
+![image-20200817091247999](https://janycode.github.io/img/posts/4H搞定Dubbo/20200817091249.png)
 
 | 节点        | 角色说明                               |
 | ----------- | -------------------------------------- |
@@ -152,7 +152,7 @@ Dubbo 采用全 Spring 配置方式，透明化接入应用，对应用没有任
 
 架构模块图：（消费者、提供者）
 
-![image-20200821151655873](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200821151657.png)
+![image-20200821151655873](https://janycode.github.io/img/posts/4H搞定Dubbo/20200821151657.png)
 
 #### 2.1 消费者
 

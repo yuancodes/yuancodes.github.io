@@ -12,7 +12,7 @@ categories:
 
 ### 0. 环境准备
 #### 0.1 依赖包 + jQuery库
-![环境准备：依赖包](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144717.png)
+![环境准备：依赖包](https://janycode.github.io/img/posts/JS-用户CRUD-验证码/20230316144717.png)
 
 
 
@@ -798,7 +798,7 @@ UserServlet.java
     }
 ```
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316144733.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/JS-用户CRUD-验证码/20230316144733.png)
 
 
 

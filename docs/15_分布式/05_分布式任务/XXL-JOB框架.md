@@ -10,7 +10,7 @@ categories:
 - 05_分布式任务
 ---
 
-![image-20220305231538185](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305231539.png)
+![image-20220305231538185](https://janycode.github.io/img/posts/XXL-JOB框架/20220305231539.png)
 
 参考资料(XXL开源社区-官方中文文档)：https://www.xuxueli.com/xxl-job/
 
@@ -32,7 +32,7 @@ XXL-JOB是一个轻量级分布式任务调度平台，作者大众点评员工`
 需要统一管理和追踪各个服务节点任务调度的结果，需要记录保存任务属性信息等。
 显然传统的定时任务已经不满足现在的分布式架构，所以需要一个分布式任务调度平台，目前比较主流的是elasticjob和`xxl-job`(github上有15.7k个star，登记公司有348个，与SpringBoot有非常好的集成，更优的选择)。
 
-![image-20220305235804080](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305235805.png)
+![image-20220305235804080](https://janycode.github.io/img/posts/XXL-JOB框架/20220305235805.png)
 
 ### 2. 安装
 
@@ -44,11 +44,11 @@ git clone https://github.com/xuxueli/xxl-job.git
 
 #### 2.2 导入IDEA
 
-![image-20220305233127050](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305233128.png)
+![image-20220305233127050](https://janycode.github.io/img/posts/XXL-JOB框架/20220305233128.png)
 
 导入后，maven自动下载完依赖jar包后，就可以看到项目：
 
-![image-20220305233211119](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305233212.png)
+![image-20220305233211119](https://janycode.github.io/img/posts/XXL-JOB框架/20220305233212.png)
 
 #### 2.3 初始化数据库
 
@@ -66,7 +66,7 @@ use `xxl_job`;
 
 初始化完成后的结果：
 
-![image-20220305233649940](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305233650.png)
+![image-20220305233649940](https://janycode.github.io/img/posts/XXL-JOB框架/20220305233650.png)
 
 #### 2.4 配置文件
 
@@ -104,7 +104,7 @@ xxl.job.logretentiondays=10
 
 IDEA 的 springboot 启动 或 直接跑admin项目的main方法启动也行: 
 
-![image-20220305233916788](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305233917.png)
+![image-20220305233916788](https://janycode.github.io/img/posts/XXL-JOB框架/20220305233917.png)
 
 到这里就完成了，可以直接打开浏览器访问管理页面了。
 
@@ -116,15 +116,15 @@ IDEA 的 springboot 启动 或 直接跑admin项目的main方法启动也行:
 
 如果需要部署到服务器的话，需要打包成jar包，在IDEA利用Maven插件打包：
 
-![image-20220305234121511](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305234122.png)
+![image-20220305234121511](https://janycode.github.io/img/posts/XXL-JOB框架/20220305234122.png)
 
 然后在 xxl-job\xxl-job-admin\target 路径下，找到jar包。
 
-![image-20220305234145485](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305234146.png)
+![image-20220305234145485](https://janycode.github.io/img/posts/XXL-JOB框架/20220305234146.png)
 
 使用java -jar命令就可以启动：
 
-![image-20220305234223086](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305234224.png)
+![image-20220305234223086](https://janycode.github.io/img/posts/XXL-JOB框架/20220305234224.png)
 
 然后可以直接打开浏览器访问管理页面了。
 
@@ -132,7 +132,7 @@ IDEA 的 springboot 启动 或 直接跑admin项目的main方法启动也行:
 
 账号密码： `admin`/`123456`
 
-![image-20220305234339289](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305234340.png)
+![image-20220305234339289](https://janycode.github.io/img/posts/XXL-JOB框架/20220305234340.png)
 
 
 
@@ -338,31 +338,31 @@ public class DemoJobHandler extends IJobHandler {
 
 然后可以打开管理界面，找到执行器管理，添加执行器：
 
-![image-20220305235249913](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305235251.png)
+![image-20220305235249913](https://janycode.github.io/img/posts/XXL-JOB框架/20220305235251.png)
 
 接着任务管理，添加任务：
 
-![image-20220305235342431](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305235343.png)
+![image-20220305235342431](https://janycode.github.io/img/posts/XXL-JOB框架/20220305235343.png)
 
-![image-20220306000949414](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220306000950.png)
+![image-20220306000949414](https://janycode.github.io/img/posts/XXL-JOB框架/20220306000950.png)
 
-![image-20220305235408101](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305235409.png)
+![image-20220305235408101](https://janycode.github.io/img/posts/XXL-JOB框架/20220305235409.png)
 
 #### 3.4 测试
 
 最后可以到任务管理去测试一下，运行demoJobHandler：
 
-![image-20220305235501007](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305235501.png)
+![image-20220305235501007](https://janycode.github.io/img/posts/XXL-JOB框架/20220305235501.png)
 
-![image-20220305235542325](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305235553.png)
+![image-20220305235542325](https://janycode.github.io/img/posts/XXL-JOB框架/20220305235553.png)
 
 点击保存后，会立即执行。点击查看日志，可以看到任务执行的历史日志记录：
 
-![image-20220305235619602](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305235620.png)
+![image-20220305235619602](https://janycode.github.io/img/posts/XXL-JOB框架/20220305235620.png)
 
 打开刚刚执行的执行日志，我们可以看到，运行成功。
 
-![image-20220305235643126](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305235643.png)
+![image-20220305235643126](https://janycode.github.io/img/posts/XXL-JOB框架/20220305235643.png)
 
 
 
@@ -370,7 +370,7 @@ public class DemoJobHandler extends IJobHandler {
 
 #### 4.1 架构图
 
-![image-20220305235907756](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220305235909.png)
+![image-20220305235907756](https://janycode.github.io/img/posts/XXL-JOB框架/20220305235909.png)
 
 从架构图可以看出，分别有调度中心和执行器两大组成部分
 
@@ -381,7 +381,7 @@ public class DemoJobHandler extends IJobHandler {
 
 #### 4.2 工作原理
 
-![image-20220306000015474](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220306000016.png)
+![image-20220306000015474](https://janycode.github.io/img/posts/XXL-JOB框架/20220306000016.png)
 
 * 任务执行器根据配置的调度中心的地址，自动注册到调度中心。
 * 达到任务触发条件，调度中心下发任务。

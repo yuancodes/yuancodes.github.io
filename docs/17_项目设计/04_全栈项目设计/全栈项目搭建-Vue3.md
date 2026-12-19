@@ -32,7 +32,7 @@ categories:
 >
 > 一页效果：
 >
-> ![image-20260110185004510](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260110185006019.png)
+> ![image-20260110185004510](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260110185006019.png)
 
 ## 1. 前端架构搭建
 
@@ -247,7 +247,7 @@ Login.vue 完善。
 
 `particles` 粒子库官网：https://particles.js.org/
 
-![image-20260107183325381](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260107183326943.png)
+![image-20260107183325381](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260107183326943.png)
 
 
 
@@ -295,7 +295,7 @@ const particlesLoaded = async container => {
 
 ##### 效果
 
-![image-20260108120837033](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260108120838390.png)
+![image-20260108120837033](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260108120838390.png)
 
 
 
@@ -305,9 +305,9 @@ const particlesLoaded = async container => {
 
 跳转到 
 
-![image-20260107195418831](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260107195420149.png)
+![image-20260107195418831](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260107195420149.png)
 
-![image-20260107185216663](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260107185218276.png)
+![image-20260107185216663](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260107185218276.png)
 
 拷贝其配置内容，替换掉 src/util/tsparticlesConfig.js 即可。
 
@@ -448,7 +448,7 @@ src/
 
 ##### 效果
 
-![image-20260108120946052](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260108120947398.png)
+![image-20260108120946052](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260108120947398.png)
 
 ### 1.11 TopHeader 顶部栏
 
@@ -460,7 +460,7 @@ src/
 
 ##### 效果
 
-![image-20260108124401264](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260108124402480.png)
+![image-20260108124401264](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260108124402480.png)
 
 
 
@@ -475,7 +475,7 @@ src/
 
 更新 - 弹窗和Message提示；删除 - 气泡确认框和Message提示
 
-![image-20260108195741083](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260108195742346.png)
+![image-20260108195741083](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260108195742346.png)
 
 ### 1.13 RoleList 角色列表
 
@@ -488,9 +488,9 @@ src/
 
 ##### 效果
 
-![image-20260109115937617](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260109115938568.png)
+![image-20260109115937617](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260109115938568.png)
 
-![image-20260109115919677](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260109115920977.png)
+![image-20260109115919677](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260109115920977.png)
 
 
 
@@ -500,11 +500,11 @@ src/
 
 ##### 效果
 
-![image-20260109164432301](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260109164433965.png)
+![image-20260109164432301](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260109164433965.png)
 
-![image-20260109164443631](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260109164444922.png)
+![image-20260109164443631](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260109164444922.png)
 
-![image-20260109164507593](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260109164508936.png)
+![image-20260109164507593](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260109164508936.png)
 
 
 
@@ -520,13 +520,13 @@ src/
 
 点击地图任意位置
 
-![image-20260110185004510](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260110185006019.png)
+![image-20260110185004510](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260110185006019.png)
 
 【选择位置】
 
-![image-20260110185112776](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260110185114554.png)
+![image-20260110185112776](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260110185114554.png)
 
-![image-20260110185135686](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260110185136987.png)
+![image-20260110185135686](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260110185136987.png)
 
 
 
@@ -540,7 +540,7 @@ src/
 
 ##### 效果
 
-![image-20260110191547388](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260110191548586.png)
+![image-20260110191547388](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260110191548586.png)
 
 
 
@@ -565,7 +565,7 @@ src/
 
 ##### 效果
 
-![image-20260110191836696](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260110191837987.png)
+![image-20260110191836696](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260110191837987.png)
 
 ### 1.18 AddBook 预约实验室
 
@@ -577,7 +577,7 @@ src/
 
 ##### 效果
 
-![image-20260112135432847](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260112135434843.png)
+![image-20260112135432847](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260112135434843.png)
 
 
 
@@ -591,7 +591,7 @@ src/
 
 ##### 效果
 
-![image-20260112135941673](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260112135942934.png)
+![image-20260112135941673](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260112135942934.png)
 
 
 
@@ -603,7 +603,7 @@ src/
 
 ##### 效果
 
-![image-20260112140022578](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260112140023852.png)
+![image-20260112140022578](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260112140023852.png)
 
 
 
@@ -633,7 +633,7 @@ src/
 
 ##### 效果
 
-![image-20260112140629261](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260112140630670.png)
+![image-20260112140629261](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260112140630670.png)
 
 
 
@@ -653,9 +653,9 @@ src/
 
 ##### 效果
 
-![image-20260112203245383](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260112203246644.png)
+![image-20260112203245383](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260112203246644.png)
 
-![image-20260112203257298](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260112203258497.png)
+![image-20260112203257298](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260112203258497.png)
 
 
 
@@ -680,13 +680,13 @@ jdk17 兼容 springboot2 和 springboot3，且确保 maven 的 settings.xml 中�
 
 IDEA - 新建项目
 
-![image-20260108131822624](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260108131824648.png)
+![image-20260108131822624](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260108131824648.png)
 
-![image-20260108132101356](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260108132102464.png)
+![image-20260108132101356](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260108132102464.png)
 
 注意 maven 仓库路径的设置：
 
-![image-20260112200958095](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260112200959199.png)
+![image-20260112200958095](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260112200959199.png)
 
 配置文件 application.yml (将 .properties 修改为 .yml 配置文件) - 配置服务启动端口和本地数据库
 
@@ -1202,7 +1202,7 @@ router.afterEach(() => {
 
 以 UserList.vue 用户列表为例，效果：
 
-![image-20260116110902351](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116110903744.png)
+![image-20260116110902351](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260116110903744.png)
 
 #### 前端列表
 
@@ -1314,7 +1314,7 @@ public PageInfo<User> getUserListPage(User user,
 
 Apifox 请求验证：
 
-![image-20260116111329801](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116111331058.png)
+![image-20260116111329801](https://janycode.github.io/img/posts/全栈项目搭建-Vue3/20260116111331058.png)
 
 
 

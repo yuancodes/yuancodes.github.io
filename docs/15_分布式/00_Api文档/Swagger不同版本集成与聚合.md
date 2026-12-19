@@ -10,7 +10,7 @@ categories:
 - 00_Api文档
 ---
 
-![image-20220406214732607](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220406214742.png)
+![image-20220406214732607](https://janycode.github.io/img/posts/Swagger不同版本集成与聚合/20220406214742.png)
 
 参考资料(Swagger)：https://swagger.io/
 
@@ -22,7 +22,7 @@ categories:
 
 #### 1.1 访问效果
 
-![image-20220406220100019](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220406220101.png)
+![image-20220406220100019](https://janycode.github.io/img/posts/Swagger不同版本集成与聚合/20220406220101.png)
 
 #### 1.2 依赖
 
@@ -163,7 +163,7 @@ public class TestController {
 
 #### 2.1 访问效果
 
-![image-20220406220524190](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220406220525.png)
+![image-20220406220524190](https://janycode.github.io/img/posts/Swagger不同版本集成与聚合/20220406220525.png)
 
 #### 2.2 依赖
 
@@ -306,7 +306,7 @@ public class TestController {
 
 #### 3.1  访问效果
 
-![image-20220406220948735](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220406220949.png)
+![image-20220406220948735](https://janycode.github.io/img/posts/Swagger不同版本集成与聚合/20220406220949.png)
 
 #### 3.2 依赖
 
@@ -353,7 +353,7 @@ pom.xml
 
 #### 4.1 访问效果
 
-![image-20220406222024224](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220406222025.png)
+![image-20220406222024224](https://janycode.github.io/img/posts/Swagger不同版本集成与聚合/20220406222025.png)
 
 以最新的 Knife4j 为例，使 swagger 可配置开关。
 

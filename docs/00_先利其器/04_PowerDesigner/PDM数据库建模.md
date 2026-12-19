@@ -13,7 +13,7 @@ categories:
 
 
 
-![image-20200806203223621](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200806203224.png)
+![image-20200806203223621](https://janycode.github.io/img/posts/PDM数据库建模/20200806203224.png)
 
 
 
@@ -43,18 +43,18 @@ Sybase公司的软件，几乎包括了数据库模型设计的全过程，利�
 
 
 #### 2.2 E-R 实体-联系图
-![image-20230316134346825](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134347.png)
+![image-20230316134346825](https://janycode.github.io/img/posts/PDM数据库建模/20230316134347.png)
 **① 一对一**
 如 1个公司 对应 1个地址。
-![image-20230316134406324](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134407.png)
+![image-20230316134406324](https://janycode.github.io/img/posts/PDM数据库建模/20230316134407.png)
 
 **① 一对多**
 如 1个校长 对应 多个学生。
-![image-20230316134421548](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134422.png)
+![image-20230316134421548](https://janycode.github.io/img/posts/PDM数据库建模/20230316134422.png)
 
 **① 多对多**
 如 多个学生 对应 多个课程。
-![image-20230316134432928](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134433.png)
+![image-20230316134432928](https://janycode.github.io/img/posts/PDM数据库建模/20230316134433.png)
 
 
 ### 3. 物理数据模型 - 常用
@@ -69,15 +69,15 @@ Sybase公司的软件，几乎包括了数据库模型设计的全过程，利�
 #### 3.2 E-R 实体-联系图
 **① 一对一**
 如 1个公司 对应 1个地址。
-![image-20230316134448118](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134448.png)
+![image-20230316134448118](https://janycode.github.io/img/posts/PDM数据库建模/20230316134448.png)
 
 **① 一对多**
 如 1个校长 对应 多个学生。
-![image-20230316134500831](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134501.png)
+![image-20230316134500831](https://janycode.github.io/img/posts/PDM数据库建模/20230316134501.png)
 
 **① 多对多**
 如 多个学生 对应 多个课程。
-![image-20230316134515752](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134516.png)
+![image-20230316134515752](https://janycode.github.io/img/posts/PDM数据库建模/20230316134516.png)
 
 #### 3.3 常用操作设置
 
@@ -89,17 +89,17 @@ Sybase公司的软件，几乎包括了数据库模型设计的全过程，利�
     COLLATE = %s : list = utf8_bin | utf8_general_ci | utf8mb4 | utf8mb4_general_ci | gbk_bin | gbk_chinese_ci, default = utf8mb4_general_ci
     ```
 
-![image-20200819155843081](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200819155847.png)
+![image-20200819155843081](https://janycode.github.io/img/posts/PDM数据库建模/20200819155847.png)
 
-![image-20200819160614098](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200819160615.png)
+![image-20200819160614098](https://janycode.github.io/img/posts/PDM数据库建模/20200819160615.png)
 
 * unique 非空字段设置：
 
-![image-20200806203616144](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200806203617.png)
+![image-20200806203616144](https://janycode.github.io/img/posts/PDM数据库建模/20200806203617.png)
 
 * 主键自增、默认值、注释信息
 
-![image-20200806203933345](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200806203934.png)
+![image-20200806203933345](https://janycode.github.io/img/posts/PDM数据库建模/20200806203934.png)
 
 
 
@@ -135,23 +135,23 @@ Sybase公司的软件，几乎包括了数据库模型设计的全过程，利�
 如SQLyog中：
 
 第一步：创建一个数据库，取个数据库名
-![image-20230316134541975](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134542.png)
+![image-20230316134541975](https://janycode.github.io/img/posts/PDM数据库建模/20230316134542.png)
 第二步：右键数据库名 >> 导入 >> 执行SQL脚本... >> 选择SQL脚本文件的目录 >> [执行]，即可生成数据库中的表。
-![image-20230316134603148](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316134604.png)
+![image-20230316134603148](https://janycode.github.io/img/posts/PDM数据库建模/20230316134604.png)
 
 
 
 ### 6. 生成测试数据-假数据
 
-![2020-8-10-生成测试数据](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200810145421.png)
+![2020-8-10-生成测试数据](https://janycode.github.io/img/posts/PDM数据库建模/20200810145421.png)
 
 
 
 ### 7. pdm2excel 导出
 
-![image-20210418171352731](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210418171354.png)
+![image-20210418171352731](https://janycode.github.io/img/posts/PDM数据库建模/20210418171354.png)
 
-![image-20210418171836014](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210418171837.png)
+![image-20210418171836014](https://janycode.github.io/img/posts/PDM数据库建模/20210418171837.png)
 
 ```vbscript
 '******************************************************************************
@@ -326,7 +326,7 @@ End Sub
 
 将sql中的中文注释COMMENT字段复制给Name。
 
-![image-20210418171352731](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210418171354.png)
+![image-20210418171352731](https://janycode.github.io/img/posts/PDM数据库建模/20210418171354.png)
 
 ```vbscript
 Option   Explicit 

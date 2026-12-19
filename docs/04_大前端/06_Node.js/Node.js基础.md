@@ -11,7 +11,7 @@ categories:
 - 06_Node.js
 ---
 
-![image-20260113102144733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113102145988.png)
+![image-20260113102144733](https://janycode.github.io/img/posts/Node.js基础/20260113102145988.png)
 
 参考：
 
@@ -47,7 +47,7 @@ Nodejs是基于V8引擎，V8是Google发布的开源JavaScript引擎，本身就
 
 #### 工作机制
 
-![image-20260113113609626](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113113613154.png)
+![image-20260113113609626](https://janycode.github.io/img/posts/Node.js基础/20260113113613154.png)
 
 ### 1.2 安装&插件
 
@@ -114,11 +114,11 @@ test function
 
 为什么需要模块化开发？
 
-![image-20260113112237766](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113112239476.png)
+![image-20260113112237766](https://janycode.github.io/img/posts/Node.js基础/20260113112239476.png)
 
 commonJS（模块化）规范：
 
-![image-20260113113657167](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113113659343.png)
+![image-20260113113657167](https://janycode.github.io/img/posts/Node.js基础/20260113113659343.png)
 
 #### 模块化规范写法
 
@@ -1193,7 +1193,7 @@ http.createServer((req, res) => {
 })
 ```
 
-![image-20260113192631287](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113192632820.png)
+![image-20260113192631287](https://janycode.github.io/img/posts/Node.js基础/20260113192632820.png)
 
 
 

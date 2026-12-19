@@ -998,7 +998,7 @@ $("p").css({"background-color":"yellow","font-size":"200%"});
 
 |                             尺寸                             |
 | :----------------------------------------------------------: |
-| ![2020-6-9-jQuery尺寸](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/2020-6-9-jQuery尺寸.gif) |
+| ![2020-6-9-jQuery尺寸](https://janycode.github.io/img/posts/JS-jQuery-基础/2020-6-9-jQuery尺寸.gif) |
 
 
 

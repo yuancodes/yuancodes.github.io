@@ -85,7 +85,7 @@ root     21711     1  1 14:47 pts/3    00:02:10 java -jar mrf-center.jar
 
 得到进程ID为21711，第二步找出该进程内最耗费CPU的线程，可以使用ps -Lfp pid或者ps -mp pid -o THREAD, tid, time或者top -Hp pid，我这里用第三个，输出如下：
 
-![image-20220206000913264](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220206000914.png)
+![image-20220206000913264](https://janycode.github.io/img/posts/jstack-jmap-jstat/20220206000914.png)
 
 TIME列就是各个Java线程耗费的CPU时间，CPU时间最长的是线程ID为21742的线程，用
 
@@ -307,7 +307,7 @@ jmap -permstat pid
 
 打印进程的类加载器和类加载器加载的持久代对象信息，输出：类加载器名称、对象是否存活（不可靠）、对象地址、父类加载器、已加载的类大小等信息，如下图：
 
-![image-20220206001149161](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220206001150.png)
+![image-20220206001149161](https://janycode.github.io/img/posts/jstack-jmap-jstat/20220206001150.png)
 
    使用jmap -heap pid查看进程堆内存使用情况，包括使用的GC算法、堆配置参数和各代中堆内存使用情况。比如下面的例子：
 
@@ -457,7 +457,7 @@ Server is ready.
 
  然后就可以在浏览器中输入主机地址:9998查看了：
 
-![image-20220206001326784](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220206001327.png)
+![image-20220206001326784](https://janycode.github.io/img/posts/jstack-jmap-jstat/20220206001327.png)
 
 上面红线框出来的部分大家可以自己去摸索下，最后一项支持OQL（对象查询语言）。
 
@@ -485,7 +485,7 @@ jmap -dump:format=b,file=/var/logs/heap.hprof 1234
 **2. 查看整个JVM内存状态**
 
 　　jmap -heap [pid]
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250324094633.png)
+![img](https://janycode.github.io/img/posts/jstack-jmap-jstat/20250324094633.png)
 
 **3. 查看JVM堆中对象详细占用情况**
 　　jmap -histo [pid]
@@ -524,7 +524,7 @@ root@ubuntu:/# jstat -gc 21711 250 4
 
 要明白上面各列的意义，先看JVM堆内存布局：
 
-![image-20220206001433198](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220206001434.png)
+![image-20220206001433198](https://janycode.github.io/img/posts/jstack-jmap-jstat/20220206001434.png)
 
 可以看出：
 

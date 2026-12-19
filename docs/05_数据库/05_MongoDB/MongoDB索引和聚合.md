@@ -2,7 +2,7 @@
 order: 3
 title: MongoDB索引和聚合
 date: 2022-08-14 10:08:56
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813214425.png
+index_img: https://janycode.github.io/img/posts/MongoDB索引和聚合/20220813214425.png
 tags:
 - 数据库
 - NoSQL
@@ -12,7 +12,7 @@ categories:
 - 05_MongoDB
 ---
 
-![image-20220813214346098](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813214347.png)
+![image-20220813214346098](https://janycode.github.io/img/posts/MongoDB索引和聚合/20220813214347.png)
 
 
 
@@ -24,7 +24,7 @@ categories:
 
 - 图例理解
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212023549.png)
+![img](https://janycode.github.io/img/posts/MongoDB索引和聚合/20260116212023549.png)
 
 - 准备数据
 
@@ -355,7 +355,7 @@ db.artwork.aggregate( [
 
 > 聚合操作使用的比较频繁，在实际的工作中可以参考[官方文档 - Aggregation Pipeline Stages  (opens new window)](https://docs.mongodb.com/v3.6/reference/operator/aggregation-pipeline/)。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212100037.png)
+![img](https://janycode.github.io/img/posts/MongoDB索引和聚合/20260116212100037.png)
 
 ### Aggregation Options参数
 
@@ -441,7 +441,7 @@ db.artwork.aggregate( [
 
 - 图例理解
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212112247.png)
+![img](https://janycode.github.io/img/posts/MongoDB索引和聚合/20260116212112247.png)
 
 ### 官网给了个例子
 
@@ -559,7 +559,7 @@ var finalizeFunction2 = function (key, reducedVal) {
 
 以对users中score进行索引时查询的效果
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212127821.png)
+![img](https://janycode.github.io/img/posts/MongoDB索引和聚合/20260116212127821.png)
 
 ### 索引的类型
 
@@ -567,15 +567,15 @@ var finalizeFunction2 = function (key, reducedVal) {
 
 - 单一索引
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212138962.png)
+![img](https://janycode.github.io/img/posts/MongoDB索引和聚合/20260116212138962.png)
 
 - 复合索引
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212145914.png)
+![img](https://janycode.github.io/img/posts/MongoDB索引和聚合/20260116212145914.png)
 
 - 多键索引
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260116212156225.png)
+![img](https://janycode.github.io/img/posts/MongoDB索引和聚合/20260116212156225.png)
 
 ### 对索引的操作
 

@@ -9,7 +9,7 @@ categories:
 - 04_Docker
 ---
 
-![image-20200819081758968](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200819081800.png)
+![image-20200819081758968](https://janycode.github.io/img/posts/Docker-禅道-敏捷开发/20200819081800.png)
 
 参考官网教程：https://www.zentao.net/book/zentaopmshelp/405.html
 
@@ -26,4 +26,4 @@ http://云服务器ip:9090
 #根据提示配置，然后创建组织中的成员&帐密&部门，创建项目，项目中创建任务，指派任务
 ```
 
-![image-20200819002428127](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200819002430.png)
+![image-20200819002428127](https://janycode.github.io/img/posts/Docker-禅道-敏捷开发/20200819002430.png)

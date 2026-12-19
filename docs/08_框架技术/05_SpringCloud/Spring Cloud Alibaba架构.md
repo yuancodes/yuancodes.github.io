@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20200729130824878](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200729130826.png)
+![image-20200729130824878](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20200729130826.png)
 
 官网地址：https://spring.io/projects/spring-cloud-alibaba
 
@@ -36,9 +36,9 @@ SOA（Service-Oriented Architecture）-面向服务的体系架构
 **定义**：围绕业务领域组件来创建应用，这些应用可独立地进行开发、管理和迭代。在分散的组件中使用云架构和平台式部署、管理和服务功能，使产品交付变得更加简单。
 **本质**：用一些功能比较明确、业务比较精练的服务去解决更大、更实际的问题。  
 
-![image-20200730094937910](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200730094939.png)
+![image-20200730094937910](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20200730094939.png)
 
-![image-20200730201054656](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200730201055.png)
+![image-20200730201054656](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20200730201055.png)
 
 微服务的应用场景：
 ◆ 大型复杂的系统 例如大型电商系统
@@ -111,29 +111,29 @@ SOA（Service-Oriented Architecture）-面向服务的体系架构
 
 ### 1、搭建父工程
 
-![image-20260406191928466](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406191929749.png)
+![image-20260406191928466](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20260406191929749.png)
 
 我们给项目起个名字就叫做’mdx-shop’ 迷迭香的商店
 
-![image-20260406191945070](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406191946072.png)
+![image-20260406191945070](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20260406191946072.png)
 
 接下来配置下maven
 
-![image-20260406192001056](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406192002275.png)
+![image-20260406192001056](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20260406192002275.png)
 
 删除掉src目录（父目录不需要）
 
-![image-20260406192036613](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406192038042.png)
+![image-20260406192036613](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20260406192038042.png)
 
 ### 2、引入依赖
 
 先看下springcloud和springcloud alibaba 和各个组件之间的版本对应关系
 
-![image-20260406192106545](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406192107762.png)
+![image-20260406192106545](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20260406192107762.png)
 
-![image-20260406192132585](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406192134552.png)
+![image-20260406192132585](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20260406192134552.png)
 
-![image-20260406192149225](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406192150161.png)
+![image-20260406192149225](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20260406192150161.png)
 
 引入springboot springcloud spingcloud alibaba 依赖，如下
 
@@ -209,7 +209,7 @@ springcloud alibaba – 2021.0.1.0
 
 我们模拟创建一个用户模块
 
-![image-20260406192207108](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406192208281.png)
+![image-20260406192207108](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20260406192208281.png)
 
-![image-20260406192238558](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260406192239982.png)
+![image-20260406192238558](https://janycode.github.io/img/posts/Spring-Cloud-Alibaba架构/20260406192239982.png)
 

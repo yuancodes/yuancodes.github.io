@@ -838,28 +838,28 @@ public static void main(String[] args) {
     * 为 终结方法
       * 给流中每一个元素执行一个动作
       * 动作是什么，由Consumer接口决定
-    * ![image-20200530140740562](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530140740562.png)
+    * ![image-20200530140740562](https://janycode.github.io/img/posts/Java8新特性/image-20200530140740562.png)
   * **过滤处理**：Stream\<T> `filter`(Predicate<? super T> predicate)
     * 为 延迟方法
       * 返回一个能够匹配Predicate接口条件的流
-    * ![image-20200530140902514](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530140902514.png)
-    * ![image-20200530140912045](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530140912045.png)
+    * ![image-20200530140902514](https://janycode.github.io/img/posts/Java8新特性/image-20200530140902514.png)
+    * ![image-20200530140912045](https://janycode.github.io/img/posts/Java8新特性/image-20200530140912045.png)
   * **统计个数**：long `count`()
     * 为 终结方法
       * 返回流中的元素数量
-    * ![image-20200530140925328](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530140925328.png)
+    * ![image-20200530140925328](https://janycode.github.io/img/posts/Java8新特性/image-20200530140925328.png)
   * **取前几个**：Stream\<T> `limit`(long maxSize)
     * 为 延迟方法
       * 获取流中前maxSize个元素
-    * ![image-20200530140940622](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530140940622.png)
+    * ![image-20200530140940622](https://janycode.github.io/img/posts/Java8新特性/image-20200530140940622.png)
   * **跳过几个**：Stream\<T> `skip`(long n)
     * 为 延迟方法
       * 获取跳过n个元素之后的元素
-    * ![image-20200530141117593](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530141117593.png)
+    * ![image-20200530141117593](https://janycode.github.io/img/posts/Java8新特性/image-20200530141117593.png)
   * **将流组合**：Stream\<T> `concat`(Stream<? extends T> a, Stream<? extends T> b)
     * 为 延迟方法
       * 将两个流合并成一个新的流
-    * ![image-20200530141132051](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530141132051.png)
+    * ![image-20200530141132051](https://janycode.github.io/img/posts/Java8新特性/image-20200530141132051.png)
 
 
 
@@ -905,7 +905,7 @@ public static void main(String[] args) {
 }
 ```
 
-* ![image-20200530141404404](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200530141404404.png)
+* ![image-20200530141404404](https://janycode.github.io/img/posts/Java8新特性/image-20200530141404404.png)
 * 注意事项
   * 当一个Stream调用终结方法后，Stream处于关闭状态，就不能再去调用Stream类的方法了。
 

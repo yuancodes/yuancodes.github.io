@@ -10,7 +10,7 @@ categories:
 - 04_Redis
 ---
 
-![image-20200815230439632](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815230440.png)
+![image-20200815230439632](https://janycode.github.io/img/posts/Redis-环境搭建/20200815230440.png)
 
 官网教程：https://www.redis.net.cn/tutorial/3501.html
 
@@ -69,7 +69,7 @@ Redis 是一个 `key-value` 存储系统，和 Memcached 类似，它支持存�
     [root@localhost redis-5.0.4]# `cd bin`
     [root@localhost bin]# `./redis-server`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200706195758.png)
+![img](https://janycode.github.io/img/posts/Redis-环境搭建/20200706195758.png)
 
 
 
@@ -95,7 +95,7 @@ Redis 是一个 `key-value` 存储系统，和 Memcached 类似，它支持存�
 
 * 将 redis.conf 文件中的 daemonize 的值从 no 修改成 yes 表示后台启动。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200706195846.png)
+![img](https://janycode.github.io/img/posts/Redis-环境搭建/20200706195846.png)
 
 * 启动 redis 服务端（后台启动）
     [root@localhost bin]# `./redis-server redis.conf`
@@ -133,7 +133,7 @@ redis-benchmark官方自带的性能测试工具：
 
 [root@localhost bin]# `./redis-benchmark -h 127.0.0.1 -p 6379 -c 100 -n 100000`
 
-![image-20200706200141575](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200706200142.png)
+![image-20200706200141575](https://janycode.github.io/img/posts/Redis-环境搭建/20200706200142.png)
 
 
 
@@ -141,13 +141,13 @@ redis-benchmark官方自带的性能测试工具：
 
 Redis 中默认有 16 个库，可以在不同的库中存储数据，默认使用 0 号库存储数据，使用 select 0-15 可以选择不同的库。 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707201304.png)
+![img](https://janycode.github.io/img/posts/Redis-环境搭建/20200707201304.png)
 
  
 
 安装之后，输入IP地址登录即可看到如下界面：（连接前需要`注释掉 bind 127.0.0.1`）
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707201322.png)
+![img](https://janycode.github.io/img/posts/Redis-环境搭建/20200707201322.png)
 
 
 

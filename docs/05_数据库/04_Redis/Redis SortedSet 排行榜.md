@@ -10,7 +10,7 @@ categories:
 - 04_Redis
 ---
 
-![image-20200815230439632](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815230440.png)
+![image-20200815230439632](https://janycode.github.io/img/posts/Redis-SortedSet-排行榜/20200815230440.png)
 
 官网教程：https://www.redis.net.cn/tutorial/3505.html
 
@@ -24,7 +24,7 @@ categories:
 >
 > 现有 Api 消费者服务、CarServer 提供者服务、Cache Redis缓存服务
 
-![image-20200815141958249](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815141959.png)
+![image-20200815141958249](https://janycode.github.io/img/posts/Redis-SortedSet-排行榜/20200815141959.png)
 
 ### 1. 基本逻辑
 

@@ -11,13 +11,13 @@ categories:
 - 02_CSS
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/移动端rem布局/20251128131801.png)
 
 ## 1. rem等比例缩放
 
 背景：设备缩放比 `window.devicePixelRatio` ，比如拿到设计稿是750px，设备缩放比是2.0，那么设备像素设置就应该为 375px。
 
-![image-20251224101127737](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251224113548168.png)
+![image-20251224101127737](https://janycode.github.io/img/posts/移动端rem布局/20251224113548168.png)
 
 
 
@@ -69,7 +69,7 @@ categories:
 
 效果：
 
-![image-20251203091529608](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251203091532.png)
+![image-20251203091529608](https://janycode.github.io/img/posts/移动端rem布局/20251203091532.png)
 
 
 
@@ -159,19 +159,19 @@ PS：JS需要加载，需要手动刷新页面。
 
 方式②
 
-![image-20251203094917082](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251203094918.png)
+![image-20251203094917082](https://janycode.github.io/img/posts/移动端rem布局/20251203094918.png)
 
 方式③
 
 * 按 F1 搜索 cssrem，回车，则会把页面中的所有尺寸进行计算转换为 rem 单位。
 
-![image-20251203095109918](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251203095111.png)
+![image-20251203095109918](https://janycode.github.io/img/posts/移动端rem布局/20251203095111.png)
 
 
 
 ## 案例：足球圈首页rem改造
 
-![image-20251203100446836](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251203100447.png)
+![image-20251203100446836](https://janycode.github.io/img/posts/移动端rem布局/20251203100447.png)
 
 此处基准值修改为 20px了，留意！`默认值是 16px`
 
@@ -528,7 +528,7 @@ html{
 
 效果：
 
-![image-20251203103806938](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251203103807.png)
+![image-20251203103806938](https://janycode.github.io/img/posts/移动端rem布局/20251203103807.png)
 
 
 

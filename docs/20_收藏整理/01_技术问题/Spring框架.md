@@ -408,4 +408,4 @@ WebApplicationContext 继承了ApplicationContext 并增加了一些WEB应用必
 
 ⑧拦截器是spring容器的，是spring支持的。
 
-![image-20200722090735621](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200722090737.png)
+![image-20200722090735621](https://janycode.github.io/img/posts/Spring框架/20200722090737.png)

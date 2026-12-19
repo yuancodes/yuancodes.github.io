@@ -113,4 +113,4 @@ public class TestPathServlet extends HttpServlet {
 }
 ```
 输出截图：
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142859.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/request路径区分/20230316142859.png)

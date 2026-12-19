@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20200721101643278](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721101644.png)
+![image-20200721101643278](https://janycode.github.io/img/posts/RabbitMQ-消息队列/20200721101644.png)
 
 
 
@@ -36,7 +36,7 @@ MQ框架流行的有 RabbitMq、ActiveMq、ZeroMq、kafka，以及阿里开源�
     RabbitMQ 是部署最广泛的开源消息代理，是`最受欢迎的开源消息代理之一`，支持多种消息传递协议，满足大规模，高可用性的要求。
     底层实现语言：`Erlang`
 
-![image-20200721104639117](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721104640.png)
+![image-20200721104639117](https://janycode.github.io/img/posts/RabbitMQ-消息队列/20200721104640.png)
 
 * RabbitMQ 作用
     * 异步消息通信
@@ -152,7 +152,7 @@ public class ProducerSend {
 
 * 运行测试
 
-![image-20200721110659988](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721110701.png)
+![image-20200721110659988](https://janycode.github.io/img/posts/RabbitMQ-消息队列/20200721110701.png)
 
 * 消息消费
 
@@ -189,7 +189,7 @@ public class MsgConsumer {
 
 * 运行测试
 
-![image-20200721110925371](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721110926.png)
+![image-20200721110925371](https://janycode.github.io/img/posts/RabbitMQ-消息队列/20200721110926.png)
 
 ### 4. SpringBoot 集成
 

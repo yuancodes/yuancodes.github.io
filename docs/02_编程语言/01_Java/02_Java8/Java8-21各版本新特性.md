@@ -15,7 +15,7 @@ categories:
 
 ## Java 8 ★★★★★
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408170816.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408170816.png)
 
 > JEP 126：Lambda 表达式：Java 8 新特性—Lambda 表达式
 >
@@ -45,7 +45,7 @@ categories:
 
 ## Java 9
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408170837.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408170837.png)
 
 > JEP 261: 模块系统：Java 9 新特性—模块化
 >
@@ -79,7 +79,7 @@ categories:
 
 ## Java 10
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408170903.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408170903.png)
 
 > JEP 286：局部变量类型推断：Java 10 新特性—局部变量类型推断
 >
@@ -107,7 +107,7 @@ categories:
 
 ## Java 11 ★★★
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408170914.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408170914.png)
 
 > JEP 181: 基于嵌套的访问控制
 >
@@ -135,7 +135,7 @@ categories:
 
 ## Java 12
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408170924.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408170924.png)
 
 > JEP 189：Shenandoah 垃圾收集器（预览特性）
 >
@@ -161,7 +161,7 @@ categories:
 
 ## Java 13
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408170934.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408170934.png)
 
 > JEP 354：增强 Switch 表达式（第二次预览）：Java 13 新特性—增强 Switch 表达式
 >
@@ -175,7 +175,7 @@ categories:
 
 ## Java 14
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408170943.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408170943.png)
 
 > JEP 361： 表达式（正式特性）
 >
@@ -207,7 +207,7 @@ categories:
 
 ## Java 15
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408170951.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408170951.png)
 
 > JEP 339：Edwards-Curve 数字签名算法 (EdDSA)
 >
@@ -239,7 +239,7 @@ categories:
 
 ## Java 16
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408170959.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408170959.png)
 
 > JEP 338：向量 API（孵化器）
 >
@@ -277,7 +277,7 @@ categories:
 
 ## Java 17 ★★★★
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408171008.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408171008.png)
 
 > JEP 356：增强型伪随机数生成器：Java 17 新特性—增强型伪随机数生成器
 >
@@ -303,7 +303,7 @@ categories:
 
 ## Java 18
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408171016.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408171016.png)
 
 > JEP 400：默认UTF-8编码
 >
@@ -325,7 +325,7 @@ categories:
 
 ## Java 19
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408171024.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408171024.png)
 
 > JEP 405：Record模式（预览）：Java 19 新特性—Record模式
 >
@@ -343,7 +343,7 @@ categories:
 
 ## Java 20
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408171032.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408171032.png)
 
 > JEP 429：作用域值（第一次孵化）
 >
@@ -361,7 +361,7 @@ categories:
 
 ## Java 21 ★★★
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250408171041.png)
+![img](https://janycode.github.io/img/posts/Java8-21各版本新特性/20250408171041.png)
 
 > JEP 430：字符串模板 （预览）：Java 21 新特性—字符串模板
 >

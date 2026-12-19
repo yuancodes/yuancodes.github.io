@@ -10,7 +10,7 @@ categories:
 - 11_缓存服务
 ---
 
-![image-20200815230439632](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815230440.png)
+![image-20200815230439632](https://janycode.github.io/img/posts/Spring-Data-Redis-Redisson/20200815230440.png)
 
 官网地址：https://spring.io/projects/spring-data-redis
 

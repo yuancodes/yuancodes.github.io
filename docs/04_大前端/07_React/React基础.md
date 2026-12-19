@@ -9,7 +9,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React基础/20260128100650181.png)
 
 参考：
 
@@ -77,7 +77,7 @@ React不是一个完整的MVC框架，最多可以认为是MVC中的V（View）�
 
 dom 操作非常消耗性能，但是虚拟 dom 可以大大提高性能（对比不同 diff，打补丁 patch 方式，最小化更新 DOM）。
 
-![image-20260120164044644](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260120164045784.png)
+![image-20260120164044644](https://janycode.github.io/img/posts/React基础/20260120164045784.png)
 
 
 

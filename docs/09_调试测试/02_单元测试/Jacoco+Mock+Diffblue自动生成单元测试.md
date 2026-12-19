@@ -10,7 +10,7 @@ categories:
 - 02_单元测试
 ---
 
-![image-20230203143612061](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230203143613.png)
+![image-20230203143612061](https://janycode.github.io/img/posts/Jacoco-Mock-Diffblue自动生成单元测试/20230203143613.png)
 
 参考资料:
 
@@ -111,11 +111,11 @@ jacoco插件配置：
 
 插件名称：diffblue cover
 
-![image-20230203154714014](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230203154715.png)
+![image-20230203154714014](https://janycode.github.io/img/posts/Jacoco-Mock-Diffblue自动生成单元测试/20230203154715.png)
 
 重启 idea 后，插件激活选择 Community 免费激活即可
 
-![image-20230203154741001](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230203154742.png)
+![image-20230203154741001](https://janycode.github.io/img/posts/Jacoco-Mock-Diffblue自动生成单元测试/20230203154742.png)
 
 
 
@@ -139,15 +139,15 @@ jacoco插件配置：
 
 生成单元测试：
 
-![image-20230203154947255](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230203154948.png)
+![image-20230203154947255](https://janycode.github.io/img/posts/Jacoco-Mock-Diffblue自动生成单元测试/20230203154948.png)
 
 单元测试验证：
 
-![image-20230203155022755](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230203155023.png)
+![image-20230203155022755](https://janycode.github.io/img/posts/Jacoco-Mock-Diffblue自动生成单元测试/20230203155023.png)
 
 单元测试覆盖率报告目录：
 
-![image-20230203155153100](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230203155153.png)
+![image-20230203155153100](https://janycode.github.io/img/posts/Jacoco-Mock-Diffblue自动生成单元测试/20230203155153.png)
 
 点击查看index.html 即可查看单元测试覆盖率报告。
 

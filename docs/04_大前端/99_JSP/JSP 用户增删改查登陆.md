@@ -12,13 +12,13 @@ categories:
 ### 1.0 核心流程
 
 **主界面**：
-![JSP+MVC+三层架构设计](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142946.png)
+![JSP+MVC+三层架构设计](https://janycode.github.io/img/posts/JSP-用户增删改查登陆/20230316142946.png)
 
 **核心功能**：
 JSP + MVC + 三层架构设计实现，用户信息(id/username/password)的注册、删除、修改、查询展示所有、登陆、登出。
 
 **核心流程图**(点击/拖动均可放大)：
-![JSP+MVC+三层架构设计](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142951.png)
+![JSP+MVC+三层架构设计](https://janycode.github.io/img/posts/JSP-用户增删改查登陆/20230316142951.png)
 User.java
 
 ```java

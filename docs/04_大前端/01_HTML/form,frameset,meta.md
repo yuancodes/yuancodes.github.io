@@ -57,7 +57,7 @@ categories:
 </html>
 ```
 预览结果：
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141710.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/form-frameset-meta/20230316141710.png)
 
 > 注意事项：
 >
@@ -102,7 +102,7 @@ frame属性：
 </html>
 ```
 T 字形分割。
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141721.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/form-frameset-meta/20230316141721.png)
 
 ### 3. meta 网页元数据
 ```html

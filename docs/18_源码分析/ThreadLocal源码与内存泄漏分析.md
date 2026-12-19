@@ -161,7 +161,7 @@ public T get() {
 
 流程图来汇总一下上述流程：
 
-![image-20230530221916250](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530221917.png)
+![image-20230530221916250](https://janycode.github.io/img/posts/ThreadLocal源码与内存泄漏分析/20230530221917.png)
 
 上述流程中给Thread的threadLocals属性初始化的操作，在JDK8中通过debug发现，都没有走createMap方法，暂时还不清楚JVM是如何进行初始化赋值的。而在测试JDK13和JDK14的时候，很明显走了createMap方法。
 
@@ -190,7 +190,7 @@ static class ThreadLocalMap {
 
 ThreadLoalMap的类图结构如下： 
 
-![image-20230530222156299](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530222158.png)
+![image-20230530222156299](https://janycode.github.io/img/posts/ThreadLocal源码与内存泄漏分析/20230530222158.png)
 
 这里需要留意的是，`ThreadLocalMap 类中的 Entry 对象继承自 WeakReference，也就是说它是弱引用。这里会出现内存泄露的情况`。（参考下方内容）
 
@@ -210,7 +210,7 @@ ThreadLocalMap(ThreadLocal<?> firstKey, Object firstValue) {
 
 至此，结合Thread，我们可以看到整个数据模型如下：
 
-![image-20230530222402499](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530222404.png)
+![image-20230530222402499](https://janycode.github.io/img/posts/ThreadLocal源码与内存泄漏分析/20230530222404.png)
 
 #### **3.3 hash冲突及解决**
 
@@ -236,7 +236,7 @@ ThreadLocal使用不当可能会出现内存泄露，进而可能导致内存溢
 
 `ThreadLocalMap，这个map是使用ThreadLocal的弱引用作为Key的，弱引用的对象在GC时会被回收。`因此使用了ThreadLocal后，引用链如图所示：
 
-![image-20230530222745627](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230530222747.png)
+![image-20230530222745627](https://janycode.github.io/img/posts/ThreadLocal源码与内存泄漏分析/20230530222747.png)
 
 其中虚线表示弱引用。
 

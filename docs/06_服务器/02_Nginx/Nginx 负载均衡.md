@@ -10,7 +10,7 @@ categories:
 - 02_Nginx
 ---
 
-![image-20200719221339233](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200719221340.png)
+![image-20200719221339233](https://janycode.github.io/img/posts/Nginx-负载均衡/20200719221340.png)
 
 
 

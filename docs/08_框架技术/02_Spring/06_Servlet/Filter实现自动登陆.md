@@ -15,11 +15,11 @@ categories:
 
 * 逻辑流程：
 
-![在这里插入图片描述](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142726.png)
+![在这里插入图片描述](https://janycode.github.io/img/posts/Filter实现自动登陆/20230316142726.png)
 
 * 逻辑流程图梳理（单击放大更易查看）：
 
-![Filter过滤器应用：自动登陆实现](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316142735.png)
+![Filter过滤器应用：自动登陆实现](https://janycode.github.io/img/posts/Filter实现自动登陆/20230316142735.png)
 
 login.jsp
 ```java

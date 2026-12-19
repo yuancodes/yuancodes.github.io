@@ -54,7 +54,7 @@ categories:
 
 效果：
 
-![两栏布局](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128125628.png)
+![两栏布局](https://janycode.github.io/img/posts/CSS样式案例集锦/20251128125628.png)
 
 
 
@@ -101,7 +101,7 @@ categories:
 
 效果：
 
-![三栏布局-横](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201174439.png)
+![三栏布局-横](https://janycode.github.io/img/posts/CSS样式案例集锦/20251201174439.png)
 
 
 
@@ -147,7 +147,7 @@ categories:
 
 效果：
 
-![三栏布局-竖](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201174456.png)
+![三栏布局-竖](https://janycode.github.io/img/posts/CSS样式案例集锦/20251201174456.png)
 
 
 
@@ -205,7 +205,7 @@ categories:
 
 效果：
 
-![多兰布局](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128130154.png)
+![多兰布局](https://janycode.github.io/img/posts/CSS样式案例集锦/20251128130154.png)
 
 
 
@@ -300,7 +300,7 @@ categories:
 
 效果：
 
-![多列布局-图片瀑布显示](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251202163608.png)
+![多列布局-图片瀑布显示](https://janycode.github.io/img/posts/CSS样式案例集锦/20251202163608.png)
 
 
 
@@ -455,7 +455,7 @@ categories:
 
 效果：
 
-![响应式布局](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251202180746.png)
+![响应式布局](https://janycode.github.io/img/posts/CSS样式案例集锦/20251202180746.png)
 
 
 
@@ -524,7 +524,7 @@ categories:
 
 效果：
 
-![自定义网格布局](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251204124823.png)
+![自定义网格布局](https://janycode.github.io/img/posts/CSS样式案例集锦/20251204124823.png)
 
 
 
@@ -626,7 +626,7 @@ categories:
 
 效果：
 
-![图文混排](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127111108.png)
+![图文混排](https://janycode.github.io/img/posts/CSS样式案例集锦/20251127111108.png)
 
 
 
@@ -735,7 +735,7 @@ categories:
 
 效果：
 
-![二级菜单](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127130525.png)
+![二级菜单](https://janycode.github.io/img/posts/CSS样式案例集锦/20251127130525.png)
 
 
 
@@ -866,7 +866,7 @@ categories:
 
 效果：
 
-![六图定位展示](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127190710.png)
+![六图定位展示](https://janycode.github.io/img/posts/CSS样式案例集锦/20251127190710.png)
 
 
 
@@ -924,7 +924,7 @@ categories:
 
 效果：
 
-![菜单中的三角形折叠](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128092150.png)
+![菜单中的三角形折叠](https://janycode.github.io/img/posts/CSS样式案例集锦/20251128092150.png)
 
 
 
@@ -964,11 +964,11 @@ categories:
 </html>
 ```
 
-![原图](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128104415.png)
+![原图](https://janycode.github.io/img/posts/CSS样式案例集锦/20251128104415.png)
 
 效果：
 
-![雪碧图](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128105420.png)
+![雪碧图](https://janycode.github.io/img/posts/CSS样式案例集锦/20251128105420.png)
 
 
 
@@ -1031,7 +1031,7 @@ categories:
 
 效果：
 
-![搜索框](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201120535.png)
+![搜索框](https://janycode.github.io/img/posts/CSS样式案例集锦/20251201120535.png)
 
 
 
@@ -1129,7 +1129,7 @@ categories:
 
 效果：
 
-![移动端金刚区](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201164823.png)
+![移动端金刚区](https://janycode.github.io/img/posts/CSS样式案例集锦/20251201164823.png)
 
 
 
@@ -1387,7 +1387,7 @@ categories:
 
 效果：
 
-![移动端商品分类](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251202160729.png)
+![移动端商品分类](https://janycode.github.io/img/posts/CSS样式案例集锦/20251202160729.png)
 
 
 
@@ -1443,9 +1443,9 @@ categories:
 
 效果：
 
-![横屏](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251202172527.png)
+![横屏](https://janycode.github.io/img/posts/CSS样式案例集锦/20251202172527.png)
 
-![竖屏](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251202172538.png)
+![竖屏](https://janycode.github.io/img/posts/CSS样式案例集锦/20251202172538.png)
 
 
 
@@ -1554,7 +1554,7 @@ categories:
 
 效果：
 
-![卡片动效1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251203165608.gif)
+![卡片动效1](https://janycode.github.io/img/posts/CSS样式案例集锦/20251203165608.gif)
 
 
 
@@ -1671,7 +1671,7 @@ categories:
 
 效果：
 
-![卡片动效2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251203171507.gif)
+![卡片动效2](https://janycode.github.io/img/posts/CSS样式案例集锦/20251203171507.gif)
 
 
 
@@ -1729,7 +1729,7 @@ categories:
 
 效果：
 
-![抽屉效果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251203180640.gif)
+![抽屉效果](https://janycode.github.io/img/posts/CSS样式案例集锦/20251203180640.gif)
 
 
 
@@ -1824,7 +1824,7 @@ categories:
 
 效果：
 
-![轮播图效果](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251203185414.gif)
+![轮播图效果](https://janycode.github.io/img/posts/CSS样式案例集锦/20251203185414.gif)
 
 ### 支付宝首页-flex布局
 
@@ -2097,7 +2097,7 @@ categories:
 
 效果：
 
-![支付宝首页](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251201194823.png)
+![支付宝首页](https://janycode.github.io/img/posts/CSS样式案例集锦/20251201194823.png)
 
 
 
@@ -2333,5 +2333,5 @@ categories:
 
 效果：
 
-![足球圈rem](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251203085118.png)
+![足球圈rem](https://janycode.github.io/img/posts/CSS样式案例集锦/20251203085118.png)
 

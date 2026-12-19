@@ -9,7 +9,7 @@ categories:
 - 07_React
 ---
 
-![re269r227-react-logo-react-logo-import-io](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260128100650181.png)
+![re269r227-react-logo-react-logo-import-io](https://janycode.github.io/img/posts/React路由/20260128100650181.png)
 
 参考：
 
@@ -975,5 +975,5 @@ export default function Comingsoon() {
 
 效果：成功请求。
 
-![image-20260124104741159](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260124104742420.png)
+![image-20260124104741159](https://janycode.github.io/img/posts/React路由/20260124104742420.png)
 

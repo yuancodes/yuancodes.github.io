@@ -10,7 +10,7 @@ categories:
 - 04_Redis
 ---
 
-![image-20200815230439632](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815230440.png)
+![image-20200815230439632](https://janycode.github.io/img/posts/Redis-Java-Jedis/20200815230440.png)
 
 官网教程：https://www.redis.net.cn/tutorial/3525.html
 
@@ -22,7 +22,7 @@ categories:
 
 修改 /usr/local/redis-5.0.4/bin 目录下的 redis.conf 配置文件，然后启动 redis 服务端。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200706202550.png)
+![img](https://janycode.github.io/img/posts/Redis-Java-Jedis/20200706202550.png)
 
 启动命令：[root@localhost /usr/local/redis-5.0.4/bin]# `./redis-server redis.conf`
 
@@ -32,11 +32,11 @@ categories:
 
 如果配置密码的话：`如将密码配置为 root`
 
-![redis-配置密码](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707103053.png)
+![redis-配置密码](https://janycode.github.io/img/posts/Redis-Java-Jedis/20200707103053.png)
 
 客户端命令行中使用密码：`auth 密码`
 
-![redis-使用密码](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200707103120.png)
+![redis-使用密码](https://janycode.github.io/img/posts/Redis-Java-Jedis/20200707103120.png)
 
 
 

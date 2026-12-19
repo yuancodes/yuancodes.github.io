@@ -11,7 +11,7 @@ categories:
 - 03_分布式锁
 ---
 
-![image-20220207094644153](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220207094645.png)
+![image-20220207094644153](https://janycode.github.io/img/posts/Setnx-过期时间实现分布式锁/20220207094645.png)
 
 
 > 验证代码已放在 git：https://github.com/janycode/eelock.git
@@ -499,17 +499,17 @@ public class ThreadLocalUtil {
 
 test：
 
-![image-20210218120720289](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218120721.png)
+![image-20210218120720289](https://janycode.github.io/img/posts/Setnx-过期时间实现分布式锁/20210218120721.png)
 
 testlock1:
 
-![image-20210218120144483](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218120145.png)
+![image-20210218120144483](https://janycode.github.io/img/posts/Setnx-过期时间实现分布式锁/20210218120145.png)
 
-![image-20210218120240627](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218120241.png)
+![image-20210218120240627](https://janycode.github.io/img/posts/Setnx-过期时间实现分布式锁/20210218120241.png)
 
 testlock2:
 
-![image-20210218120526392](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218120527.png)
+![image-20210218120526392](https://janycode.github.io/img/posts/Setnx-过期时间实现分布式锁/20210218120527.png)
 
 
 

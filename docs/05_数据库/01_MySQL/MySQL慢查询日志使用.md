@@ -11,7 +11,7 @@ categories:
 - 01_MySQL
 ---
 
-![image-20200812132737977](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200812132738.png)
+![image-20200812132737977](https://janycode.github.io/img/posts/MySQL慢查询日志使用/20200812132738.png)
 
 ### 1. 慢查询日志设置
 
@@ -27,7 +27,7 @@ set global slow_query_log = on;
 
 注：如果想关闭慢查询日志，只需要执行 `set global slow_query_log = off;` 即可
 
-![image-20220125150541003](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125150542.png)
+![image-20220125150541003](https://janycode.github.io/img/posts/MySQL慢查询日志使用/20220125150542.png)
 
 2. 临时设置慢查询时间临界点  查询时间高于这个临界点的都会被记录到慢查询日志中（如果需要长时间开启，则需要更改mysql配置文件，第6点有介绍）。
 
@@ -37,7 +37,7 @@ set long_query_time = 1;
 
 现在起，所有执行时间超过1秒的sql都将被记录到慢查询文件中（这里就是 `/data/mysql/mysql-slow.log`）
 
-![image-20220125150620669](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125150621.png)
+![image-20220125150620669](https://janycode.github.io/img/posts/MySQL慢查询日志使用/20220125150621.png)
 
 3. 设置慢查询存储的方式
 
@@ -47,7 +47,7 @@ set globle log_output = file;
 
 说明: 可以看到,这里设置为了file,就是说慢查询日志是通过file体现的,默认是none,可以设置为table或者file,如果是table则慢查询信息会保存到mysql库下的slow_log表中
 
-![image-20220125150635596](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125150636.png)
+![image-20220125150635596](https://janycode.github.io/img/posts/MySQL慢查询日志使用/20220125150636.png)
 
 4. 查询慢查询日志的开启状态和慢查询日志储存的位置
 
@@ -55,7 +55,7 @@ set globle log_output = file;
 show variables like '%quer%';
 ```
 
-![image-20220125150810721](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125150815.png)
+![image-20220125150810721](https://janycode.github.io/img/posts/MySQL慢查询日志使用/20220125150815.png)
 
 参数说明:
 
@@ -74,7 +74,7 @@ log_queries_not_using_indexes 如果值设置为ON，则会记录所有没有利
 cat -n /data/mysql/mysql-slow.log
 ```
 
-![image-20220125150936243](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125150937.png)
+![image-20220125150936243](https://janycode.github.io/img/posts/MySQL慢查询日志使用/20220125150937.png)
 
 从慢查询日志中，可以看到每一条查询时间高于 1s 钟的sql语句，并可以看到执行的时间是多少。
 
@@ -154,7 +154,7 @@ SQL执行时间阈值，默认为10秒。
 mysqldumpslow -t 10  /data/mysql/mysql-slow.log  #显示出慢查询日志中最慢的10条sql
 ```
 
-![image-20220125151254772](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125151255.png)
+![image-20220125151254772](https://janycode.github.io/img/posts/MySQL慢查询日志使用/20220125151255.png)
 
 注：mysqldumpslow工具还有其他参数，以提供其他功能，这里，只以最基本的-t做了介绍。
 
@@ -182,7 +182,7 @@ mv pt-query-digest /usr/bin/
 pt-query-digest --help
 ```
 
-![image-20220125162806140](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125162809.png)
+![image-20220125162806140](https://janycode.github.io/img/posts/MySQL慢查询日志使用/20220125162809.png)
 
  
 
@@ -194,7 +194,7 @@ pt-query-digest  /data/mysql/mysql-slow.log
 
 查询出来的结果分为三部分
 
-![image-20220125162905679](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125162906.png)
+![image-20220125162905679](https://janycode.github.io/img/posts/MySQL慢查询日志使用/20220125162906.png)
 
  第一部分：
 
@@ -208,7 +208,7 @@ pt-query-digest  /data/mysql/mysql-slow.log
 
 每一个sql具体的分析
 
-![image-20220125162955226](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220125162956.png)
+![image-20220125162955226](https://janycode.github.io/img/posts/MySQL慢查询日志使用/20220125162956.png)
 
 pct是percent的简写，表示占的百分比
 

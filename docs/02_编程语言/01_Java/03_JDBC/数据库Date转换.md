@@ -15,7 +15,7 @@ categories:
 ### MySQL 中 Date 转换
 
 看我一张图，胜写10行码！
-![image-20230316141139130](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316141139.png)
+![image-20230316141139130](https://janycode.github.io/img/posts/数据库Date转换/20230316141139.png)
 
 
 

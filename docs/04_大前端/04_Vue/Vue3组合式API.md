@@ -10,7 +10,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/Vue3组合式API/20200723170735.png)
 
 参考资料：
 
@@ -81,7 +81,7 @@ export default {
 
 
 
-![image-20260102163605787](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260102163607397.png)
+![image-20260102163605787](https://janycode.github.io/img/posts/Vue3组合式API/20260102163607397.png)
 
 
 
@@ -477,7 +477,7 @@ export default useSearch
 
 效果：
 
-![chrome-capture-2026-01-02](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260102192908626.gif)
+![chrome-capture-2026-01-02](https://janycode.github.io/img/posts/Vue3组合式API/20260102192908626.gif)
 
 
 
@@ -635,7 +635,7 @@ const injectedMessage = inject('message-key');
 8.  `unmounted()` 在一个组件实例被卸载之后调用。
     - 场景：*解绑事件如窗口大小变动监听window.onresize=null*
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251219180625.png)
+![img](https://janycode.github.io/img/posts/Vue3组合式API/20251219180625.png)
 
 
 | vue2              | vue3                      |

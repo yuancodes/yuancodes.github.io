@@ -10,7 +10,7 @@ categories:
 - 09_商品服务
 ---
 
-![image-20200815172233120](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815172234.png)
+![image-20200815172233120](https://janycode.github.io/img/posts/商品-SPU-SKU/20200815172234.png)
 
 
 
@@ -48,9 +48,9 @@ SKU是**物理上不可分割的最小存货单元。**也就是说一款商品�
 >
 > 4）商品本身也有一个编码，即Product Code，但不作为直接库存管理使用。
 
-![image-20200815172317472](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815172318.png)
+![image-20200815172317472](https://janycode.github.io/img/posts/商品-SPU-SKU/20200815172318.png)
 
-![image-20200815172347357](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815172348.png)
+![image-20200815172347357](https://janycode.github.io/img/posts/商品-SPU-SKU/20200815172348.png)
 
 
 
@@ -73,9 +73,9 @@ SKU是**物理上不可分割的最小存货单元。**也就是说一款商品�
 
 ② 本地工具：[PowerDesigner 建模](https://janycode.github.io/2017/10/18/00_%E5%85%88%E5%88%A9%E5%85%B6%E5%99%A8/04_PowerDesigner/01-PDM%E6%95%B0%E6%8D%AE%E5%BA%93%E5%BB%BA%E6%A8%A1/)
 
-![image-20200815174136380](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815174137.png)
+![image-20200815174136380](https://janycode.github.io/img/posts/商品-SPU-SKU/20200815174137.png)
 
-![image-20200815174208432](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815174209.png)
+![image-20200815174208432](https://janycode.github.io/img/posts/商品-SPU-SKU/20200815174209.png)
 
 → 导出 .sql 的脚本文件。（PowerDesigner 使用 `Ctrl + G` 导出建表SQL脚本）
 
@@ -83,7 +83,7 @@ SKU是**物理上不可分割的最小存货单元。**也就是说一款商品�
 
 #### 2.2 建表示例
 
-![image-20200815174520122](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815174521.png)
+![image-20200815174520122](https://janycode.github.io/img/posts/商品-SPU-SKU/20200815174521.png)
 
 
 

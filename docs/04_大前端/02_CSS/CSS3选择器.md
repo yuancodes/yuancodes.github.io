@@ -11,7 +11,7 @@ categories:
 - 02_CSS
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/CSS3选择器/20251128131801.png)
 
 参考资料：
 

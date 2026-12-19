@@ -334,15 +334,15 @@ public class Fish implements SwimAnimal {
 
 * 反例UML图
 
-  ![image-20230617184502237](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617184503.png)
+  ![image-20230617184502237](https://janycode.github.io/img/posts/Java开发原则/20230617184503.png)
 
 * 正例UML图
 
-  ![image-20230617184534190](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617184535.png)
+  ![image-20230617184534190](https://janycode.github.io/img/posts/Java开发原则/20230617184535.png)
 
 * MVC模式中的依赖倒置
 
-  ![image-20230617184606394](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230617184607.png)
+  ![image-20230617184606394](https://janycode.github.io/img/posts/Java开发原则/20230617184607.png)
 
 
 

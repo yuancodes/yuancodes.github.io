@@ -12,7 +12,7 @@ categories:
 
 
 
-![maven](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/maven.jpg)
+![maven](https://janycode.github.io/img/posts/IDEA创建Maven项目/maven.jpg)
 
 参考资料：
 
@@ -25,7 +25,7 @@ categories:
 
 |                   在全局设置中，关联Maven                    |
 | :----------------------------------------------------------: |
-| ![idea关联maven](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/idea关联maven.jpg) |
+| ![idea关联maven](https://janycode.github.io/img/posts/IDEA创建Maven项目/idea关联maven.jpg) |
 
 ### 1.2 创建Maven项目
 
@@ -33,23 +33,23 @@ categories:
 
 |            新建普通 Maven 项目，要选择 Maven 选项            |
 | :----------------------------------------------------------: |
-| ![创建maven项目1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/创建maven项目1.jpg) |
+| ![创建maven项目1](https://janycode.github.io/img/posts/IDEA创建Maven项目/创建maven项目1.jpg) |
 
 | 如需新建 `web` 项目，勾选 `Cteate from archetype`(从原型创建) > 选择 `maven-archetype-webapp` |
 | :----------------------------------------------------------: |
-| ![20200611104019-Maven创建web项目](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200611104019-Maven创建web项目.png) |
+| ![20200611104019-Maven创建web项目](https://janycode.github.io/img/posts/IDEA创建Maven项目/20200611104019-Maven创建web项目.png) |
 
 #### 1.2.2 指定项目名
 
 GAV 坐标
 
-![image-20200815180452774](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200815180453.png)
+![image-20200815180452774](https://janycode.github.io/img/posts/IDEA创建Maven项目/20200815180453.png)
 
 #### 1.2.3 项目位置
 
 |                           项目位置                           |
 | :----------------------------------------------------------: |
-| ![创建maven项目3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/创建maven项目3.jpg) |
+| ![创建maven项目3](https://janycode.github.io/img/posts/IDEA创建Maven项目/创建maven项目3.jpg) |
 
  ####  1.2.4 项目结构
 
@@ -63,7 +63,7 @@ GAV 坐标
 
 |    项目结构（test 目录下添加 resources + 设置其文件类型）    |
 | :----------------------------------------------------------: |
-| ![创建maven项目5](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/创建maven项目5.jpg)<br />![image-20200610174423374](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200610174423374.png)<br />![image-20200610174451788](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200610174451788.png)<br />![image-20200610173804824](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200610173804824.png) |
+| ![创建maven项目5](https://janycode.github.io/img/posts/IDEA创建Maven项目/创建maven项目5.jpg)<br />![image-20200610174423374](https://janycode.github.io/img/posts/IDEA创建Maven项目/image-20200610174423374.png)<br />![image-20200610174451788](https://janycode.github.io/img/posts/IDEA创建Maven项目/image-20200610174451788.png)<br />![image-20200610173804824](https://janycode.github.io/img/posts/IDEA创建Maven项目/image-20200610173804824.png) |
 
 ##### 1.2.5 项目类型
 
@@ -100,8 +100,8 @@ GAV 坐标
 
 |                         查找依赖坐标                         |
 | :----------------------------------------------------------: |
-| ![依赖搜索](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/依赖搜索.jpg) |
-| ![依赖搜索2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/依赖搜索2.jpg) |
+| ![依赖搜索](https://janycode.github.io/img/posts/IDEA创建Maven项目/依赖搜索.jpg) |
+| ![依赖搜索2](https://janycode.github.io/img/posts/IDEA创建Maven项目/依赖搜索2.jpg) |
 
 ##### 1.3.2 导入依赖
 
@@ -111,7 +111,7 @@ GAV 坐标
 
 |                 在项目的pom.xml文件添加依赖                  |
 | :----------------------------------------------------------: |
-| ![依赖搜索3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/创建maven项目4.jpg) |
+| ![依赖搜索3](https://janycode.github.io/img/posts/IDEA创建Maven项目/创建maven项目4.jpg) |
 
 ##### 1.3.3 同步依赖
 
@@ -119,7 +119,7 @@ GAV 坐标
 
 |      窗口右下角弹窗，刷新依赖，使新加的配置被maven加载       |
 | :----------------------------------------------------------: |
-| ![创建maven项目4](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/依赖搜索3.jpg) |
+| ![创建maven项目4](https://janycode.github.io/img/posts/IDEA创建Maven项目/依赖搜索3.jpg) |
 
 
 
@@ -133,7 +133,7 @@ pom.xml 中设置 `<packaging>war</packaging>`
 
 |                  web项目打包方式为：[war]()                  |
 | :----------------------------------------------------------: |
-| ![web项目1](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目1.jpg) |
+| ![web项目1](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目1.jpg) |
 
 ##### 1.4.2 web依赖
 
@@ -179,7 +179,7 @@ pom.xml 中设置 `<packaging>war</packaging>`
 
 |                      新建如下目录和文件                      |
 | :----------------------------------------------------------: |
-| ![web项目2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目2.jpg) |
+| ![web项目2](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目2.jpg) |
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
@@ -195,7 +195,7 @@ pom.xml 中设置 `<packaging>war</packaging>`
 
 |                         照常定义即可                         |
 | :----------------------------------------------------------: |
-| ![web项目3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目3.jpg) |
+| ![web项目3](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目3.jpg) |
 
 #### 1.5 部署web项目
 
@@ -203,24 +203,24 @@ pom.xml 中设置 `<packaging>war</packaging>`
 
 |                          新增Tomcat                          |
 | :----------------------------------------------------------: |
-| ![web项目4-新建tomcat](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目4-新建tomcat.jpg) |
-| ![web项目5-新建tomcat2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目5-新建tomcat2.jpg) |
-| ![web项目6-新建tomcat3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目6-新建tomcat3.jpg) |
+| ![web项目4-新建tomcat](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目4-新建tomcat.jpg) |
+| ![web项目5-新建tomcat2](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目5-新建tomcat2.jpg) |
+| ![web项目6-新建tomcat3](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目6-新建tomcat3.jpg) |
 
 ##### 1.5.2 部署web项目
 
 |                         部署web项目                          |
 | :----------------------------------------------------------: |
-| ![web项目7-新建tomcat4](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目7-新建tomcat4.jpg) |
-| ![web项目8-新建tomcat5](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目9-新建tomcat6.jpg) |
-| ![web项目9-新建tomcat6](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目10-启动Tomcat.jpg) |
+| ![web项目7-新建tomcat4](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目7-新建tomcat4.jpg) |
+| ![web项目8-新建tomcat5](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目9-新建tomcat6.jpg) |
+| ![web项目9-新建tomcat6](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目10-启动Tomcat.jpg) |
 
 ##### 1.5.3 启动Tomcat
 
 |                          启动Tomcat                          |
 | :----------------------------------------------------------: |
-| ![web项目10-启动Tomcat](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目8-新建tomcat5.jpg) |
-| ![maven指令3](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/web项目11-访问servlet.jpg) |
+| ![web项目10-启动Tomcat](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目8-新建tomcat5.jpg) |
+| ![maven指令3](https://janycode.github.io/img/posts/IDEA创建Maven项目/web项目11-访问servlet.jpg) |
 
 
 #### 1.6 依赖生命周期
@@ -274,11 +274,11 @@ Jar包生效的时间段，即Jar的生命周期。
 
 |                  打开 cmd，并定位到项目目录                  |
 | :----------------------------------------------------------: |
-| ![maven指令](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/maven指令.jpg) |
+| ![maven指令](https://janycode.github.io/img/posts/IDEA创建Maven项目/maven指令.jpg) |
 
 |                        执行maven指令                         |
 | :----------------------------------------------------------: |
-| ![maven指令2](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/私服1.png) |
+| ![maven指令2](https://janycode.github.io/img/posts/IDEA创建Maven项目/私服1.png) |
 
 
 
@@ -286,4 +286,4 @@ Idea中有Maven面板，其中可以快速执行Maven指令。
 
 |                          maven面板                           |
 | :----------------------------------------------------------: |
-| ![web项目11-访问servlet](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/maven指令2.jpg) |
+| ![web项目11-访问servlet](https://janycode.github.io/img/posts/IDEA创建Maven项目/maven指令2.jpg) |

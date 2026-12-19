@@ -10,7 +10,7 @@ categories:
 - 04_Vue
 ---
 
-![image-20200723170734421](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200723170735.png)
+![image-20200723170734421](https://janycode.github.io/img/posts/vuex公共状态管理/20200723170735.png)
 
 参考资料：
 
@@ -42,7 +42,7 @@ Vuex 是一个专为 Vue.js 应用程序开发的**状态管理模式 + 库**。
 > 1. 页面有多个需要共享的状态，引入 vuex，便于维护（非父子通信的技术选型）
 > 2. 缓存部分异步数据，减少后端服务的访问，增加用户体验
 
-![vuex](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226165655952.png)
+![vuex](https://janycode.github.io/img/posts/vuex公共状态管理/20251226165655952.png)
 
 状态（值）被修改必须经过 Mutations（`内部只支持同步`），通过 Devtools 能够记录出值的变化，让数据改变更安全、可追溯可跟踪。
 
@@ -150,7 +150,7 @@ export default new Vuex.Store({
 3. `this.$store.commit(function, newValue)`有组件提交了公共状态字段的修改方法
 4. `mutations` 统一管理和记录，并执行修改逻辑
 
-![image-20251226170914203](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226170915736.png)
+![image-20251226170914203](https://janycode.github.io/img/posts/vuex公共状态管理/20251226170915736.png)
 
 
 
@@ -166,11 +166,11 @@ export default new Vuex.Store({
 
 如 Edge 检查 vue2 的 状态监控：
 
-![image-20251226175647210](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251226175648379.png)
+![image-20251226175647210](https://janycode.github.io/img/posts/vuex公共状态管理/20251226175648379.png)
 
 如 Chrome 检查 vue3 的 状态监控：
 
-![image-20260105153906811](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260105153907995.png)
+![image-20260105153906811](https://janycode.github.io/img/posts/vuex公共状态管理/20260105153907995.png)
 
 
 
@@ -670,5 +670,5 @@ const store = createStore({
 });
 ```
 
-![image-20251229124725751](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260106114603874.png)
+![image-20251229124725751](https://janycode.github.io/img/posts/vuex公共状态管理/20260106114603874.png)
 

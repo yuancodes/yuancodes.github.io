@@ -19,7 +19,7 @@ Nacos 官方文档：https://nacos.io/zh-cn/
 ### 1. Nacos 简介
 #### 1.1 主流注册中心对比
 当下主流的注册中心对比：
-![主流的注册中心对比](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213251616655269412.png)
+![主流的注册中心对比](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213251616655269412.png)
 
 
 #### 1.2 Nacos 介绍
@@ -63,7 +63,7 @@ bin/startup.sh -m standalone
 ```
 
 * 如果是云服务器，则需要在安全组中开放端口 8848 的访问权限：
-![安全组开放端口配置](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616727344504.png)
+![安全组开放端口配置](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616727344504.png)
 
 * 不论是云服务器或者虚拟机，都需要关闭防火墙：
 	``` bash
@@ -76,17 +76,17 @@ bin/startup.sh -m standalone
 打开 Nacos 管理端页面查看：http://IP地址:8848/nacos/index.html
 账号：nacos
 密码：nacos
-![Nacos管理端页面](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213251616666792893.png)
+![Nacos管理端页面](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213251616666792893.png)
 
 
 ### 3. Nacos 服务注册
 
 Demo 测试：
-![Nacos 与服务的注册逻辑](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616740821022.png)
+![Nacos 与服务的注册逻辑](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616740821022.png)
 
-![Nacos 注册中心服务注册测试](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213251616667013208.png)
+![Nacos 注册中心服务注册测试](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213251616667013208.png)
 
-![Spring Cloud Alibaba 的框架支持的 SpringBoot 版本在 2.2.0~2.3.0 之间](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616725611762.png)
+![Spring Cloud Alibaba 的框架支持的 SpringBoot 版本在 2.2.0~2.3.0 之间](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616725611762.png)
 
 #### 3.1 Provider 服务
 
@@ -269,9 +269,9 @@ public class ConsumerApplication {
     }
 }
 ```
-![Provider 服务接口测试](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616741765453.png)
+![Provider 服务接口测试](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616741765453.png)
 
-![Consumer服务接口调用其他服务(Provider)接口测试](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616741797563.png)
+![Consumer服务接口调用其他服务(Provider)接口测试](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616741797563.png)
 
 
 
@@ -279,7 +279,7 @@ public class ConsumerApplication {
 
 #### 4.1 服务注册查看
 进入管理页面：http://192.168.134.128:8848/nacos/index.html
-![两个服务已注册进 Nacos 注册中心](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616727417082.png)
+![两个服务已注册进 Nacos 注册中心](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616727417082.png)
 
 
 > 更多的微服务模块扩展也类似，不赘述。
@@ -289,10 +289,10 @@ Nacos 为用户提供了流量权重控制的能力，同时开放了服务流�
 如图，可以点击实例的编辑按钮，修改实例的权重。
 `如果想增加实例的流量，可以将权重调大；如果不想实例接收流量，则可以将权重设为0`。
 
-![服务流量阈值配置](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616730814403.png)
+![服务流量阈值配置](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616730814403.png)
 
 然后会看到触发保护阈值状态为 true 了。
-![触发保护阈值](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616730877177.png)
+![触发保护阈值](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616730877177.png)
 
 #### 4.3 服务元数据管理
 Nacos 提供多个维度的服务元数据的暴露，帮助用户存储自定义的信息。
@@ -307,21 +307,21 @@ Nacos 提供多个维度的服务元数据的暴露，帮助用户存储自定�
 }
 ```
 
-![服务的元数据编辑](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616731251759.png)
+![服务的元数据编辑](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616731251759.png)
 
 
 #### 4.4 服务优雅上下线
 Nacos 还提供服务实例的上下线操作，在服务详情页面，可以点击实例的“上线”或者“下线”按钮，被下线的实例，将不会包含在健康的实例列表里。
 
-![服务优雅上下线](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616747109710.png)
+![服务优雅上下线](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616747109710.png)
 
-![服务下线后直接请求和服务间调用情况](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616747318568.png)
+![服务下线后直接请求和服务间调用情况](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616747318568.png)
 
 
 #### 4.5 监听者查询
 Nacos提供配置订阅者即监听者查询能力，同时提供客户端当前配置的 MD5 校验值，以便帮助用户更好的检查配置变更是否推送到 Client 端(需已建好配置)。
 
-![查询监听者 IP 和 MD5](https://jy-imgs.oss-cn-beijing.aliyuncs.com/小书匠/20213261616748142424.png)
+![查询监听者 IP 和 MD5](https://janycode.github.io/img/posts/Nacos-注册中心部署与服务注册/20213261616748142424.png)
 
 #### 4.6 配置实例权重
 可以通过手动配置权重来控制流量，当一个集群内两个实例，权重越高，到达该实例的请求比例越多。

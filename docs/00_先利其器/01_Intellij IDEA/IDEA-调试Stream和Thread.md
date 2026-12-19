@@ -21,7 +21,7 @@ java的stream编程给调试带来了极大的不便，idea 推出了streamtrace
 
 这里简单将字符串转成它的字符数，并设置断点开启debug模式。
 
-![image-20230227160535945](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227160537.png)
+![image-20230227160535945](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230227160537.png)
 
 如上图所示，可以看到每一步操作的元素个数、操作的结果、元素转换前后的对应关，非常清晰明了；还可以查看具体的对象内容。
 
@@ -31,15 +31,15 @@ java的stream编程给调试带来了极大的不便，idea 推出了streamtrace
 
 StreamTrace只有在debug模式下才能使用，当在Stream代码上设置断点后，启动debug，点击流按钮，如图所示。
 
-![image-20230227160547020](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227160548.png)
+![image-20230227160547020](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230227160548.png)
 
 点击后，默认Split 模式显示。
 
-![image-20230227160605536](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227160606.png)
+![image-20230227160605536](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230227160606.png)
 
 可以点击左下方按钮切换到 FlatMode 模式，当然也可以再切换回去。
 
-![image-20230227160619492](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227160620.png)
+![image-20230227160619492](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230227160620.png)
 
 #### 实战演示
 
@@ -55,7 +55,7 @@ public void TestTrace() {
 }
 ```
 
-![image-20230227160830021](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230227160831.png)
+![image-20230227160830021](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230227160831.png)
 
 
 
@@ -135,15 +135,15 @@ public class MathProblemSolver {
 
 调试工具窗口的“*Frames”面板*包含一个下拉菜单。它的关注点在：由于断点而导致暂停的线程，并显示这些线程的调用堆栈信息。在下图中，断点位于main()方法中如图所示的位置，Frame显示了主线程的调用堆栈。
 
-![image-20230611203133400](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230611203135.png)
+![image-20230611203133400](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230611203135.png)
 
 如果要检查其他线程的调用堆栈，则可以从下拉列表中进行选择。
 
-![image-20230611203151704](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230611203153.png)
+![image-20230611203151704](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230611203153.png)
 
 *Thread面板*显示当前处于活动状态的所有线程。参考上面的代码，在`thread1.join()`添加了一个断点。当应用程序在该断点处暂停时，应该在此窗格中至少看到三个线程“main”，“Thread 1”和“Thread 2”（请看下面的屏幕截图），可以双击每个线程以观察其调用堆栈。
 
-![image-20230611204700143](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230611204701.png)
+![image-20230611204700143](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230611204701.png)
 
 #### 条件断点-只挂起符合条件的线程
 
@@ -153,16 +153,16 @@ public class MathProblemSolver {
 
 如下图所示，此条件确保调试器仅在当前线程的名称为“Thread 2”时才暂停当前线程：
 
-![image-20230611204815376](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230611204820.png)
+![image-20230611204815376](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230611204820.png)
 
 现在执行调试程序，当应用暂停时，仅“Thread 2”被暂停。可以通过以下步骤确认“Thread 1”已执行并且没有被挂起：
 
 1.在控制台中，您可以通过日志来验证“Thread 1”已运行并退出。
 
-![image-20230611205038725](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230611205039.png)
+![image-20230611205038725](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230611205039.png)
 
 2.在“Thread”面板中，可以看到此时已经没有“Thread 1”，已经运行完成了！
 
-![image-20230611205056959](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230611205057.png)
+![image-20230611205056959](https://janycode.github.io/img/posts/IDEA-调试Stream和Thread/20230611205057.png)
 
 在不同的IDE版本中，配置条件断点的方式可能有所不同。

@@ -12,7 +12,7 @@ categories:
 - 08_反射机制
 ---
 
-![image-20210218161045094](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210218161046.png)
+![image-20210218161045094](https://janycode.github.io/img/posts/Java注解开发详解/20210218161046.png)
 
 前言：Annotation中文释义注解之意, Java注解用于为Java代码提供元数据。
 

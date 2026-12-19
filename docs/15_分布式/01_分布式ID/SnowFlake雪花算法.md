@@ -12,7 +12,7 @@ categories:
 
 
 
-![image-20220205110804463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220205110805.png)
+![image-20220205110804463](https://janycode.github.io/img/posts/SnowFlake雪花算法/20220205110805.png)
 
 参考资料：
 
@@ -22,7 +22,7 @@ categories:
 
 ### 1. ID组成结构
 
-![20200727173229821](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220205111906.png)
+![20200727173229821](https://janycode.github.io/img/posts/SnowFlake雪花算法/20220205111906.png)
 
 * **1位，不用。**
 

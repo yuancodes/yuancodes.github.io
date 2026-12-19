@@ -10,7 +10,7 @@ categories:
 - 03_JavaScript
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/JS-基本入门/20251128131801.png)
 
 
 
@@ -18,15 +18,15 @@ categories:
 
 ### 1.1 发展历史
 
-![image-20251204170503752](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251204170504.png)
+![image-20251204170503752](https://janycode.github.io/img/posts/JS-基本入门/20251204170504.png)
 
 
 
 ### 1.2 基本组成
 
-![image-20251204170632221](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251204170633.png)
+![image-20251204170632221](https://janycode.github.io/img/posts/JS-基本入门/20251204170633.png)
 
-![image-20251204170737072](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251204170738.png)
+![image-20251204170737072](https://janycode.github.io/img/posts/JS-基本入门/20251204170738.png)
 
 > 总结：JS 就是通过固定的语法去操作 浏览器 和 标签结构 来实现网页上的各种效果。
 
@@ -858,7 +858,7 @@ for (var i = 0; i < 10; i++) {
 
 效果：
 
-![image-20251205174952687](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251205174953.png)
+![image-20251205174952687](https://janycode.github.io/img/posts/JS-基本入门/20251205174953.png)
 
 ### 1.10 函数
 
@@ -1986,7 +1986,7 @@ console.log("1~100之间的随机整数:", getRandomInt(100, 1))    // 1~100之�
 
 效果：
 
-![chrome-capture-2025-12-08](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251208132417.gif)
+![chrome-capture-2025-12-08](https://janycode.github.io/img/posts/JS-基本入门/20251208132417.gif)
 
 
 

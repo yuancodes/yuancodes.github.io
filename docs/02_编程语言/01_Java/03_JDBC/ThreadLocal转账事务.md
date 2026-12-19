@@ -39,7 +39,7 @@ ThreadLocal.ThreadLocalMap threadLocals = null;
 > 2. public T `get`(); // 返回当前线程绑定的对象
 > 3. public void `remove`(); // 移除当前线程的绑定对象
 
-![image-20230316140834818](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140835.png)
+![image-20230316140834818](https://janycode.github.io/img/posts/ThreadLocal转账事务/20230316140835.png)
 代码示例：
 
 ```java
@@ -103,7 +103,7 @@ public class DBUtils {
 }
 ```
 ### 2. 转账中的事务流程体现
-![image-20230316140850726](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140851.png)
+![image-20230316140850726](https://janycode.github.io/img/posts/ThreadLocal转账事务/20230316140851.png)
 代码示例：
 ```java
 public class T_AccountServiceImpl {

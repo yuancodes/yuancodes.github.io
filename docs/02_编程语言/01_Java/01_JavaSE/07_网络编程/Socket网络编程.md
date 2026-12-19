@@ -83,7 +83,7 @@ class MyClass {
 ```
 
 ### 2. Socket类 & ServerSocket类
-![image-20230316140646555](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230316140647.png)
+![image-20230316140646555](https://janycode.github.io/img/posts/Socket网络编程/20230316140647.png)
 网络通信步骤：
 ① 建立通信连接（会话）
 

@@ -8,7 +8,7 @@ categories:
 - 11_理论规范
 ---
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250118145846)
+![img](https://janycode.github.io/img/posts/Java后端接口规范/20250118145846.png)
 
 ## 一、前言
 
@@ -80,7 +80,7 @@ public String addUser(@RequestBody @Validated User user, BindingResult bindingRe
 
 内置参数校验如下：
 
-![image-20230605210552707](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230605210554.png)
+![image-20230605210552707](https://janycode.github.io/img/posts/Java后端接口规范/20230605210554.png)
 
 首先Validator可以非常方便的制定校验规则，并自动帮你完成校验。首先在入参里需要校验的字段加上注解,每个注解对应不同的校验规则，并可制定校验失败后的信息：
 
@@ -147,9 +147,9 @@ public ResultVO<String> BindException(BindException e) {
 }
 ```
 
-![image-20230605210641076](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230605210642.png)
+![image-20230605210641076](https://janycode.github.io/img/posts/Java后端接口规范/20230605210642.png)
 
-![image-20230605210701218](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230605210702.png)
+![image-20230605210701218](https://janycode.github.io/img/posts/Java后端接口规范/20230605210702.png)
 
 
 
@@ -280,7 +280,7 @@ public class ExceptionControllerAdvice {
 
 以后我们再想写接口参数校验，就只需要在入参的成员变量上加上Validator校验规则注解，然后在参数上加上`@Valid`注解即可完成校验，校验失败会自动返回错误提示信息，无需任何其他代码！
 
-![image-20230605210845999](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230605210846.png)
+![image-20230605210845999](https://janycode.github.io/img/posts/Java后端接口规范/20230605210846.png)
 
 ### 2、自定义异常
 
@@ -421,7 +421,7 @@ public ResultVO<User> getUser() {
 
 经过测试，这样响应码和响应信息只能是枚举规定的那几个，就真正做到了响应数据格式、响应码和响应信息规范化、统一化！
 
-![image-20230605210954123](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230605210955.png)
+![image-20230605210954123](https://janycode.github.io/img/posts/Java后端接口规范/20230605210955.png)
 
 还有一种全局返回类如下
 

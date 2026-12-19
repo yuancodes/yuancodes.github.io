@@ -10,7 +10,7 @@ categories:
 - 02_CSS
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251125100838.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/CSS基础入门/20251125100838.png)
 
 ## 1. 什么是CSS
 
@@ -61,7 +61,7 @@ CSS，**Cascading Style Sheets** 层叠样式表。
 
 `link` 与 `@import`
 
-![image-20251126095136983](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126095139.png)
+![image-20251126095136983](https://janycode.github.io/img/posts/CSS基础入门/20251126095139.png)
 
 ```html
     <!-- CSS外部引入方式1 -->
@@ -120,7 +120,7 @@ h2{
 
 标签内 `style` 标签直接写样式。
 
-![image-20251126100431452](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126100434.png)
+![image-20251126100431452](https://janycode.github.io/img/posts/CSS基础入门/20251126100434.png)
 
 
 
@@ -420,7 +420,7 @@ margin:0 auto;  /* 实现盒子的水平居中 */
 
 ### 4.6 选择器【权重】
 
-![image-20251126111744559](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126111745.png)
+![image-20251126111744559](https://janycode.github.io/img/posts/CSS基础入门/20251126111745.png)
 
 > !important > 内联/行内样式 > 包含/后代/群组选择器 > id选择器 > class类选择器 > 元素选择器
 
@@ -430,9 +430,9 @@ margin:0 auto;  /* 实现盒子的水平居中 */
 
 ### 5.1 CSS文本属性
 
-![image-20251126112629629](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126112631.png)
+![image-20251126112629629](https://janycode.github.io/img/posts/CSS基础入门/20251126112631.png)
 
-![image-20251126120044989](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126120046.png)
+![image-20251126120044989](https://janycode.github.io/img/posts/CSS基础入门/20251126120046.png)
 
 > font-weight: 
 >
@@ -462,7 +462,7 @@ text-transform: uppercase; /* capitalize-首字母大写,  lowercase-全小写, 
 
 网页浏览器支持的常见字体：
 
-![image-20251126114607451](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126114608.png)
+![image-20251126114607451](https://janycode.github.io/img/posts/CSS基础入门/20251126114608.png)
 
 
 
@@ -515,7 +515,7 @@ text-transform: uppercase; /* capitalize-首字母大写,  lowercase-全小写, 
 
 ### 5.2 CSS列表属性
 
-![image-20251126154025567](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126154027.png)
+![image-20251126154025567](https://janycode.github.io/img/posts/CSS基础入门/20251126154027.png)
 
 > list-style 复合属性，没有顺序要求，都会生效。
 
@@ -529,7 +529,7 @@ list-style: none;
 
 ### 5.3 CSS背景属性
 
-![image-20251126155339151](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126155340.png)
+![image-20251126155339151](https://janycode.github.io/img/posts/CSS基础入门/20251126155340.png)
 
 ```css
 background-color: red;  /* 单词指定颜色 */
@@ -608,13 +608,13 @@ background: url(../html/img/1.png) no-repeat center fixed yellow;
 
 ### 5.4  CSS浮动属性-float(★)
 
-![image-20251126164806747](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126164807.png)
+![image-20251126164806747](https://janycode.github.io/img/posts/CSS基础入门/20251126164807.png)
 
-![image-20251126165630977](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126165633.png)
+![image-20251126165630977](https://janycode.github.io/img/posts/CSS基础入门/20251126165633.png)
 
-![image-20251126165857098](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126165858.png)
+![image-20251126165857098](https://janycode.github.io/img/posts/CSS基础入门/20251126165858.png)
 
-![image-20251126165931877](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126165933.png)
+![image-20251126165931877](https://janycode.github.io/img/posts/CSS基础入门/20251126165933.png)
 
 ```html
 <!DOCTYPE html>
@@ -716,13 +716,13 @@ background: url(../html/img/1.png) no-repeat center fixed yellow;
 </html>
 ```
 
-![image-20251126171624858](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126171625.png)
+![image-20251126171624858](https://janycode.github.io/img/posts/CSS基础入门/20251126171625.png)
 
 
 
 ## 6. 盒子模型
 
-![image-20251126171810453](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251126171811.png)
+![image-20251126171810453](https://janycode.github.io/img/posts/CSS基础入门/20251126171811.png)
 
 ### 6.1 padding 内边距
 
@@ -899,7 +899,7 @@ background: url(../html/img/1.png) no-repeat center fixed yellow;
 
 ### 案例：图文混排
 
-![image-20251127095257803](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127095307.png)
+![image-20251127095257803](https://janycode.github.io/img/posts/CSS基础入门/20251127095307.png)
 
 ```html
 <!DOCTYPE html>
@@ -997,7 +997,7 @@ background: url(../html/img/1.png) no-repeat center fixed yellow;
 
 运行效果：
 
-![image-20251127111107407](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127111108.png)
+![image-20251127111107407](https://janycode.github.io/img/posts/CSS基础入门/20251127111108.png)
 
 
 
@@ -1044,7 +1044,7 @@ overflow-y: hidden;  /* Y轴隐藏 */
 
 案例：
 
-![image-20251127120441911](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127120443.png)
+![image-20251127120441911](https://janycode.github.io/img/posts/CSS基础入门/20251127120443.png)
 
 ```html
 <!DOCTYPE html>
@@ -1207,7 +1207,7 @@ pre标签(代码中带了空格、tab、回车，会被正常渲染显示)
 
 ### 7.1 元素显示类型
 
-![image-20251127122116598](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127122118.png)
+![image-20251127122116598](https://janycode.github.io/img/posts/CSS基础入门/20251127122118.png)
 
 注意：
 
@@ -1229,7 +1229,7 @@ pre标签(代码中带了空格、tab、回车，会被正常渲染显示)
   img{ display: block; }  /* 解决方案 */
   ```
 
-![image-20251127123926466](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127123928.png)
+![image-20251127123926466](https://janycode.github.io/img/posts/CSS基础入门/20251127123928.png)
 
 * 反过来如 `div` 这样的块元素也可以转换为行内元素，即 `display:inline;` 比如在 a 链接的导航下方继续写div时，会出现高度问题，此时需要将a链接设置为行内块 inline-block 即可解决，让其占据这块位置。
 
@@ -1274,7 +1274,7 @@ a{
 
 二级菜单效果
 
-![image-20251127130524327](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127130525.png)
+![image-20251127130524327](https://janycode.github.io/img/posts/CSS基础入门/20251127130525.png)
 
 注意：
 
@@ -1611,7 +1611,7 @@ ul{
 
 最终效果：
 
-![安利首页](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127170724.jpeg)
+![安利首页](https://janycode.github.io/img/posts/CSS基础入门/20251127170724.jpeg)
 
 
 

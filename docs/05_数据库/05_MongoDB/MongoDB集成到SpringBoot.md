@@ -2,7 +2,7 @@
 order: 5
 title: MongoDB集成到SpringBoot
 date: 2022-08-14 11:19:31
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813214425.png
+index_img: https://janycode.github.io/img/posts/MongoDB集成到SpringBoot/20220813214425.png
 tags:
 - 数据库
 - NoSQL
@@ -12,7 +12,7 @@ categories:
 - 05_MongoDB
 ---
 
-![image-20220813214346098](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220813214347.png)
+![image-20220813214346098](https://janycode.github.io/img/posts/MongoDB集成到SpringBoot/20220813214347.png)
 
 
 
@@ -44,7 +44,7 @@ spring:
 
 配置类，默认不配置 添加的时候会有一个class字段，_class定义了每一条数据映射的实体类的类型，在使用SpringBoot-MongoDB的api插入数据时，即使引用类型是父类型，_class的值会插入对象的实际类型。
 
-![image-20220814112110250](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220814112111.png)
+![image-20220814112110250](https://janycode.github.io/img/posts/MongoDB集成到SpringBoot/20220814112111.png)
 
 `转换器`的作用一看就能理解 ，只是查询量比较大的时候，转换器会消耗很大的资源，慎用！
 
@@ -125,7 +125,7 @@ public class MongoConfig {
 
 ### Mongodb注解含义
 
-![image-20220814112245789](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220814112247.png)
+![image-20220814112245789](https://janycode.github.io/img/posts/MongoDB集成到SpringBoot/20220814112247.png)
 
 实体类举例：HssHistoryEntity
 
@@ -484,4 +484,4 @@ QueryWrapper<Object> wrapper = new QueryWrapper<>();
 
 ### Criteria 方法含义
 
-![image-20220814112556951](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220814112558.png)
+![image-20220814112556951](https://janycode.github.io/img/posts/MongoDB集成到SpringBoot/20220814112558.png)

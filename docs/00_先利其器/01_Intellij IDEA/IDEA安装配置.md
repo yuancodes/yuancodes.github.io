@@ -58,11 +58,11 @@ JetBrains 产品专属激活码：http://jets.idejihuo.com/v3/
 https://www.jetbrains.com/zh-cn/idea/download/#section=windows
 
 当前版本：
-![image-20230417174343989](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230417174345.png)
+![image-20230417174343989](https://janycode.github.io/img/posts/IDEA安装配置/20230417174345.png)
 
 破解效果：
 
-![image-20230417174414064](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230417174415.png)
+![image-20230417174414064](https://janycode.github.io/img/posts/IDEA安装配置/20230417174415.png)
 
 #### 1.2 下载工具包
 
@@ -81,7 +81,7 @@ IDEA2023.1破解工具包，百度网盘下载地址：
 
 激活工具包解压后，目录文件如下：
 
-![image-20230418101616524](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230418101617.png)
+![image-20230418101616524](https://janycode.github.io/img/posts/IDEA安装配置/20230418101617.png)
 
 #### 1.3 破解激活
 
@@ -95,7 +95,7 @@ IDEA2023.1破解工具包，百度网盘下载地址：
 
 Windows 系统，直接双击 `install-all-users.vbs` 或者 `install-current-user.vbs` 脚本，此脚本执行，会为我们添加一些环境变量配置，主要是配置 vmoptions 等。脚本 `install-all-users.vbs` 和 `install-current-user.vbs` 的区别，只在于环境变量是为系统变量还是用户变量。
 
-![image-20230418101529143](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230418101530.png)
+![image-20230418101529143](https://janycode.github.io/img/posts/IDEA安装配置/20230418101530.png)
 
 当看到如上图中提示 **Done** 时，表示工具安装配置完成。
 
@@ -110,7 +110,7 @@ Windows 系统，直接双击 `install-all-users.vbs` 或者 `install-current-us
 
 Macos 系统， 执行 `install.sh` 脚本，此脚本执行，会为我们添加一些环境变量配置。
 
-![image-20230418101651003](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230418101652.png)
+![image-20230418101651003](https://janycode.github.io/img/posts/IDEA安装配置/20230418101652.png)
 
 看到如上图中提示 **Done** 时，表示工具安装配置完成。
 
@@ -147,7 +147,7 @@ IDEA2023.1仍然支持服务器激活和激活码激活两种方式，任选其�
 
 启动IntelliJ IDEA2023.1，输入激活码：
 
-![image-20230418102024031](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230418102024.png)
+![image-20230418102024031](https://janycode.github.io/img/posts/IDEA安装配置/20230418102024.png)
 
 **若是这里显示 "Key is invalid"，请做如下排查和尝试**
 
@@ -157,7 +157,7 @@ IDEA2023.1仍然支持服务器激活和激活码激活两种方式，任选其�
 
 点击 Activate 按钮之后，激活成功！
 
-![image-20230418102044116](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230418102045.png)
+![image-20230418102044116](https://janycode.github.io/img/posts/IDEA安装配置/20230418102045.png)
 
 注意，这里显示只激活到2025年，但`实际是永久激活的`，即使过了这个时间，此激活也仍然有效，IDEA也可以继续使用。
 
@@ -182,13 +182,13 @@ https://www.jetbrains.com/idea/download/#section=windows
 
 破解方法：(2020更新，适用于 `ideaIU-2020.1.1.exe`)
 
-![image-20211231104412692](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211231104412692.png)
+![image-20211231104412692](https://janycode.github.io/img/posts/IDEA安装配置/image-20211231104412692.png)
 
-![image-20211231104446789](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211231104446789.png)
+![image-20211231104446789](https://janycode.github.io/img/posts/IDEA安装配置/image-20211231104446789.png)
 
-![image-20211231104515591](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211231104515591.png)
+![image-20211231104515591](https://janycode.github.io/img/posts/IDEA安装配置/image-20211231104515591.png)
 
-![image-20211231104525135](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211231104525135.png)
+![image-20211231104525135](https://janycode.github.io/img/posts/IDEA安装配置/image-20211231104525135.png)
 
 至此，激活成功！
 
@@ -197,7 +197,7 @@ https://www.jetbrains.com/idea/download/#section=windows
 #### 2.3 配置
 同步配置：
 
-![image-20211231112710513](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20211231112710513.png)
+![image-20211231112710513](https://janycode.github.io/img/posts/IDEA安装配置/image-20211231112710513.png)
 
 
 

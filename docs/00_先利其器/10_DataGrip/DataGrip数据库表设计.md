@@ -46,7 +46,7 @@ categories:
 
 1. 在 Database 面板中，展开目标数据库（如 `jerry_test`）
 2. 右键点击 **Tables** → **New** → **Table**
-   ![image-20260407214942336](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260407214943788.png)
+   ![image-20260407214942336](https://janycode.github.io/img/posts/DataGrip数据库表设计/20260407214943788.png)
 3. 在弹出的窗口中，填写表基本信息：
    1. Name名称：`sys_user`（表名，按规范命名）
    2. Comment注释：`系统用户表`（必填，中文注释）
@@ -54,7 +54,7 @@ categories:
    4. Collation排序规则：`utf8mb4_general_ci`（默认排序规则）
    5. Charset字符集：*utf8mb4*（支持emoji和所有中文 - `无需填写`）
 
-![image-20260407215450859](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260407215451896.png)
+![image-20260407215450859](https://janycode.github.io/img/posts/DataGrip数据库表设计/20260407215451896.png)
 
 ### 步骤2：添加10+个核心字段
 
@@ -76,11 +76,11 @@ categories:
 | update_time | DATETIME | -    | ❌    | ❌    | ✅    | CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP | 更新时间（自动更新）       |
 | deleted     | TINYINT  | 1    | ❌    | ❌    | ✅    | 0                                             | 逻辑删除（0=未删，1=已删） |
 
-![image-20260407215930380](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260407215931806.png)
+![image-20260407215930380](https://janycode.github.io/img/posts/DataGrip数据库表设计/20260407215931806.png)
 
-![image-20260407221109420](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260407221110497.png)
+![image-20260407221109420](https://janycode.github.io/img/posts/DataGrip数据库表设计/20260407221110497.png)
 
-![image-20260407221253731](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260407221254745.png)
+![image-20260407221253731](https://janycode.github.io/img/posts/DataGrip数据库表设计/20260407221254745.png)
 
 #### 字段设置细节
 

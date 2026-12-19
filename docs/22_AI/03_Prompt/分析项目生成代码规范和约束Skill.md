@@ -2,7 +2,7 @@
 order: 1
 title: 分析项目生成代码规范和约束Skill
 date: 2026-01-22 23:05:43
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260210171726358.png
+index_img: https://janycode.github.io/img/posts/分析项目生成代码规范和约束Skill/20260210171726358.png
 tags:
   - ai
   - 大模型

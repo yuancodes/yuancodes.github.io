@@ -11,13 +11,13 @@ categories:
 - 02_CSS
 ---
 
-![image-20251125100829463](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131801.png)
+![image-20251125100829463](https://janycode.github.io/img/posts/CSS定位布局/20251128131801.png)
 
 ## 1. position 定位
 
 `position` 定位，需要结合偏移位置（top/left/right/bottom）使用。有 6 个取值。
 
-![image-20251127173633018](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127173634.png)
+![image-20251127173633018](https://janycode.github.io/img/posts/CSS定位布局/20251127173634.png)
 
 * **6** postion: inherit; 从其父元素继承此属性。
 
@@ -70,7 +70,7 @@ bottom:100px;
 </html>
 ```
 
-![image-20251127180505821](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127180507.png)
+![image-20251127180505821](https://janycode.github.io/img/posts/CSS定位布局/20251127180507.png)
 
 ### 1.3 粘性定位
 
@@ -111,13 +111,13 @@ bottom:100px;
 </html>
 ```
 
-![image-20251127180858698](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131002.png)
+![image-20251127180858698](https://janycode.github.io/img/posts/CSS定位布局/20251128131002.png)
 
 
 
 ### 案例：6图展示
 
-![image-20251127190708720](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251127190710.png)
+![image-20251127190708720](https://janycode.github.io/img/posts/CSS定位布局/20251127190710.png)
 
 ```html
 <!DOCTYPE html>
@@ -246,7 +246,7 @@ bottom:100px;
 
 ### 案例：三角形案例
 
-![image-20251128092141968](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128092150.png)
+![image-20251128092141968](https://janycode.github.io/img/posts/CSS定位布局/20251128092150.png)
 
 ```html
 <!DOCTYPE html>
@@ -333,11 +333,11 @@ bottom:100px;
 
 效果：
 
-![image-20251128094225113](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128094226.png)
+![image-20251128094225113](https://janycode.github.io/img/posts/CSS定位布局/20251128094226.png)
 
 鼠标移动上去：
 
-![image-20251128094242712](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128094243.png)
+![image-20251128094242712](https://janycode.github.io/img/posts/CSS定位布局/20251128094243.png)
 
 ### 1.4 定位的层级
 
@@ -570,7 +570,7 @@ margin-left: 负一半px;
 
 效果：
 
-![image-20251128102728731](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128102729.png)
+![image-20251128102728731](https://janycode.github.io/img/posts/CSS定位布局/20251128102729.png)
 
 
 
@@ -641,7 +641,7 @@ margin-left: 负一半px;
 
 点击不同的导航，就可以将视窗定位到不同的位置：
 
-![image-20251128130910039](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128130911.png)
+![image-20251128130910039](https://janycode.github.io/img/posts/CSS定位布局/20251128130911.png)
 
 ## 3. 精灵图/雪碧图
 
@@ -658,7 +658,7 @@ CSS Sprites的原理（图片整合技术）（CSS精灵）/雪碧图
 
 京东页脚案例：
 
-![jdfooter](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128104415.png)
+![jdfooter](https://janycode.github.io/img/posts/CSS定位布局/20251128104415.png)
 
 ```html
 <!DOCTYPE html>
@@ -694,7 +694,7 @@ CSS Sprites的原理（图片整合技术）（CSS精灵）/雪碧图
 </html>
 ```
 
-![image-20251128105419365](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128105420.png)
+![image-20251128105419365](https://janycode.github.io/img/posts/CSS定位布局/20251128105420.png)
 
 
 
@@ -908,7 +908,7 @@ CSS Sprites的原理（图片整合技术）（CSS精灵）/雪碧图
 </html>
 ```
 
-![image-20251128131335828](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128131336.png)
+![image-20251128131335828](https://janycode.github.io/img/posts/CSS定位布局/20251128131336.png)
 
 
 
@@ -985,7 +985,7 @@ width: calc(100% - 10px);
 
 两栏布局示例：
 
-![image-20251128125626901](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128125628.png)
+![image-20251128125626901](https://janycode.github.io/img/posts/CSS定位布局/20251128125628.png)
 
 ```html
 <!DOCTYPE html>
@@ -1027,7 +1027,7 @@ width: calc(100% - 10px);
 
 ### 5.2 三栏布局
 
-![image-20251128125556489](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128125557.png)
+![image-20251128125556489](https://janycode.github.io/img/posts/CSS定位布局/20251128125557.png)
 
 方案一：
 
@@ -1105,7 +1105,7 @@ width: calc(100% - 10px);
 
 ### 5.3 多栏布局
 
-![image-20251128130153268](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20251128130154.png)
+![image-20251128130153268](https://janycode.github.io/img/posts/CSS定位布局/20251128130154.png)
 
 ```html
 <!DOCTYPE html>

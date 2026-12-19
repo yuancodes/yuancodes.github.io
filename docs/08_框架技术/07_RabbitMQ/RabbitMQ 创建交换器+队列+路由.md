@@ -11,7 +11,7 @@ categories:
 
 
 
-![image-20200721101643278](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200721101644.png)
+![image-20200721101643278](https://janycode.github.io/img/posts/RabbitMQ-创建交换器-队列-路由/20200721101644.png)
 
 
 
@@ -29,17 +29,17 @@ categories:
 
 1, 创建 Exchange 
 
-![image-20210228121148995](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210228121149.png)
+![image-20210228121148995](https://janycode.github.io/img/posts/RabbitMQ-创建交换器-队列-路由/20210228121149.png)
 
 2, 创建 queue
 
-![image-20210228121202830](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210228121203.png)
+![image-20210228121202830](https://janycode.github.io/img/posts/RabbitMQ-创建交换器-队列-路由/20210228121203.png)
 
 3, 配置 routing key , 绑定 exchange 和 queue( 在exchange 或 queue 均可以绑定)
 
-![image-20210228121245808](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210228121247.png)
+![image-20210228121245808](https://janycode.github.io/img/posts/RabbitMQ-创建交换器-队列-路由/20210228121247.png)
 
-![image-20210228121303300](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210228121304.png)
+![image-20210228121303300](https://janycode.github.io/img/posts/RabbitMQ-创建交换器-队列-路由/20210228121304.png)
 
 
 
@@ -133,4 +133,4 @@ public class OrderRevicer {
 
 结果会每生产一条消息, 消费者服务就会立马收到消息并消费，打印出相关信息。
 
-![image-20210228121640962](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20210228121642.png)
+![image-20210228121640962](https://janycode.github.io/img/posts/RabbitMQ-创建交换器-队列-路由/20210228121642.png)

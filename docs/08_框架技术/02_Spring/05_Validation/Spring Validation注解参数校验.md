@@ -12,7 +12,7 @@ categories:
 - 05_Validation
 ---
 
-![image-20200708160944615](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200708160946.png)
+![image-20200708160944615](https://janycode.github.io/img/posts/Spring-Validation注解参数校验/20200708160946.png)
 
 
 
@@ -316,7 +316,7 @@ public class ProjectServiceImpl implements IProjectService {
 
 ### 6. @Valid与@Validated区别
 
-![image-20230505171001717](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230505171003.png)
+![image-20230505171001717](https://janycode.github.io/img/posts/Spring-Validation注解参数校验/20230505171003.png)
 
 
 

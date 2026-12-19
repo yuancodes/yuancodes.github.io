@@ -30,7 +30,7 @@ categories:
 
 先看美化完成后的结果：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235026015.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235026015.png)
 
 可以看到当前用户、当前目录以及 **conda 的环境名称及 python 版本。** 最后一个对我来说比较实用。
 
@@ -63,7 +63,7 @@ Github 地址：
 
 > 【关闭 posershell7 的更新】
 >
-> ![image-20260531154125545](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260531154127482.png)
+> ![image-20260531154125545](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260531154127482.png)
 >
 > 可以通过设置 `POWERSHELL_UPDATECHECK` 环境变量来更改更新通知的行为。 支持以下值：
 >
@@ -75,7 +75,7 @@ Github 地址：
 >
 > 在 PowerShell 启动之前，必须设置此环境变量。
 >
-> ![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260531154233159.png)
+> ![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260531154233159.png)
 
 ### 2.2 安装 Terminal（终端）
 
@@ -85,7 +85,7 @@ Github 地址：
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235106916.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235106916.png)
 
 
 
@@ -95,7 +95,7 @@ Github 地址：
 
 安装地址（懒得搜点这里的链接）：[oh-my-posh - Microsoft Apps](https://apps.microsoft.com/detail/xp8k0hkjfrxgck%3Fhl%3Den-us%26gl%3DUS)
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235133250.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235133250.png)
 
 
 
@@ -111,11 +111,11 @@ Github 地址：
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235211283.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235211283.png)
 
 或另一款
 
-![image-20260130235234329](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235235932.png)
+![image-20260130235234329](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235235932.png)
 
 ## 3. 配置
 
@@ -125,17 +125,17 @@ Github 地址：
 
 1. `win+r` 调出运行，输入`wt`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235245478.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235245478.png)
 
 
 
 2. 打开 Terminal 的设置，快捷键：`ctrl+,`
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235330560.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235330560.png)
 
 3. 将 Powershell 7 设置为默认项
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235406820.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235406820.png)
 
 
 
@@ -143,7 +143,7 @@ Github 地址：
 
 首先，在 3.1 内容打开的设置界面左侧导航栏中选择 **“PowerShell”** 。接着，滚动至右侧区域的底部，寻找并点击 **“其他设置”** 的 **“外观”** 选项。
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235424964.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235424964.png)
 
 在这里可以配置 **配色方案、字体、字号、行高。**
 
@@ -151,7 +151,7 @@ Github 地址：
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235439760.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235439760.png)
 
 
 
@@ -187,7 +187,7 @@ Oh My Posh 内置了众多主题，大家可以根据个人偏好选择喜爱的
 
 完成以上步骤后，将获得一个 **初步** 美化过的 Terminal 界面：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235852185.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235852185.png)
 
 如果在预设主题找到自己喜欢的主题，可以修改配置文件中的 `jandedobbeleer` 为该主题的名称。
 
@@ -205,7 +205,7 @@ Oh My Posh 的所有主题文件都存放在以下路径中：
 C:\Users\<用户名>\AppData\Local\Programs\oh-my-posh\themes
 ```
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235532656.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235532656.png)
 
 可以在该目录下创建一个新文件，或对现有的主题进行修改。首张图片展示的主题是基于 **`amro`** 主题进行修改得来的。
 
@@ -213,13 +213,13 @@ C:\Users\<用户名>\AppData\Local\Programs\oh-my-posh\themes
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235546488.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235546488.png)
 
 
 
 
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235555790.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235555790.png)
 
 主要代码：
 
@@ -267,5 +267,5 @@ C:\Users\<用户名>\AppData\Local\Programs\oh-my-posh\themes
 
 与原版的对比：
 
-![img](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260130235611303.png)
+![img](https://janycode.github.io/img/posts/win11系统优化-powershell美化/20260130235611303.png)
 

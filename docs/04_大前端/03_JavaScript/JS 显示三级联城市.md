@@ -13,7 +13,7 @@ Demo：http://www1.pcauto.com.cn/zt/pcauto20160111/areaData/areaDataOther.html
 
 效果图：
 
-![image-20200605120320927](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/image-20200605120320927.png)
+![image-20200605120320927](https://janycode.github.io/img/posts/JS-显示三级联城市/image-20200605120320927.png)
 
 
 

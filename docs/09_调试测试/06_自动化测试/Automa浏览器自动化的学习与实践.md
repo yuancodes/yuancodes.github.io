@@ -2,7 +2,7 @@
 order: 3
 title: Automa浏览器自动化的学习与实践
 date: 2026-07-16 23:13:55
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716225130987.png
+index_img: https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716225130987.png
 tags: 
 - automa
 - 浏览器自动化
@@ -12,7 +12,7 @@ categories:
 - 06_自动化测试
 ---
 
-![image-20260716225129496](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716225130987.png)
+![image-20260716225129496](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716225130987.png)
 
 参考资料：
 
@@ -31,35 +31,35 @@ categories:
 
 以火狐为例，也支持 Chrome/Edge（我个人习惯使用 Edge）
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221538942.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221538942.jpeg)
 
 ## 二、安装插件
 
 ### 2.1 点击 add to
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221545473.jpeg) 
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221545473.jpeg) 
 
 ### 2.2 安装完成
 
 需要等待安装
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221550406.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221550406.jpeg)
 
 ## 三、浏览器打开 
 
 ### 3.1 点击插件 工具栏
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221630411.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221630411.jpeg)
 
 ### 3.2 点击小房子
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221648562.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221648562.jpeg)
 
 ## 四、使用设置
 
 ### 4.1 设置语言
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221652865.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221652865.jpeg)
 
 ![](https://aka.doubaocdn.com/s/6SJg1wvA38)
 
@@ -69,31 +69,31 @@ categories:
 
 #### 4.2.1 新建工作流
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221659388.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221659388.jpeg)
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221705759.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221705759.jpeg)
 
 输入名称 
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221709472.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221709472.jpeg)
 
 #### 4.2.2 新建标签页
 
 拖拽到工作区域
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221716379.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221716379.jpeg)
 
  双击工作区域的  新建标签页，输入需要打开的url
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221724735.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221724735.jpeg)
 
 输入url与描述
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221728472.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221728472.jpeg)
 
 确保页面加载完毕，可设置等待标签页加载完毕选项 
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221731885.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221731885.jpeg)
 
 记得保存  
 
@@ -101,7 +101,7 @@ categories:
 
 从A点到B点连接起来
 
-![image-20260716221805234](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221806507.png)
+![image-20260716221805234](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221806507.png)
 
 记得保存 
 
@@ -109,25 +109,25 @@ categories:
 
 点击运行，即可打开上面设置的url
 
-![image-20260716221820263](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716221821539.png)
+![image-20260716221820263](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716221821539.png)
 
 #### 4.2.5 查看日志
 
 运行成功，即可查看日志
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222052745.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222052745.jpeg)
 
 发现两条成功日志
 
-![image-20260716222107407](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222108812.png)
+![image-20260716222107407](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222108812.png)
 
  点击某条
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222117387.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222117387.jpeg)
 
 点击某条操作，查看详细
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222122161.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222122161.jpeg)
 
 ## 五、探索其他组件
 
@@ -135,7 +135,7 @@ categories:
 
 实现百度搜索文本框，  拖拽表单组件
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222126823.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222126823.jpeg)
 
 双击表单组件，进行设置
 
@@ -145,11 +145,11 @@ categories:
 
 打开你要现在的页面，点击选择一个元素
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222130821.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222130821.jpeg)
 
 可复制选择到下图对象区域 
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222139570.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222139570.jpeg)
 
 #### 5.1.2 自动选择XPATH
 
@@ -157,11 +157,11 @@ categories:
 
 #### 5.1.3 输入表单值
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222145241.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222145241.jpeg)
 
 #### 5.1.4 连接
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222255547.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222255547.jpeg)
 
  保存
 
@@ -169,23 +169,23 @@ categories:
 
 拖拽点击元素
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222300887.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222300887.jpeg)
 
 #### 5.2.1 选择元素
 
 双击点击元素，操作同表单类似，这里使用xpath方式
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222542807.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222542807.jpeg)
 
 点击查询按钮，获取 百度一下的 xpath 属性 
 
 复制到页面 
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222601409.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222601409.jpeg)
 
 #### 5.2.2 连接 
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222607957.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222607957.jpeg)
 
 保存 ，可运行测试一下
 
@@ -193,17 +193,17 @@ categories:
 
 拖拽延迟组件
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222641283.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222641283.jpeg)
 
 #### 5.3.1 设置延迟时间
 
 双击可设置延迟时间
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222647935.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222647935.jpeg)
 
 #### 5.3.2 连接
 
- ![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222653329.jpeg)
+ ![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222653329.jpeg)
 
 保存
 
@@ -211,31 +211,31 @@ categories:
 
 拖拽按键组件到桌面
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222700304.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222700304.jpeg)
 
 #### 5.4.1 检测按键
 
 点击检测按键按钮
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222704945.jpeg) 
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222704945.jpeg) 
 
 然后在键盘点击你要设置的按键（例如回车)
 
-![image-20260716222736539](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222737569.png)
+![image-20260716222736539](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222737569.png)
 
 #### 5.4.2 连接 
 
-![image-20260716222755968](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222757295.png)
+![image-20260716222755968](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222757295.png)
 
 ### 5.5 变量的应用 
 
 #### 5.5.1 全局变量
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222801019.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222801019.jpeg)
 
 #### 5.5.2 设置全局变量
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222804034.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222804034.jpeg)
 
 #### 5.5.3 应用全局变量
 
@@ -243,7 +243,7 @@ categories:
 {{globalData.url}}
 ```
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222823960.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222823960.jpeg)
 
 
 
@@ -341,17 +341,17 @@ automaNextBlock();
 
 #### 5.6.1 使用剪贴板组件
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222853693.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222853693.jpeg)
 
 #### 5.6.2 设置参数
 
- ![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222857214.jpeg)
+ ![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222857214.jpeg)
 
 #### 5.6.3 调用参数
 
 在下一流程调用参数
 
-![](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716222901090.jpeg)
+![](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716222901090.jpeg)
 
 
 
@@ -363,7 +363,7 @@ XPath 需要选到 el-upload__input and type=file：(以element组件为例)
 //input[contains(@class,"el-upload__input") and @type="file"]
 ```
 
-![image-20260716223150986](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716223152542.png)
+![image-20260716223150986](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716223152542.png)
 
 
 
@@ -371,11 +371,11 @@ XPath 需要选到 el-upload__input and type=file：(以element组件为例)
 
 截图：
 
-![image-20260716223411082](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716223415557.png)
+![image-20260716223411082](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716223415557.png)
 
 带循环的：
 
-![image-20260716223448756](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260716223450459.png)
+![image-20260716223448756](https://janycode.github.io/img/posts/Automa浏览器自动化的学习与实践/20260716223450459.png)
 
 
 

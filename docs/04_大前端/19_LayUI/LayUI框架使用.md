@@ -12,7 +12,7 @@ categories:
 
 
 
-![image-20200701125924471](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701125929.png)
+![image-20200701125924471](https://janycode.github.io/img/posts/LayUI框架使用/20200701125929.png)
 
 
 
@@ -26,17 +26,17 @@ categories:
 
 经典模块化前端框架：由职业前端倾情打造，面向全层次的前后端开发者，低门槛开箱即用的前端 UI 解决方案。
 
-![image-20200701130705946](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701130707.png)
+![image-20200701130705946](https://janycode.github.io/img/posts/LayUI框架使用/20200701130707.png)
 
 #### 1.2 环境搭建
 
 1. 官网首页下载压缩包，解压即可；
 
-![image-20200701130837880](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701130839.png)
+![image-20200701130837880](https://janycode.github.io/img/posts/LayUI框架使用/20200701130839.png)
 
 2. 将解压后的 layui 目录导入项目中；
 
-![image-20200701192003525](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701192005.png)
+![image-20200701192003525](https://janycode.github.io/img/posts/LayUI框架使用/20200701192005.png)
 
 
 
@@ -144,7 +144,7 @@ categories:
 </html>
 ```
 
-![image-20200701150035377](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701150036.png)
+![image-20200701150035377](https://janycode.github.io/img/posts/LayUI框架使用/20200701150036.png)
 
 #### 2.2 表格
 
@@ -237,7 +237,7 @@ categories:
 </html>
 ```
 
-![image-20200701150106152](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701150107.png)
+![image-20200701150106152](https://janycode.github.io/img/posts/LayUI框架使用/20200701150107.png)
 
 
 
@@ -259,9 +259,9 @@ categories:
 </script>
 ```
 
-![image-20200701154210188](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701154211.png)
+![image-20200701154210188](https://janycode.github.io/img/posts/LayUI框架使用/20200701154211.png)
 
-![image-20200701154228870](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701154229.png)
+![image-20200701154228870](https://janycode.github.io/img/posts/LayUI框架使用/20200701154229.png)
 
 ```html
 <script>
@@ -279,7 +279,7 @@ categories:
 </script>
 ```
 
-![image-20200701154259791](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701154300.png)
+![image-20200701154259791](https://janycode.github.io/img/posts/LayUI框架使用/20200701154300.png)
 
 ```html
 <script>
@@ -295,7 +295,7 @@ categories:
 </script>
 ```
 
-![image-20200701154359671](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701154400.png)
+![image-20200701154359671](https://janycode.github.io/img/posts/LayUI框架使用/20200701154400.png)
 
 ```html
 <script>
@@ -317,7 +317,7 @@ categories:
 </script>
 ```
 
-![image-20200701154554682](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701154555.png)
+![image-20200701154554682](https://janycode.github.io/img/posts/LayUI框架使用/20200701154555.png)
 
 
 
@@ -351,7 +351,7 @@ categories:
 </script>
 ```
 
-![image-20200701191709434](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701191710.png)
+![image-20200701191709434](https://janycode.github.io/img/posts/LayUI框架使用/20200701191710.png)
 
 #### 3.3 upload 文件上传
 
@@ -390,7 +390,7 @@ categories:
 </script>
 ```
 
-![image-20200701155133749](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200701155134.png)
+![image-20200701155133749](https://janycode.github.io/img/posts/LayUI框架使用/20200701155134.png)
 
 
 

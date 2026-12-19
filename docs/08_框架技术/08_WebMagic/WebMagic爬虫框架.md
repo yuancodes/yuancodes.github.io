@@ -12,7 +12,7 @@ categories:
 
 
 
-![image-20200722000742166](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200722000743.png)
+![image-20200722000742166](https://janycode.github.io/img/posts/WebMagic爬虫框架/20200722000743.png)
 
 
 
@@ -119,7 +119,7 @@ public class Blog_Main {
 }
 ```
 
-![image-20200722001932802](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200722001934.png)
+![image-20200722001932802](https://janycode.github.io/img/posts/WebMagic爬虫框架/20200722001934.png)
 
 
 
@@ -452,4 +452,4 @@ public class WebmagicApplication {
 }
 ```
 
-![image-20200722213243836](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20200722213245.png)
+![image-20200722213243836](https://janycode.github.io/img/posts/WebMagic爬虫框架/20200722213245.png)

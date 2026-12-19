@@ -2,7 +2,7 @@
 order: 3
 title: 03 Kibana详解
 date: 2020-05-30 21:15:39
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220605211638.png
+index_img: https://janycode.github.io/img/posts/Kibana详解/20220605211638.png
 tags:
 - 架构
 - 分布式
@@ -13,7 +13,7 @@ categories:
 - 07_分布式日志
 ---
 
-![image-20230527095119](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20230527095119.png)
+![image-20230527095119](https://janycode.github.io/img/posts/Kibana详解/20230527095119.png)
 
 > ELK是一套针对日志数据做解决方案的框架，分别代表了三款产品：
 >
@@ -31,9 +31,9 @@ Kibana使得理解大量数据变得很容易。它简单的、基于浏览器�
 
 ### 1. 安装Kibana
 
-![image-20220612220111201](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220112.png)
+![image-20220612220111201](https://janycode.github.io/img/posts/Kibana详解/20220612220112.png)
 
-![image-20220612220127780](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220128.png)
+![image-20220612220127780](https://janycode.github.io/img/posts/Kibana详解/20220612220128.png)
 
  
 
@@ -55,7 +55,7 @@ Kibana使得理解大量数据变得很容易。它简单的、基于浏览器�
 
 http://localhost:5601/status
 
-![image-20220612220553608](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220554.png)
+![image-20220612220553608](https://janycode.github.io/img/posts/Kibana详解/20220612220554.png)
 
 或者 http://192.168.101.5:5601/api/status 返回JSON格式状态信息
 
@@ -79,11 +79,11 @@ http://localhost:5601/status
 
 　　4、点击“**Create index pattern**”按钮来添加索引模式。第一个索引模式自动配置为默认的索引默认，以后当你有多个索引模式的时候，你就可以选择将哪一个设为默认。（提示：Management > Index Patterns）
 
-![image-20220612220612487](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220613.png)
+![image-20220612220612487](https://janycode.github.io/img/posts/Kibana详解/20220612220613.png)
 
-![image-20220612220624330](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220625.png)
+![image-20220612220624330](https://janycode.github.io/img/posts/Kibana详解/20220612220625.png)
 
-![image-20220612220645911](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220646.png)
+![image-20220612220645911](https://janycode.github.io/img/posts/Kibana详解/20220612220646.png)
 
 现在，Kibana已经连接到你的Elasticsearch数据。Kibana展示了一个只读的字段列表，这些字段是匹配到的这个索引配置的字段。
 
@@ -93,19 +93,19 @@ http://localhost:5601/status
 
 你可以从Discover页面交互式的探索你的数据。你可以访问与所选择的索引默认匹配的每个索引中的每个文档。你可以提交查询请求，过滤搜索结构，并查看文档数据。你也可以看到匹配查询请求的文档数量，以及字段值统计信息。如果你选择的索引模式配置了time字段，则文档随时间的分布将显示在页面顶部的直方图中。
 
-![image-20220612220705482](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220706.png)
+![image-20220612220705482](https://janycode.github.io/img/posts/Kibana详解/20220612220706.png)
 
-![image-20220612220720310](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220721.png)
+![image-20220612220720310](https://janycode.github.io/img/posts/Kibana详解/20220612220721.png)
 
  
 
 #### 5.1. 设置时间过滤
 
-![image-20220612220737130](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220737.png)
+![image-20220612220737130](https://janycode.github.io/img/posts/Kibana详解/20220612220737.png)
 
-![image-20220612220748177](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220749.png)
+![image-20220612220748177](https://janycode.github.io/img/posts/Kibana详解/20220612220749.png)
 
-![image-20220612220758481](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220759.png)
+![image-20220612220758481](https://janycode.github.io/img/posts/Kibana详解/20220612220759.png)
 
 #### 5.2. 搜索数据
 
@@ -113,9 +113,9 @@ http://localhost:5601/status
 
 当你提交一个查询请求时，直方图、文档表和字段列表都会更新，以反映搜索结果。命中（匹配到的文档）总数会显示在工具栏中。文档表格中显示了前500个命中。默认情况下，按时间倒序排列，首先显示最新的文档。你可以通过点击“Time”列来逆转排序顺序。
 
-![image-20220612220812557](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220813.png)
+![image-20220612220812557](https://janycode.github.io/img/posts/Kibana详解/20220612220813.png)
 
-![image-20220612220826181](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612220830.png)
+![image-20220612220826181](https://janycode.github.io/img/posts/Kibana详解/20220612220830.png)
 
  
 
@@ -128,7 +128,7 @@ Kibana查询语言基于Lucene查询语法。下面是一些提示，可能会�
 - 为了搜索一个范围值，你可以用括号范围语法，**[START_VALUE TO END_VALUE]**。例如，为了找到状态码是4xx的文档，你可以输入**status:[400 TO 499]**
 - 为了指定更改复杂的查询条件，你可以用布尔操作符 **AND** , **OR** , 和 **NOT**。例如，为了找到状态码是4xx并且extension字段是php或者html的文档，你可以输入**status:[400 TO 499] AND (extension:php OR extension:html)**
 
-![image-20220612221437782](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221438.png)
+![image-20220612221437782](https://janycode.github.io/img/posts/Kibana详解/20220612221438.png)
 
 
 
@@ -182,49 +182,49 @@ response:* 将匹配所有存在response字段的文档
 
 ##### 5.2.3. 刷新搜索结果
 
-![image-20220612221450031](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221451.png)
+![image-20220612221450031](https://janycode.github.io/img/posts/Kibana详解/20220612221451.png)
 
 ####  5.3. 按字段过滤
 
-![image-20220612221503906](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221504.png)
+![image-20220612221503906](https://janycode.github.io/img/posts/Kibana详解/20220612221504.png)
 
-![image-20220612221517235](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221518.png)
+![image-20220612221517235](https://janycode.github.io/img/posts/Kibana详解/20220612221518.png)
 
 以上是控制列表显示哪些字段，还有一种方式是在查看文档数据的时候点那个像书一样的小图标
 
-![image-20220612221529131](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221530.png)
+![image-20220612221529131](https://janycode.github.io/img/posts/Kibana详解/20220612221530.png)
 
  
 
 删除也是可以的
 
-![image-20220612221540765](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221541.png)
+![image-20220612221540765](https://janycode.github.io/img/posts/Kibana详解/20220612221541.png)
 
 我们还可以编辑一个DSL查询语句，用于过滤筛选，例如
 
-![image-20220612221550800](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221551.png)
+![image-20220612221550800](https://janycode.github.io/img/posts/Kibana详解/20220612221551.png)
 
  
 
 #### 5.4. 查看文档数据
 
-![image-20220612221640929](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221641.png)
+![image-20220612221640929](https://janycode.github.io/img/posts/Kibana详解/20220612221641.png)
 
-![image-20220612221657572](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221658.png)
+![image-20220612221657572](https://janycode.github.io/img/posts/Kibana详解/20220612221658.png)
 
  
 
 #### 5.5. 查看文档上下文
 
-![image-20220612221705901](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221706.png)
+![image-20220612221705901](https://janycode.github.io/img/posts/Kibana详解/20220612221706.png)
 
-![image-20220612221715200](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221716.png)
+![image-20220612221715200](https://janycode.github.io/img/posts/Kibana详解/20220612221716.png)
 
  
 
 #### 5.6. 查看字段数据统计
 
-![image-20220612221740934](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221741.png)
+![image-20220612221740934](https://janycode.github.io/img/posts/Kibana详解/20220612221741.png)
 
 ### 6. Visualize
 
@@ -250,13 +250,13 @@ Kibana可视化是基于Elasticsearch查询的。通过用一系列的Elasticsea
 
 例如：
 
-![image-20220612221752176](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221752.png)
+![image-20220612221752176](https://janycode.github.io/img/posts/Kibana详解/20220612221752.png)
 
-![image-20220612221801752](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221802.png)
+![image-20220612221801752](https://janycode.github.io/img/posts/Kibana详解/20220612221802.png)
 
-![image-20220612221818502](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221819.png)
+![image-20220612221818502](https://janycode.github.io/img/posts/Kibana详解/20220612221819.png)
 
-![image-20220612221828975](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221829.png)
+![image-20220612221828975](https://janycode.github.io/img/posts/Kibana详解/20220612221829.png)
 
  
 
@@ -290,11 +290,11 @@ https://www.elastic.co/guide/en/kibana/current/visualize.html
 
 默认情况下，Kibana仪表板使用浅色主题。要使用深色主题，单击“选项”并选择“使用深色主题”。要将dark主题设置为默认，请转到管理>Management > Advanced ，并将dashboard:defaultDarkTheme设置为On。
 
-![image-20220612221850745](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221851.png)
+![image-20220612221850745](https://janycode.github.io/img/posts/Kibana详解/20220612221851.png)
 
-![image-20220612221857220](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221858.png)
+![image-20220612221857220](https://janycode.github.io/img/posts/Kibana详解/20220612221858.png)
 
-![image-20220612221910244](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221911.png)
+![image-20220612221910244](https://janycode.github.io/img/posts/Kibana详解/20220612221911.png)
 
  
 
@@ -308,15 +308,15 @@ Kibana控制台打印日志
 log   [03:26:53.605] [info][license][xpack] Imported license information from Elasticsearch for the [monitoring] cluster: mode: basic | status: active
 ```
 
-![image-20220612221927124](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221928.png)
+![image-20220612221927124](https://janycode.github.io/img/posts/Kibana详解/20220612221928.png)
 
-![image-20220612221936599](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221937.png)
+![image-20220612221936599](https://janycode.github.io/img/posts/Kibana详解/20220612221937.png)
 
-![image-20220612221950020](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612221950.png)
+![image-20220612221950020](https://janycode.github.io/img/posts/Kibana详解/20220612221950.png)
 
-![image-20220612222007796](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222008.png)
+![image-20220612222007796](https://janycode.github.io/img/posts/Kibana详解/20220612222008.png)
 
-![image-20220612222019870](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20220612222020.png)
+![image-20220612222019870](https://janycode.github.io/img/posts/Kibana详解/20220612222020.png)
 
 https://www.elastic.co/guide/en/kibana/current/elasticsearch-metrics.html
 

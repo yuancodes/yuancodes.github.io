@@ -2,7 +2,7 @@
 order: 8
 title: Deepseek从入门到精通（完整版）
 date: 2025-02-06 19:12:58
-index_img: https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20250206172444.png
+index_img: https://janycode.github.io/img/posts/DeepSeek从入门到精通-完整版/20250206172444.png
 tags:
   - 第三方
   - OpenAI

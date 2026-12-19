@@ -16,7 +16,7 @@ categories:
 - 06_Node.js
 ---
 
-![image-20260113102144733](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260113102145988.png)
+![image-20260113102144733](https://janycode.github.io/img/posts/Express-JWT登陆鉴权/20260113102145988.png)
 
 参考：
 
@@ -39,7 +39,7 @@ categories:
 >
 > 但在登陆这种场景下，我们需要维护状态，因此需要对用户登录状态进行标记。
 
-![image-20260117100056586](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260117100057838.png)
+![image-20260117100056586](https://janycode.github.io/img/posts/Express-JWT登陆鉴权/20260117100057838.png)
 
 - 浏览器登录发送账号密码，服务端查用户库，校验用户
 - 服务端把用户登录状态存为 Session，生成一个 sessionId
@@ -253,7 +253,7 @@ module.exports = UserModel
 
 ### 2.2 流程
 
-![image-20260117100310516](https://jy-imgs.oss-cn-beijing.aliyuncs.com/img/20260117100311802.png)
+![image-20260117100310516](https://janycode.github.io/img/posts/Express-JWT登陆鉴权/20260117100311802.png)
 
 即：`服务端不存储任何用户信息，而是把用户身份（如 ID、用户名）加密成一个 Token 字符串返回给客户端；客户端存 Token（Cookie / 本地存储），每次请求带 Token，服务端解密验证即可，无需查库。`
 
