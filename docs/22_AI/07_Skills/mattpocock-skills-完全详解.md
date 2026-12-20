@@ -1,7 +1,7 @@
 ---
 order: 1
 title: mattpocock/skills 技能集完全详解
-date: 2026-12-19 19:24:40
+date: 2026-09-19 19:24:40
 index_img: https://janycode.github.io/img/posts/mattpocock-skills-完全详解/20261220105627.png
 tags:
   - ai
@@ -12,7 +12,7 @@ categories:
   - 07_Skills
 ---
 
-> 来源：AI Hero 官方文档站 <https://www.aihero.dev/skills>（数据截至 2026 年 10 月，对应 Skills v1.3）
+> 来源：AI Hero 官方文档站 <https://www.aihero.dev/skills>（数据截至 2026 年 09 月，对应 Skills v1.3）
 > 仓库：<https://github.com/mattpocock/skills> · 许可证 MIT · 共 27 个 skill
 > 支持平台：Claude Code、Cursor、Codex、Copilot 等任何支持 skill 文件的 Agent
 
