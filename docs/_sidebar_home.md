@@ -82,6 +82,83 @@
             </div>
         </div>
     </div>
+<div style="margin: 40px 0;">
+        <div style="color: #2d3748; font-size: 1.6rem; font-weight: 600; margin-bottom: 20px;"> 🚀 开源项目 </div>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px;">
+            <div style="background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;">
+                <div style="height: 160px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); display: flex; align-items: center; justify-content: center;">
+                    <span style="color: white; font-size: 3rem;">🧠</span>
+                </div>
+                <div style="padding: 20px;">
+                    <div style="margin: 0 0 8px 0; color: #2d3748;font-size: 1.25rem;font-weight: 600;line-height: 1.4;">助记单(筑基丹)项目</div>
+                    <p style="margin: 0 0 16px 0; color: #718096; font-size: 0.95rem;"> 为刚入职的新人或老人开源的本地助记项目，包含环境、账号密码、代码片段等，一键全局搜索直达。 </p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+                        <span style="background: #eaf6fa; color: #38b2ac; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">Java</span>
+                        <span style="background: #e8f4f8; color: #4299e1; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">Vue</span>
+                        <span style="background: #f5f5f5; color: #718096; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">★ 0</span>
+                    </div>
+                    <a href="https://github.com/janycode/help-memory-system" target="_blank" rel="noopener noreferrer"
+                        style="color: #4299e1; text-decoration: none; font-weight: 500;">
+                        查看源码 →
+                    </a>
+                </div>
+            </div>
+            <div style="background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;">
+                <div style="height: 160px; background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); display: flex; align-items: center; justify-content: center;">
+                    <span style="color: white; font-size: 3rem;">🗄️</span>
+                </div>
+                <div style="padding: 20px;">
+                    <div style="margin: 0 0 8px 0; color: #2d3748;font-size: 1.25rem;font-weight: 600;line-height: 1.4;">AI速成SQL项目</div>
+                    <p style="margin: 0 0 16px 0; color: #718096; font-size: 0.95rem;"> 基于 AI 的 MySQL 快速生成连表查询语句项目，帮助开发快速生成、分析、解释 SQL，一键点击按钮速成。 </p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+                        <span style="background: #eaf6fa; color: #38b2ac; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">Node</span>
+                        <span style="background: #e8f4f8; color: #4299e1; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">Vue</span>
+                        <span style="background: #f5f5f5; color: #718096; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">★ 0</span>
+                    </div>
+                    <a href="https://github.com/janycode/quick-auto-sql" target="_blank" rel="noopener noreferrer"
+                        style="color: #4299e1; text-decoration: none; font-weight: 500;">
+                        查看源码 →
+                    </a>
+                </div>
+            </div>
+            <div style="background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;">
+                <div style="height: 160px; background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); display: flex; align-items: center; justify-content: center;">
+                    <span style="color: white; font-size: 3rem;">🔔</span>
+                </div>
+                <div style="padding: 20px;">
+                    <div style="margin: 0 0 8px 0; color: #2d3748;font-size: 1.25rem;font-weight: 600;line-height: 1.4;">Nacos 托盘监控（nacos-tray）</div>
+                    <p style="margin: 0 0 16px 0; color: #718096; font-size: 0.95rem;"> 基于 Nacos v3+ 的系统托盘监控小工具，关闭后驻留托盘，服务上下线或被手动下线都会及时收到系统通知。 </p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+                        <span style="background: #eaf6fa; color: #38b2ac; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">Python</span>
+                        <span style="background: #e8f4f8; color: #4299e1; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">Nacos</span>
+                        <span style="background: #f5f5f5; color: #718096; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">★ 0</span>
+                    </div>
+                    <a href="https://github.com/janycode/nacos-tray" target="_blank" rel="noopener noreferrer"
+                        style="color: #4299e1; text-decoration: none; font-weight: 500;">
+                        查看源码 →
+                    </a>
+                </div>
+            </div>
+            <div style="background: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); overflow: hidden; transition: transform 0.3s ease;">
+                <div style="height: 160px; background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); display: flex; align-items: center; justify-content: center;">
+                    <span style="color: white; font-size: 3rem;">🫧</span>
+                </div>
+                <div style="padding: 20px;">
+                    <div style="margin: 0 0 8px 0; color: #2d3748;font-size: 1.25rem;font-weight: 600;line-height: 1.4;">气泡工具 Bubble Tool（bubble-tool）</div>
+                    <p style="margin: 0 0 16px 0; color: #718096; font-size: 0.95rem;"> 用 Rust 构建的 Windows 托盘气泡通知工具，支持天气、性能、电量、待办、AI 余额，内置插件集市可按需扩展。 </p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+                        <span style="background: #eaf6fa; color: #38b2ac; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">Rust</span>
+                        <span style="background: #e8f4f8; color: #4299e1; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">Windows</span>
+                        <span style="background: #f5f5f5; color: #718096; padding: 4px 10px; border-radius: 16px; font-size: 0.8rem;">★ 1</span>
+                    </div>
+                    <a href="https://github.com/janycode/bubble-tool" target="_blank" rel="noopener noreferrer"
+                        style="color: #4299e1; text-decoration: none; font-weight: 500;">
+                        查看源码 →
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
 </body>
 
 </html>

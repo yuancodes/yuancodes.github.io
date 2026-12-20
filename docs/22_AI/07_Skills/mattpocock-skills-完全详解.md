@@ -2,6 +2,7 @@
 order: 1
 title: mattpocock/skills 技能集完全详解
 date: 2026-12-19 19:24:40
+index_img: https://janycode.github.io/img/posts/mattpocock-skills-完全详解/20261220105627.png
 tags:
   - ai
   - 大模型
